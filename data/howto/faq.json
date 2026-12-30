@@ -1,0 +1,2886 @@
+[
+ {
+  "howto_id": "binding-compare",
+  "file": "howto/booklet/binding-compare.md",
+  "asof": "2026-12-30",
+  "q": "책등에 제목을 넣으려면 어떤 제본으로 해요?",
+  "a": "무선 제본은 책등에 제목을 넣을 수 있어요. 중철과 스프링은 책등이 없어요."
+ },
+ {
+  "howto_id": "binding-compare",
+  "file": "howto/booklet/binding-compare.md",
+  "asof": "2026-12-30",
+  "q": "책상에 펼쳐 놓고 보는 매뉴얼은 어떤 제본이 맞아요?",
+  "a": "스프링(트윈링) 제본이에요. 표지를 뒤로 완전히 넘겨 한 면만 펴 놓고 볼 수 있어요."
+ },
+ {
+  "howto_id": "binding-compare",
+  "file": "howto/booklet/binding-compare.md",
+  "asof": "2026-12-30",
+  "q": "오래 두고 볼 기념집은 어떤 제본이에요?",
+  "a": "양장 제본은 두꺼운 판지로 표지를 만들어 오래 보관하는 책에 알맞아요."
+ },
+ {
+  "howto_id": "booklet-bind-direction",
+  "file": "howto/booklet/booklet-bind-direction.md",
+  "asof": "2026-12-30",
+  "q": "달력처럼 위로 넘기는 책자는 뭘 골라요?",
+  "a": "상철을 골라 주세요. 위쪽을 묶어요."
+ },
+ {
+  "howto_id": "booklet-bind-direction",
+  "file": "howto/booklet/booklet-bind-direction.md",
+  "asof": "2026-12-30",
+  "q": "가로형 좌철 중철책자에 형압을 넣을 수 있어요?",
+  "a": "아니요, 소량 중철 가로형 좌철은 박, 형압, 에폭시를 받지 않아요."
+ },
+ {
+  "howto_id": "booklet-bind-direction",
+  "file": "howto/booklet/booklet-bind-direction.md",
+  "asof": "2026-12-30",
+  "q": "제본 방향을 고르지 않으면 어떻게 돼요?",
+  "a": "세로형 좌철로 주문돼요."
+ },
+ {
+  "howto_id": "booklet-cover-perfect",
+  "file": "howto/booklet/booklet-cover-perfect.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 표지로 크라프트지를 쓸 수 있어요?",
+  "a": "네, 크라프트 250g을 고를 수 있어요. 흰색은 인쇄되지 않아 종이 바탕색이 보여요."
+ },
+ {
+  "howto_id": "booklet-cover-perfect",
+  "file": "howto/booklet/booklet-cover-perfect.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 표지 반누보는 몇 g이 있어요?",
+  "a": "151~320g이 있어요."
+ },
+ {
+  "howto_id": "booklet-cover-perfect",
+  "file": "howto/booklet/booklet-cover-perfect.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 표지 코팅을 빼려면요?",
+  "a": "견적 화면에서 코팅을 끄면 돼요. 처음에는 무광 코팅이 켜져 있어요."
+ },
+ {
+  "howto_id": "booklet-cover-print",
+  "file": "howto/booklet/booklet-cover-print.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 표지 안쪽을 비우려면요?",
+  "a": "표지 인쇄를 단면칼라로 바꿔 주세요."
+ },
+ {
+  "howto_id": "booklet-cover-print",
+  "file": "howto/booklet/booklet-cover-print.md",
+  "asof": "2026-12-30",
+  "q": "양장 표지는 처음에 단면이에요?",
+  "a": "네, 소량 양장제본 표지는 단면칼라로 열려요."
+ },
+ {
+  "howto_id": "booklet-cover-print",
+  "file": "howto/booklet/booklet-cover-print.md",
+  "asof": "2026-12-30",
+  "q": "표지는 컬러, 내지는 흑백으로 할 수 있어요?",
+  "a": "네, 표지와 내지 인쇄를 따로 골라요."
+ },
+ {
+  "howto_id": "booklet-cover-saddle-ring",
+  "file": "howto/booklet/booklet-cover-saddle-ring.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 표지를 80g 얇은 종이로 해도 돼요?",
+  "a": "네, 중철 표지는 백색모조 80g처럼 얇은 종이도 고를 수 있어요."
+ },
+ {
+  "howto_id": "booklet-cover-saddle-ring",
+  "file": "howto/booklet/booklet-cover-saddle-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 링을 검정색으로 할 수 있어요?",
+  "a": "네, 링 색은 흰색과 검정색 중에서 골라요."
+ },
+ {
+  "howto_id": "booklet-cover-saddle-ring",
+  "file": "howto/booklet/booklet-cover-saddle-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 투명 표지를 앞에만 넣을 수 있어요?",
+  "a": "네, '투명 앞 1장'을 고르면 돼요."
+ },
+ {
+  "howto_id": "booklet-custom-size",
+  "file": "howto/booklet/booklet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "150×210mm 책자는 어느 규격 금액이에요?",
+  "a": "B5 금액이에요. 짧은 변 150mm가 A5(148mm)보다 넓어요."
+ },
+ {
+  "howto_id": "booklet-custom-size",
+  "file": "howto/booklet/booklet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "정사각형 200×200mm 책자를 만들 수 있어요?",
+  "a": "네, A4 금액으로 계산하고 200×200mm로 재단해요."
+ },
+ {
+  "howto_id": "booklet-custom-size",
+  "file": "howto/booklet/booklet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 직접 입력 크기도 같은 규칙이에요?",
+  "a": "네, 옵셋 책자도 B5 같은 작은 정규 규격으로 계산해요."
+ },
+ {
+  "howto_id": "booklet-emboss-epoxy",
+  "file": "howto/booklet/booklet-emboss-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "형압을 뒤로 들어가게 할 수 있어요?",
+  "a": "네, 소량책자는 '뒤로 돌출'을, 옵셋 책자는 음각을 골라요."
+ },
+ {
+  "howto_id": "booklet-emboss-epoxy",
+  "file": "howto/booklet/booklet-emboss-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 표지에 에폭시를 넣을 수 있어요?",
+  "a": "아니요, 스프링책자는 에폭시를 받지 않아요."
+ },
+ {
+  "howto_id": "booklet-emboss-epoxy",
+  "file": "howto/booklet/booklet-emboss-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "형압 크기는 얼마나 작게 돼요?",
+  "a": "가로, 세로 5mm부터예요."
+ },
+ {
+  "howto_id": "booklet-endpaper",
+  "file": "howto/booklet/booklet-endpaper.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자에 면지를 넣을 수 있어요?",
+  "a": "아니요, 면지는 무선 제본에서만 넣어요."
+ },
+ {
+  "howto_id": "booklet-endpaper",
+  "file": "howto/booklet/booklet-endpaper.md",
+  "asof": "2026-12-30",
+  "q": "면지를 앞뒤 2장씩 넣을 수 있어요?",
+  "a": "네, 앞뒤 1장씩이나 2장씩 중에서 골라요."
+ },
+ {
+  "howto_id": "booklet-endpaper",
+  "file": "howto/booklet/booklet-endpaper.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 면지 금액은 견적 화면에 나와요?",
+  "a": "옵셋 책자 면지 금액은 따로 안내해 드려요."
+ },
+ {
+  "howto_id": "booklet-flap",
+  "file": "howto/booklet/booklet-flap.md",
+  "asof": "2026-12-30",
+  "q": "중철책자에도 날개를 넣을 수 있어요?",
+  "a": "아니요, 날개는 무선책자에서만 골라요."
+ },
+ {
+  "howto_id": "booklet-flap",
+  "file": "howto/booklet/booklet-flap.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 앞날개만 100mm로 할 수 있어요?",
+  "a": "네, 앞, 뒤 폭을 따로 적어요. 40~120mm 안이면 돼요."
+ },
+ {
+  "howto_id": "booklet-flap",
+  "file": "howto/booklet/booklet-flap.md",
+  "asof": "2026-12-30",
+  "q": "날개를 넣으면 출고는 언제부터예요?",
+  "a": "3영업일부터예요."
+ },
+ {
+  "howto_id": "booklet-foil",
+  "file": "howto/booklet/booklet-foil.md",
+  "asof": "2026-12-30",
+  "q": "소량책자 박 크기는 얼마까지 돼요?",
+  "a": "가로, 세로 300mm까지 적을 수 있어요."
+ },
+ {
+  "howto_id": "booklet-foil",
+  "file": "howto/booklet/booklet-foil.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 표지에 홀로그램박을 넣을 수 있어요?",
+  "a": "네, 세로형이나 가로형 상철 중철이면 홀로그램박을 골라요."
+ },
+ {
+  "howto_id": "booklet-foil",
+  "file": "howto/booklet/booklet-foil.md",
+  "asof": "2026-12-30",
+  "q": "박을 넣으면 출고가 늦어져요?",
+  "a": "네, 박 같은 후가공을 고르면 3영업일부터 출고해요."
+ },
+ {
+  "howto_id": "booklet-inner-papers",
+  "file": "howto/booklet/booklet-inner-papers.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 내지로 스노우 200g을 쓸 수 있어요?",
+  "a": "아니요, 무선 내지 스노우는 100, 120, 150g이에요. 200g은 중철 내지에서만 골라요."
+ },
+ {
+  "howto_id": "booklet-inner-papers",
+  "file": "howto/booklet/booklet-inner-papers.md",
+  "asof": "2026-12-30",
+  "q": "소량책자 내지 미색모조는 몇 g이에요?",
+  "a": "80g과 100g이에요."
+ },
+ {
+  "howto_id": "booklet-inner-papers",
+  "file": "howto/booklet/booklet-inner-papers.md",
+  "asof": "2026-12-30",
+  "q": "소량책자 내지를 단면 흑백으로 할 수 있어요?",
+  "a": "네, 내지 인쇄에서 단면흑백을 골라요."
+ },
+ {
+  "howto_id": "booklet-sizes-work",
+  "file": "howto/booklet/booklet-sizes-work.md",
+  "asof": "2026-12-30",
+  "q": "A4 책자 작업 사이즈는요?",
+  "a": "214×301mm예요. 완성 크기 210×297mm에 사방 2mm를 더했어요."
+ },
+ {
+  "howto_id": "booklet-sizes-work",
+  "file": "howto/booklet/booklet-sizes-work.md",
+  "asof": "2026-12-30",
+  "q": "B5 책자 글자는 어디까지 넣어요?",
+  "a": "재단선에서 5mm 이상 안쪽, 172×247mm 안에 넣어 주세요."
+ },
+ {
+  "howto_id": "booklet-sizes-work",
+  "file": "howto/booklet/booklet-sizes-work.md",
+  "asof": "2026-12-30",
+  "q": "책자 16절은 무슨 크기예요?",
+  "a": "옵셋 책자 견적 화면의 B5(16절)로 182×257mm예요."
+ },
+ {
+  "howto_id": "booklet-vs-offset",
+  "file": "howto/booklet/booklet-vs-offset.md",
+  "asof": "2026-12-30",
+  "q": "책자 50부는 어디서 주문해요?",
+  "a": "소량책자에서 주문해요. 무선, 중철, 스프링, 양장 모두 돼요."
+ },
+ {
+  "howto_id": "booklet-vs-offset",
+  "file": "howto/booklet/booklet-vs-offset.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 400부는 소량책자로도 돼요?",
+  "a": "네, 소량책자는 500부까지라 두 곳에서 견적을 견줘 볼 수 있어요."
+ },
+ {
+  "howto_id": "booklet-vs-offset",
+  "file": "howto/booklet/booklet-vs-offset.md",
+  "asof": "2026-12-30",
+  "q": "단행본 1,000부는요?",
+  "a": "소량책자 범위를 넘어서 단행본 같은 옵셋 책자에서 주문해요."
+ },
+ {
+  "howto_id": "catalog-spine",
+  "file": "howto/booklet/catalog-spine.md",
+  "asof": "2026-12-30",
+  "q": "모조지 100g 120쪽 카탈로그 책등은요?",
+  "a": "약 6.6mm예요."
+ },
+ {
+  "howto_id": "catalog-spine",
+  "file": "howto/booklet/catalog-spine.md",
+  "asof": "2026-12-30",
+  "q": "쪽수가 같아도 종이에 따라 책등이 달라요?",
+  "a": "네, 120쪽이면 스노우지 100g 약 5.7mm, 모조지 100g 약 6.6mm, 뉴플러스 100g 약 6.1mm, 랑데뷰 울트라 105g 약 8.5mm예요."
+ },
+ {
+  "howto_id": "catalog-spine",
+  "file": "howto/booklet/catalog-spine.md",
+  "asof": "2026-12-30",
+  "q": "책등이 너무 얇으면 어떻게 돼요?",
+  "a": "책등이 1.2mm 이하면 무선으로 묶지 않아요. 쪽수를 늘리거나 중철이나 스프링을 골라 주세요."
+ },
+ {
+  "howto_id": "files-hardcover",
+  "file": "howto/booklet/files-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "양장 표지 파일도 사방 2mm만 더하면 돼요?",
+  "a": "아니요, 사방 2mm는 내지 파일 기준이에요. 표지 파일은 판지 둘레를 접어 감쌀 만큼 15mm 안팎을 더해요."
+ },
+ {
+  "howto_id": "files-hardcover",
+  "file": "howto/booklet/files-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "양장제본 면지는 따로 주문해요?",
+  "a": "아니요, 양장에는 면지가 기본으로 들어가요."
+ },
+ {
+  "howto_id": "files-hardcover",
+  "file": "howto/booklet/files-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 내지 파일 크기는요?",
+  "a": "214×301mm예요."
+ },
+ {
+  "howto_id": "files-perfect-bound",
+  "file": "howto/booklet/files-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 양쪽 쪽에 사진 한 장을 이어서 넣어도 돼요?",
+  "a": "넣을 수 있지만 가운데 제본 쪽은 잘 보이지 않아요. 얼굴이나 글자는 제본 쪽 15mm 밖에 두세요."
+ },
+ {
+  "howto_id": "files-perfect-bound",
+  "file": "howto/booklet/files-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선책자 글자는 어디까지 넣어요?",
+  "a": "제본 쪽 15mm, 다른 세 변 5mm를 비우고 190×287mm 안에 넣어요."
+ },
+ {
+  "howto_id": "files-perfect-bound",
+  "file": "howto/booklet/files-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 책등에 제목을 넣을 수 있어요?",
+  "a": "네, 책등을 풀로 붙이는 제본이라 책등에 제목을 넣을 수 있어요."
+ },
+ {
+  "howto_id": "files-saddle-stitch",
+  "file": "howto/booklet/files-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 책등에 제목을 넣을 수 있어요?",
+  "a": "아니요, 중철은 책등이 없어 제목을 넣을 수 없어요. 책등에 제목이 필요하면 무선을 골라 주세요."
+ },
+ {
+  "howto_id": "files-saddle-stitch",
+  "file": "howto/booklet/files-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 가운데 쪽이 더 잘려요?",
+  "a": "네, 종이가 겹친 만큼 안쪽 장이 조금씩 앞으로 나와 재단할 때 더 깎여요."
+ },
+ {
+  "howto_id": "files-saddle-stitch",
+  "file": "howto/booklet/files-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철책자 글자는 어디까지 넣어요?",
+  "a": "끝 5mm를 비우고 172×247mm 안에 넣어요."
+ },
+ {
+  "howto_id": "files-twin-ring",
+  "file": "howto/booklet/files-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 링 쪽에 쪽 번호를 넣어도 돼요?",
+  "a": "링 쪽 끝 10mm 안은 구멍이 뚫리니 피해 주세요."
+ },
+ {
+  "howto_id": "files-twin-ring",
+  "file": "howto/booklet/files-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링책자 글자는 어디까지예요?",
+  "a": "좌철이면 링 쪽 10mm, 나머지 5mm를 비우고 133×200mm 안이에요."
+ },
+ {
+  "howto_id": "files-twin-ring",
+  "file": "howto/booklet/files-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자는 책등이 있어요?",
+  "a": "아니요, 스프링책자는 책등이 없어요."
+ },
+ {
+  "howto_id": "finish-coating-compare",
+  "file": "howto/booklet/finish-coating-compare.md",
+  "asof": "2026-12-30",
+  "q": "책 표지는 무광, 유광 중 어느 쪽으로 골라요?",
+  "a": "차분하게 보이려면 무광, 사진이나 색을 반짝이게 보이려면 유광을 골라요."
+ },
+ {
+  "howto_id": "finish-coating-compare",
+  "file": "howto/booklet/finish-coating-compare.md",
+  "asof": "2026-12-30",
+  "q": "코팅을 하면 인쇄 색이 달라 보여요?",
+  "a": "무광은 진한 색 면이 아주 조금 밝게 보일 수 있고, 유광은 색이 더 선명해 보여요."
+ },
+ {
+  "howto_id": "finish-coating-compare",
+  "file": "howto/booklet/finish-coating-compare.md",
+  "asof": "2026-12-30",
+  "q": "코팅하면 물에 강해져요?",
+  "a": "네, 무광과 유광 모두 표지가 긁힘과 물기에 강해져요."
+ },
+ {
+  "howto_id": "finish-kinds",
+  "file": "howto/booklet/finish-kinds.md",
+  "asof": "2026-12-30",
+  "q": "형압의 양각과 음각은 견적 화면에서 어떻게 골라요?",
+  "a": "'앞으로 돌출'은 볼록하게, '뒤로 돌출'은 오목하게 눌러요."
+ },
+ {
+  "howto_id": "finish-kinds",
+  "file": "howto/booklet/finish-kinds.md",
+  "asof": "2026-12-30",
+  "q": "박 파일은 어떻게 보내요?",
+  "a": "박이 들어갈 자리만 먹 100%로 칠한 파일을 따로 보내 주세요."
+ },
+ {
+  "howto_id": "finish-kinds",
+  "file": "howto/booklet/finish-kinds.md",
+  "asof": "2026-12-30",
+  "q": "후가공을 처음 고르는데 무엇부터 보면 돼요?",
+  "a": "견적 화면에서 상품을 먼저 고르면 그 상품에서 고를 수 있는 후가공만 나와요."
+ },
+ {
+  "howto_id": "imagine-binding",
+  "file": "howto/booklet/imagine-binding.md",
+  "asof": "2026-12-30",
+  "q": "PDF가 30쪽이면 무엇으로 묶어요?",
+  "a": "무선책자로 골라 줘요. 30쪽은 4의 배수가 아니어서 중철 대신 무선이에요."
+ },
+ {
+  "howto_id": "imagine-binding",
+  "file": "howto/booklet/imagine-binding.md",
+  "asof": "2026-12-30",
+  "q": "9쪽짜리 PDF도 책이 돼요?",
+  "a": "네, 스프링책자 10쪽으로 맞추고 빈 쪽 1쪽을 더해요."
+ },
+ {
+  "howto_id": "imagine-binding",
+  "file": "howto/booklet/imagine-binding.md",
+  "asof": "2026-12-30",
+  "q": "중철에서 표지를 따로 올리면 쪽수가 바뀌어요?",
+  "a": "네, 내지 쪽수에 표지 4쪽을 더해 세요."
+ },
+ {
+  "howto_id": "imagine-cover",
+  "file": "howto/booklet/imagine-cover.md",
+  "asof": "2026-12-30",
+  "q": "표지 파일 이름에 크기를 적으면 도움이 돼요?",
+  "a": "네, '표지_427.5x297.pdf'처럼 적으면 A4 책 책등을 7.5mm로 읽어요."
+ },
+ {
+  "howto_id": "imagine-cover",
+  "file": "howto/booklet/imagine-cover.md",
+  "asof": "2026-12-30",
+  "q": "앞표지만 있는 PDF도 되나요?",
+  "a": "네, 1쪽짜리 표지 PDF는 앞표지로 봐요."
+ },
+ {
+  "howto_id": "imagine-cover",
+  "file": "howto/booklet/imagine-cover.md",
+  "asof": "2026-12-30",
+  "q": "표지 없이 내지만 올려도 돼요?",
+  "a": "네, 표지 PDF는 골라도 되고 안 골라도 돼요."
+ },
+ {
+  "howto_id": "imagine-size",
+  "file": "howto/booklet/imagine-size.md",
+  "asof": "2026-12-30",
+  "q": "A4 내지가 230×310mm로 저장됐어요. A4로 잡혀요?",
+  "a": "네, A4로 알아봐요."
+ },
+ {
+  "howto_id": "imagine-size",
+  "file": "howto/booklet/imagine-size.md",
+  "asof": "2026-12-30",
+  "q": "정사각형 250×250mm PDF는요?",
+  "a": "A4, B5, A5, B6 어디에도 들지 않아 상담으로 주문해요. 책 모양 미리보기는 볼 수 있어요."
+ },
+ {
+  "howto_id": "imagine-size",
+  "file": "howto/booklet/imagine-size.md",
+  "asof": "2026-12-30",
+  "q": "PDF가 서버로 올라가요?",
+  "a": "주문하기 전까지는 올라가지 않아요. 파일은 내 컴퓨터에만 있어요."
+ },
+ {
+  "howto_id": "offset-binding-choice",
+  "file": "howto/booklet/offset-binding-choice.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 48쪽은 중철로 돼요?",
+  "a": "아니요, 옵셋 중철은 내지 40쪽까지라 무선이나 스프링을 골라 주세요."
+ },
+ {
+  "howto_id": "offset-binding-choice",
+  "file": "howto/booklet/offset-binding-choice.md",
+  "asof": "2026-12-30",
+  "q": "책등에 회사 이름을 넣으려면요?",
+  "a": "무선을 골라요. 중철과 스프링은 책등이 없어요."
+ },
+ {
+  "howto_id": "offset-binding-choice",
+  "file": "howto/booklet/offset-binding-choice.md",
+  "asof": "2026-12-30",
+  "q": "펼쳐 놓고 보는 매뉴얼은 무엇이 맞아요?",
+  "a": "스프링을 골라 주세요."
+ },
+ {
+  "howto_id": "offset-coating",
+  "file": "howto/booklet/offset-coating.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 내지에도 무광 코팅을 넣을 수 있어요?",
+  "a": "네, 코팅할 수 있는 종이면 내지에도 단면이나 양면으로 넣어요."
+ },
+ {
+  "howto_id": "offset-coating",
+  "file": "howto/booklet/offset-coating.md",
+  "asof": "2026-12-30",
+  "q": "모조지 표지에 코팅을 할 수 있어요?",
+  "a": "종이마다 달라요. 코팅할 수 없는 종이를 고르면 견적 화면이 알려 드려요."
+ },
+ {
+  "howto_id": "offset-coating",
+  "file": "howto/booklet/offset-coating.md",
+  "asof": "2026-12-30",
+  "q": "회사소개서 표지 양면 유광 코팅이 돼요?",
+  "a": "네, 표지 코팅에 양면 유광이 있어요."
+ },
+ {
+  "howto_id": "offset-consult-finish",
+  "file": "howto/booklet/offset-consult-finish.md",
+  "asof": "2026-12-30",
+  "q": "회사소개서 뒤표지에 금박을 찍을 수 있어요?",
+  "a": "아니요, 옵셋 책자 박은 앞표지에만 넣어요."
+ },
+ {
+  "howto_id": "offset-consult-finish",
+  "file": "howto/booklet/offset-consult-finish.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 모서리를 둥글게 귀도리할 수 있어요?",
+  "a": "귀도리는 상담으로 받아요. 카카오톡 채널로 문의해 주세요."
+ },
+ {
+  "howto_id": "offset-consult-finish",
+  "file": "howto/booklet/offset-consult-finish.md",
+  "asof": "2026-12-30",
+  "q": "브로슈어 형압은 어떤 종류가 있어요?",
+  "a": "양각과 음각이 있어요."
+ },
+ {
+  "howto_id": "offset-extra-inner",
+  "file": "howto/booklet/offset-extra-inner.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 추가 내지를 단면으로 인쇄할 수 있어요?",
+  "a": "아니요, 추가 내지는 양면 컬러와 양면 흑백 중에서 골라요."
+ },
+ {
+  "howto_id": "offset-extra-inner",
+  "file": "howto/booklet/offset-extra-inner.md",
+  "asof": "2026-12-30",
+  "q": "중철 브로슈어에 추가 내지 8쪽을 넣으면 본 내지는 몇 쪽까지예요?",
+  "a": "둘을 더해 40쪽까지라 본 내지는 32쪽까지예요."
+ },
+ {
+  "howto_id": "offset-extra-inner",
+  "file": "howto/booklet/offset-extra-inner.md",
+  "asof": "2026-12-30",
+  "q": "추가 내지는 몇 쪽까지 넣어요?",
+  "a": "320쪽까지예요."
+ },
+ {
+  "howto_id": "offset-papers-perfect",
+  "file": "howto/booklet/offset-papers-perfect.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 무선 표지로 고를 수 있는 종이는 몇 가지예요?",
+  "a": "7가지예요(스노우지 백색 150~300g, 아트지 백색 150~300g, 랑데뷰 울트라 160~240g 등)."
+ },
+ {
+  "howto_id": "offset-papers-perfect",
+  "file": "howto/booklet/offset-papers-perfect.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 무선 책자 내지로 아트지 몇 g까지 써요?",
+  "a": "아트지 백색 100~200g에서 골라요."
+ },
+ {
+  "howto_id": "offset-papers-perfect",
+  "file": "howto/booklet/offset-papers-perfect.md",
+  "asof": "2026-12-30",
+  "q": "무선 카탈로그 표지를 랑데뷰 울트라로 하면 몇 g이 있어요?",
+  "a": "160~240g에서 골라요."
+ },
+ {
+  "howto_id": "offset-papers-saddle-spring",
+  "file": "howto/booklet/offset-papers-saddle-spring.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 중철 표지로 고를 수 있는 종이는 몇 가지예요?",
+  "a": "10가지예요(스노우지 백색 100~300g, 아트지 백색 100~300g, 랑데뷰 울트라 105~240g 등)."
+ },
+ {
+  "howto_id": "offset-papers-saddle-spring",
+  "file": "howto/booklet/offset-papers-saddle-spring.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 스프링 책자 내지로 아트지 몇 g까지 써요?",
+  "a": "아트지 백색 100~300g에서 골라요."
+ },
+ {
+  "howto_id": "offset-papers-saddle-spring",
+  "file": "howto/booklet/offset-papers-saddle-spring.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그 표지를 랑데뷰 울트라로 하면 몇 g이 있어요?",
+  "a": "105~240g에서 골라요."
+ },
+ {
+  "howto_id": "offset-perfect-rules",
+  "file": "howto/booklet/offset-perfect-rules.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 무선 표지로 120g 종이를 쓸 수 있어요?",
+  "a": "아니요, 120g은 무선 표지로 받지 않아요. 그보다 두꺼운 종이를 골라 주세요."
+ },
+ {
+  "howto_id": "offset-perfect-rules",
+  "file": "howto/booklet/offset-perfect-rules.md",
+  "asof": "2026-12-30",
+  "q": "단행본 무선 제본 내지는 몇 쪽까지예요?",
+  "a": "내지는 640쪽까지, 2쪽 단위로 골라요."
+ },
+ {
+  "howto_id": "offset-perfect-rules",
+  "file": "howto/booklet/offset-perfect-rules.md",
+  "asof": "2026-12-30",
+  "q": "얇은 회사소개서를 무선으로 묶을 수 있어요?",
+  "a": "책등이 1.2mm보다 두꺼워야 해요. 더 얇으면 중철이나 스프링을 골라 주세요."
+ },
+ {
+  "howto_id": "offset-print-sides",
+  "file": "howto/booklet/offset-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "회사소개서 표지를 흑백으로 인쇄할 수 있어요?",
+  "a": "네, 표지 인쇄에 양면 흑백과 단면 흑백이 있어요."
+ },
+ {
+  "howto_id": "offset-print-sides",
+  "file": "howto/booklet/offset-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 내지를 흑백으로 할 수 있어요?",
+  "a": "네, 내지는 양면 흑백도 골라요."
+ },
+ {
+  "howto_id": "offset-print-sides",
+  "file": "howto/booklet/offset-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 교재 내지 단면 흑백은 돼요?",
+  "a": "옵셋 책자 내지는 양면만 있어요. 단면이 필요하면 소량책자에서 주문해 주세요."
+ },
+ {
+  "howto_id": "offset-qty-range",
+  "file": "howto/booklet/offset-qty-range.md",
+  "asof": "2026-12-30",
+  "q": "회사소개서 100부는 어디서 주문해요?",
+  "a": "옵셋 책자는 300부부터라 100부는 소량책자에서 주문해 주세요."
+ },
+ {
+  "howto_id": "offset-qty-range",
+  "file": "howto/booklet/offset-qty-range.md",
+  "asof": "2026-12-30",
+  "q": "브로슈어를 40,000부 찍을 수 있어요?",
+  "a": "견적 화면은 20,000부까지예요. 더 많으면 상담해 주세요."
+ },
+ {
+  "howto_id": "offset-qty-range",
+  "file": "howto/booklet/offset-qty-range.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 카탈로그 출고일을 당기면 금액이 바뀌어요?",
+  "a": "아니요, 옵셋 책자는 출고일에 따라 금액이 달라지지 않아요."
+ },
+ {
+  "howto_id": "offset-saddle-pages",
+  "file": "howto/booklet/offset-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 중철 44쪽은 주문할 수 있어요?",
+  "a": "아니요, 옵셋 중철은 내지 40쪽까지예요. 44쪽이면 무선을 골라 주세요."
+ },
+ {
+  "howto_id": "offset-saddle-pages",
+  "file": "howto/booklet/offset-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "회사소개서 중철 18쪽은요?",
+  "a": "중철은 4쪽 단위라 18쪽은 고를 수 없어요. 16쪽이나 20쪽으로 맞춰 주세요."
+ },
+ {
+  "howto_id": "offset-saddle-pages",
+  "file": "howto/booklet/offset-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "두꺼운 종이로 중철 카탈로그를 만들 수 있어요?",
+  "a": "책 두께가 3mm보다 얇으면 돼요. 그보다 두꺼우면 견적 화면이 무선으로 바꾸라고 알려 드려요."
+ },
+ {
+  "howto_id": "offset-spring-options",
+  "file": "howto/booklet/offset-spring-options.md",
+  "asof": "2026-12-30",
+  "q": "옵셋 스프링 교재에 투명 커버를 앞뒤로 넣을 수 있어요?",
+  "a": "네, 앞뒤 모두 넣는 것을 고를 수 있어요."
+ },
+ {
+  "howto_id": "offset-spring-options",
+  "file": "howto/booklet/offset-spring-options.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그에 스프링 색을 고를 수 있어요?",
+  "a": "아니요, 스프링 색과 투명 커버는 스프링 제본에서만 골라요."
+ },
+ {
+  "howto_id": "offset-spring-options",
+  "file": "howto/booklet/offset-spring-options.md",
+  "asof": "2026-12-30",
+  "q": "스프링 자료집 내지는 몇 쪽 단위예요?",
+  "a": "2쪽 단위예요."
+ },
+ {
+  "howto_id": "pages-hardcover",
+  "file": "howto/booklet/pages-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "양장제본 45쪽 원고는 몇 쪽으로 맞춰요?",
+  "a": "46쪽으로 맞춰요. 남는 쪽은 백지예요."
+ },
+ {
+  "howto_id": "pages-hardcover",
+  "file": "howto/booklet/pages-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "양장제본을 600부 하려면요?",
+  "a": "견적 화면은 500부까지예요. 더 많으면 대량 양장제본으로 상담해 주세요."
+ },
+ {
+  "howto_id": "pages-hardcover",
+  "file": "howto/booklet/pages-hardcover.md",
+  "asof": "2026-12-30",
+  "q": "양장 표지에 코팅을 넣을 수 있어요?",
+  "a": "네, 표지 바깥 면에 유광이나 무광 코팅을 넣어요."
+ },
+ {
+  "howto_id": "pages-perfect-bound",
+  "file": "howto/booklet/pages-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 25쪽 원고는 몇 쪽으로 주문해요?",
+  "a": "26쪽으로 주문해요. 마지막 한 쪽은 백지로 들어가요."
+ },
+ {
+  "howto_id": "pages-perfect-bound",
+  "file": "howto/booklet/pages-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "무선책자를 500쪽보다 두껍게 만들 수 있어요?",
+  "a": "견적 화면에서는 500쪽까지 고를 수 있어요. 더 두꺼우면 상담해 주세요."
+ },
+ {
+  "howto_id": "pages-perfect-bound",
+  "file": "howto/booklet/pages-perfect-bound.md",
+  "asof": "2026-12-30",
+  "q": "무선책자 견적 화면의 처음 쪽수는 몇 쪽이에요?",
+  "a": "100쪽이에요. 원고 쪽수에 맞게 바꿔 주세요."
+ },
+ {
+  "howto_id": "pages-saddle-stitch",
+  "file": "howto/booklet/pages-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 30쪽 원고는 몇 쪽으로 맞춰요?",
+  "a": "32쪽으로 맞춰요. 남는 2쪽은 백지로 들어가요."
+ },
+ {
+  "howto_id": "pages-saddle-stitch",
+  "file": "howto/booklet/pages-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "중철책자를 44쪽으로 만들 수 있어요?",
+  "a": "소량 중철은 40쪽까지예요. 그보다 많으면 무선이나 스프링을 골라 주세요."
+ },
+ {
+  "howto_id": "pages-saddle-stitch",
+  "file": "howto/booklet/pages-saddle-stitch.md",
+  "asof": "2026-12-30",
+  "q": "중철책자 쪽수에 표지도 들어가요?",
+  "a": "네, 중철책자는 표지도 쪽수에 들어가요. 4쪽부터 주문해요."
+ },
+ {
+  "howto_id": "pages-twin-ring",
+  "file": "howto/booklet/pages-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 7쪽 원고는 몇 쪽으로 주문해요?",
+  "a": "8쪽으로 주문해요. 남는 한 쪽은 백지예요."
+ },
+ {
+  "howto_id": "pages-twin-ring",
+  "file": "howto/booklet/pages-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자에 박을 넣을 수 있어요?",
+  "a": "아니요. 스프링책자는 박, 형압, 에폭시를 받지 않아요."
+ },
+ {
+  "howto_id": "pages-twin-ring",
+  "file": "howto/booklet/pages-twin-ring.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자 500쪽은 한 권으로 묶여요?",
+  "a": "네, 견적 화면에서 500쪽까지 고를 수 있어요."
+ },
+ {
+  "howto_id": "preset-artbook",
+  "file": "howto/booklet/preset-artbook.md",
+  "asof": "2026-12-30",
+  "q": "작품집 책자를 B5 말고 다른 크기로 해도 돼요?",
+  "a": "네, A4, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-artbook",
+  "file": "howto/booklet/preset-artbook.md",
+  "asof": "2026-12-30",
+  "q": "작품집 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 48쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-artbook",
+  "file": "howto/booklet/preset-artbook.md",
+  "asof": "2026-12-30",
+  "q": "소량 양장제본에는 작품집 말고 어떤 사양 링크가 있어요?",
+  "a": "기념집 A4 80쪽과 졸업앨범 A4 60쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-brochure",
+  "file": "howto/booklet/preset-brochure.md",
+  "asof": "2026-12-30",
+  "q": "브로슈어 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-brochure",
+  "file": "howto/booklet/preset-brochure.md",
+  "asof": "2026-12-30",
+  "q": "브로슈어 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 12쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-brochure",
+  "file": "howto/booklet/preset-brochure.md",
+  "asof": "2026-12-30",
+  "q": "중철책자에는 브로슈어 말고 어떤 사양 링크가 있어요?",
+  "a": "소식지 A4 16쪽과 행사 안내서 A5 16쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-catalog",
+  "file": "howto/booklet/preset-catalog.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-catalog",
+  "file": "howto/booklet/preset-catalog.md",
+  "asof": "2026-12-30",
+  "q": "카탈로그 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 32쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-catalog",
+  "file": "howto/booklet/preset-catalog.md",
+  "asof": "2026-12-30",
+  "q": "무선책자에는 카탈로그 말고 어떤 사양 링크가 있어요?",
+  "a": "보고서 A4 40쪽, 소설 A5 200쪽과 포트폴리오 A4 48쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-graduation",
+  "file": "howto/booklet/preset-graduation.md",
+  "asof": "2026-12-30",
+  "q": "졸업앨범 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-graduation",
+  "file": "howto/booklet/preset-graduation.md",
+  "asof": "2026-12-30",
+  "q": "졸업앨범 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 60쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-graduation",
+  "file": "howto/booklet/preset-graduation.md",
+  "asof": "2026-12-30",
+  "q": "소량 양장제본에는 졸업앨범 말고 어떤 사양 링크가 있어요?",
+  "a": "기념집 A4 80쪽과 작품집 B5 48쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-manual",
+  "file": "howto/booklet/preset-manual.md",
+  "asof": "2026-12-30",
+  "q": "매뉴얼 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-manual",
+  "file": "howto/booklet/preset-manual.md",
+  "asof": "2026-12-30",
+  "q": "매뉴얼 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 60쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-manual",
+  "file": "howto/booklet/preset-manual.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자에는 매뉴얼 말고 어떤 사양 링크가 있어요?",
+  "a": "교재 A4 100쪽과 플래너 A5 120쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-memorial",
+  "file": "howto/booklet/preset-memorial.md",
+  "asof": "2026-12-30",
+  "q": "기념집 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-memorial",
+  "file": "howto/booklet/preset-memorial.md",
+  "asof": "2026-12-30",
+  "q": "기념집 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 80쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-memorial",
+  "file": "howto/booklet/preset-memorial.md",
+  "asof": "2026-12-30",
+  "q": "소량 양장제본에는 기념집 말고 어떤 사양 링크가 있어요?",
+  "a": "졸업앨범 A4 60쪽과 작품집 B5 48쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-newsletter",
+  "file": "howto/booklet/preset-newsletter.md",
+  "asof": "2026-12-30",
+  "q": "소식지 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-newsletter",
+  "file": "howto/booklet/preset-newsletter.md",
+  "asof": "2026-12-30",
+  "q": "소식지 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 16쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-newsletter",
+  "file": "howto/booklet/preset-newsletter.md",
+  "asof": "2026-12-30",
+  "q": "중철책자에는 소식지 말고 어떤 사양 링크가 있어요?",
+  "a": "브로슈어 A4 12쪽과 행사 안내서 A5 16쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-novel",
+  "file": "howto/booklet/preset-novel.md",
+  "asof": "2026-12-30",
+  "q": "소설 책자를 A5 말고 다른 크기로 해도 돼요?",
+  "a": "네, A4, B5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-novel",
+  "file": "howto/booklet/preset-novel.md",
+  "asof": "2026-12-30",
+  "q": "소설 내지를 양면칼라로 바꿀 수 있어요?",
+  "a": "네, 200쪽 그대로 내지 인쇄 칸에서 양면칼라를 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-novel",
+  "file": "howto/booklet/preset-novel.md",
+  "asof": "2026-12-30",
+  "q": "무선책자에는 소설 말고 어떤 사양 링크가 있어요?",
+  "a": "보고서 A4 40쪽, 포트폴리오 A4 48쪽과 카탈로그 A4 32쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-planner",
+  "file": "howto/booklet/preset-planner.md",
+  "asof": "2026-12-30",
+  "q": "플래너 책자를 A5 말고 다른 크기로 해도 돼요?",
+  "a": "네, A4, B5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-planner",
+  "file": "howto/booklet/preset-planner.md",
+  "asof": "2026-12-30",
+  "q": "플래너 내지를 양면칼라로 바꿀 수 있어요?",
+  "a": "네, 120쪽 그대로 내지 인쇄 칸에서 양면칼라를 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-planner",
+  "file": "howto/booklet/preset-planner.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자에는 플래너 말고 어떤 사양 링크가 있어요?",
+  "a": "교재 A4 100쪽과 매뉴얼 A4 60쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-portfolio",
+  "file": "howto/booklet/preset-portfolio.md",
+  "asof": "2026-12-30",
+  "q": "포트폴리오 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-portfolio",
+  "file": "howto/booklet/preset-portfolio.md",
+  "asof": "2026-12-30",
+  "q": "포트폴리오 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 48쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-portfolio",
+  "file": "howto/booklet/preset-portfolio.md",
+  "asof": "2026-12-30",
+  "q": "무선책자에는 포트폴리오 말고 어떤 사양 링크가 있어요?",
+  "a": "보고서 A4 40쪽, 소설 A5 200쪽과 카탈로그 A4 32쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-program",
+  "file": "howto/booklet/preset-program.md",
+  "asof": "2026-12-30",
+  "q": "행사 안내서 책자를 A5 말고 다른 크기로 해도 돼요?",
+  "a": "네, A4, B5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-program",
+  "file": "howto/booklet/preset-program.md",
+  "asof": "2026-12-30",
+  "q": "행사 안내서 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 16쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-program",
+  "file": "howto/booklet/preset-program.md",
+  "asof": "2026-12-30",
+  "q": "중철책자에는 행사 안내서 말고 어떤 사양 링크가 있어요?",
+  "a": "소식지 A4 16쪽과 브로슈어 A4 12쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-report",
+  "file": "howto/booklet/preset-report.md",
+  "asof": "2026-12-30",
+  "q": "보고서 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-report",
+  "file": "howto/booklet/preset-report.md",
+  "asof": "2026-12-30",
+  "q": "보고서 내지를 양면흑백으로 바꿀 수 있어요?",
+  "a": "네, 40쪽 그대로 내지 인쇄 칸에서 양면흑백을 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-report",
+  "file": "howto/booklet/preset-report.md",
+  "asof": "2026-12-30",
+  "q": "무선책자에는 보고서 말고 어떤 사양 링크가 있어요?",
+  "a": "소설 A5 200쪽, 포트폴리오 A4 48쪽과 카탈로그 A4 32쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "preset-textbook",
+  "file": "howto/booklet/preset-textbook.md",
+  "asof": "2026-12-30",
+  "q": "교재 책자를 A4 말고 다른 크기로 해도 돼요?",
+  "a": "네, B5, A5, B6로 바꾸거나 127×182mm~210×297mm 안에서 크기를 직접 적어요."
+ },
+ {
+  "howto_id": "preset-textbook",
+  "file": "howto/booklet/preset-textbook.md",
+  "asof": "2026-12-30",
+  "q": "교재 내지를 양면칼라로 바꿀 수 있어요?",
+  "a": "네, 100쪽 그대로 내지 인쇄 칸에서 양면칼라를 고르면 돼요."
+ },
+ {
+  "howto_id": "preset-textbook",
+  "file": "howto/booklet/preset-textbook.md",
+  "asof": "2026-12-30",
+  "q": "스프링책자에는 교재 말고 어떤 사양 링크가 있어요?",
+  "a": "매뉴얼 A4 60쪽과 플래너 A5 120쪽 사양으로 여는 링크가 있어요."
+ },
+ {
+  "howto_id": "flyer-postcard-coating",
+  "file": "howto/sheet/flyer-postcard-coating.md",
+  "asof": "2026-12-30",
+  "q": "전단 아트지 100g에 코팅이 돼요?",
+  "a": "아니요, 전단 아트지는 150~300g에서 코팅을 골라요."
+ },
+ {
+  "howto_id": "flyer-postcard-coating",
+  "file": "howto/sheet/flyer-postcard-coating.md",
+  "asof": "2026-12-30",
+  "q": "엽서 앞뒤 모두 코팅할 수 있어요?",
+  "a": "네, 양면 코팅을 골라요."
+ },
+ {
+  "howto_id": "flyer-postcard-coating",
+  "file": "howto/sheet/flyer-postcard-coating.md",
+  "asof": "2026-12-30",
+  "q": "낱장출력 문서에 코팅을 넣을 수 있어요?",
+  "a": "아니요, 낱장출력은 코팅이 없어요."
+ },
+ {
+  "howto_id": "flyer-sizes",
+  "file": "howto/sheet/flyer-sizes.md",
+  "asof": "2026-12-30",
+  "q": "A3 전단은 한 번에 몇 장까지예요?",
+  "a": "500장까지예요. 더 많으면 상담해 주세요."
+ },
+ {
+  "howto_id": "flyer-sizes",
+  "file": "howto/sheet/flyer-sizes.md",
+  "asof": "2026-12-30",
+  "q": "정사각 200×200mm 전단은 어느 금액이에요?",
+  "a": "A4 금액이에요."
+ },
+ {
+  "howto_id": "flyer-sizes",
+  "file": "howto/sheet/flyer-sizes.md",
+  "asof": "2026-12-30",
+  "q": "전단 직접 입력은 몇 mm부터 돼요?",
+  "a": "100×100mm예요."
+ },
+ {
+  "howto_id": "leaflet-coating",
+  "file": "howto/sheet/leaflet-coating.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 벨벳 코팅이 돼요?",
+  "a": "아니요, 벨벳 코팅은 견적 화면에서 고를 수 없어요."
+ },
+ {
+  "howto_id": "leaflet-coating",
+  "file": "howto/sheet/leaflet-coating.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 한 면만 무광 코팅할 수 있어요?",
+  "a": "네, 단면무광코팅을 골라요."
+ },
+ {
+  "howto_id": "leaflet-coating",
+  "file": "howto/sheet/leaflet-coating.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 엠보 코팅은 양면도 있어요?",
+  "a": "엠보 코팅은 단면만 있어요."
+ },
+ {
+  "howto_id": "leaflet-crease-perf",
+  "file": "howto/sheet/leaflet-crease-perf.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 쿠폰 자리에 미싱을 넣어 주나요?",
+  "a": "네, 1줄미싱, 2줄미싱과 3줄미싱 중에서 골라요."
+ },
+ {
+  "howto_id": "leaflet-crease-perf",
+  "file": "howto/sheet/leaflet-crease-perf.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 오시는 6줄도 돼요?",
+  "a": "견적 화면은 5줄오시까지예요."
+ },
+ {
+  "howto_id": "leaflet-crease-perf",
+  "file": "howto/sheet/leaflet-crease-perf.md",
+  "asof": "2026-12-30",
+  "q": "리플렛에 일련번호를 찍을 수 있어요?",
+  "a": "넘버링은 견적 화면에서 고를 수 없어요. 필요하면 상담해 주세요."
+ },
+ {
+  "howto_id": "leaflet-custom-size",
+  "file": "howto/sheet/leaflet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "150×150mm 정사각 리플렛은 어느 규격 금액이에요?",
+  "a": "디지털이면 B5 금액이에요."
+ },
+ {
+  "howto_id": "leaflet-custom-size",
+  "file": "howto/sheet/leaflet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "리플렛을 700×1000mm로 만들 수 있어요?",
+  "a": "온라인은 600×900mm까지예요. 더 크면 따로 견적을 드려요."
+ },
+ {
+  "howto_id": "leaflet-custom-size",
+  "file": "howto/sheet/leaflet-custom-size.md",
+  "asof": "2026-12-30",
+  "q": "100×200mm 리플렛도 돼요?",
+  "a": "짧은 변 100mm가 최소 105mm보다 작아 온라인으로는 받지 않아요."
+ },
+ {
+  "howto_id": "leaflet-foil-emboss",
+  "file": "howto/sheet/leaflet-foil-emboss.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 금박은 유광과 무광 중에 골라요?",
+  "a": "네, 견적 화면 박 칸에서 금박(유광)이나 금박(무광)을 골라요."
+ },
+ {
+  "howto_id": "leaflet-foil-emboss",
+  "file": "howto/sheet/leaflet-foil-emboss.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 형압을 뒤로 들어가게 할 수 있어요?",
+  "a": "네, 음각(뒤로돌출)을 골라요."
+ },
+ {
+  "howto_id": "leaflet-foil-emboss",
+  "file": "howto/sheet/leaflet-foil-emboss.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 양면에 에폭시를 넣을 수 있어요?",
+  "a": "에폭시는 단면만 있어요."
+ },
+ {
+  "howto_id": "leaflet-folds",
+  "file": "howto/sheet/leaflet-folds.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 대문접지가 있어요?",
+  "a": "네, 대문접지를 골라요."
+ },
+ {
+  "howto_id": "leaflet-folds",
+  "file": "howto/sheet/leaflet-folds.md",
+  "asof": "2026-12-30",
+  "q": "스노우 200g 리플렛을 3단으로 접으면 오시가 필요해요?",
+  "a": "네, 스노우지는 150g보다 두꺼우면 오시가 필요해서 3단접지+오시로 골라요."
+ },
+ {
+  "howto_id": "leaflet-folds",
+  "file": "howto/sheet/leaflet-folds.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 병풍 접지는 몇 단까지 있어요?",
+  "a": "병풍4단, 병풍5단, 병풍6단이 있어요."
+ },
+ {
+  "howto_id": "leaflet-papers",
+  "file": "howto/sheet/leaflet-papers.md",
+  "asof": "2026-12-30",
+  "q": "리플렛을 랑데뷰로 만들 수 있어요?",
+  "a": "네, 랑데뷰 울트라 105~240g, 랑데뷰 내추럴 105~240g에서 골라요."
+ },
+ {
+  "howto_id": "leaflet-papers",
+  "file": "howto/sheet/leaflet-papers.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 모조지는 몇 g까지예요?",
+  "a": "백색모조 80~260g, 미색모조 80, 100g에서 골라요."
+ },
+ {
+  "howto_id": "leaflet-papers",
+  "file": "howto/sheet/leaflet-papers.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 종이를 바꾸면 접지는 그대로예요?",
+  "a": "견적 화면에서 종이와 접지를 따로 골라요."
+ },
+ {
+  "howto_id": "leaflet-sizes-method",
+  "file": "howto/sheet/leaflet-sizes-method.md",
+  "asof": "2026-12-30",
+  "q": "A2 리플렛을 디지털로 찍을 수 있어요?",
+  "a": "아니요, A3보다 큰 규격은 옵셋으로 찍어요."
+ },
+ {
+  "howto_id": "leaflet-sizes-method",
+  "file": "howto/sheet/leaflet-sizes-method.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 크기는 접은 크기로 골라요?",
+  "a": "펼친 크기로 골라요. 펼쳤을 때 A4인 3단 리플렛이면 A4를 골라요."
+ },
+ {
+  "howto_id": "leaflet-sizes-method",
+  "file": "howto/sheet/leaflet-sizes-method.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 흑백 인쇄가 있어요?",
+  "a": "리플렛은 단면 컬러와 양면 컬러 두 가지예요."
+ },
+ {
+  "howto_id": "leaflet-work-sizes",
+  "file": "howto/sheet/leaflet-work-sizes.md",
+  "asof": "2026-12-30",
+  "q": "B4 리플렛 파일은 몇 mm로 만들어요?",
+  "a": "261×368mm로 만들어요."
+ },
+ {
+  "howto_id": "leaflet-work-sizes",
+  "file": "howto/sheet/leaflet-work-sizes.md",
+  "asof": "2026-12-30",
+  "q": "A3 리플렛 펼친 크기는요?",
+  "a": "297×420mm예요."
+ },
+ {
+  "howto_id": "leaflet-work-sizes",
+  "file": "howto/sheet/leaflet-work-sizes.md",
+  "asof": "2026-12-30",
+  "q": "리플렛 파일 해상도는 얼마로 해요?",
+  "a": "300dpi 이상으로 넣어 주세요."
+ },
+ {
+  "howto_id": "loose-sheet-sizes",
+  "file": "howto/sheet/loose-sheet-sizes.md",
+  "asof": "2026-12-30",
+  "q": "낱장출력 B5는 몇 mm예요?",
+  "a": "188×257mm예요."
+ },
+ {
+  "howto_id": "loose-sheet-sizes",
+  "file": "howto/sheet/loose-sheet-sizes.md",
+  "asof": "2026-12-30",
+  "q": "낱장출력 20쪽을 양면으로 뽑으면 종이는 몇 장이에요?",
+  "a": "한 부에 10장이에요."
+ },
+ {
+  "howto_id": "loose-sheet-sizes",
+  "file": "howto/sheet/loose-sheet-sizes.md",
+  "asof": "2026-12-30",
+  "q": "낱장출력 600부도 돼요?",
+  "a": "온라인은 500부까지예요. 더 많으면 상담해 주세요."
+ },
+ {
+  "howto_id": "postcard-sizes",
+  "file": "howto/sheet/postcard-sizes.md",
+  "asof": "2026-12-30",
+  "q": "엽서 뒷면에도 인쇄할 수 있어요?",
+  "a": "네, 양면을 골라요."
+ },
+ {
+  "howto_id": "postcard-sizes",
+  "file": "howto/sheet/postcard-sizes.md",
+  "asof": "2026-12-30",
+  "q": "엽서 직접 입력 크기는 얼마부터예요?",
+  "a": "100×100mm부터예요."
+ },
+ {
+  "howto_id": "postcard-sizes",
+  "file": "howto/sheet/postcard-sizes.md",
+  "asof": "2026-12-30",
+  "q": "엽서 견적 화면 처음 종이는 뭐예요?",
+  "a": "랑데뷰 240g으로 열려요."
+ },
+ {
+  "howto_id": "poster-coating",
+  "file": "howto/sheet/poster-coating.md",
+  "asof": "2026-12-30",
+  "q": "포스터 아트지 150g에 코팅할 수 있어요?",
+  "a": "아니요, 포스터는 150g 이하 종이에 코팅을 넣지 않아요."
+ },
+ {
+  "howto_id": "poster-coating",
+  "file": "howto/sheet/poster-coating.md",
+  "asof": "2026-12-30",
+  "q": "포스터 모조지에 코팅이 돼요?",
+  "a": "아니요, 모조 계열 종이는 포스터 코팅을 받지 않아요."
+ },
+ {
+  "howto_id": "poster-coating",
+  "file": "howto/sheet/poster-coating.md",
+  "asof": "2026-12-30",
+  "q": "포스터 양면 유광 코팅이 있어요?",
+  "a": "네, 양면 유광을 골라요."
+ },
+ {
+  "howto_id": "poster-sizes",
+  "file": "howto/sheet/poster-sizes.md",
+  "asof": "2026-12-30",
+  "q": "포스터 A2 작업 사이즈는요?",
+  "a": "424×598mm예요."
+ },
+ {
+  "howto_id": "poster-sizes",
+  "file": "howto/sheet/poster-sizes.md",
+  "asof": "2026-12-30",
+  "q": "포스터를 A1로 만들 수 있어요?",
+  "a": "포스터 규격은 B2까지예요. A1은 리플렛(옵셋) 규격에 있어요."
+ },
+ {
+  "howto_id": "poster-sizes",
+  "file": "howto/sheet/poster-sizes.md",
+  "asof": "2026-12-30",
+  "q": "포스터 B3 크기는요?",
+  "a": "360×500mm예요."
+ },
+ {
+  "howto_id": "sheet-papers",
+  "file": "howto/sheet/sheet-papers.md",
+  "asof": "2026-12-30",
+  "q": "포스터 스노우는 몇 g부터예요?",
+  "a": "포스터 스노우는 120~300g이에요. 전단 스노우는 100~300g이에요."
+ },
+ {
+  "howto_id": "sheet-papers",
+  "file": "howto/sheet/sheet-papers.md",
+  "asof": "2026-12-30",
+  "q": "낱장출력에 반누보를 쓸 수 있어요?",
+  "a": "네, 반누보 227g을 골라요."
+ },
+ {
+  "howto_id": "sheet-papers",
+  "file": "howto/sheet/sheet-papers.md",
+  "asof": "2026-12-30",
+  "q": "엽서 견적 화면은 어떤 종이로 열려요?",
+  "a": "A5 랑데뷰 울트라 240g으로 열려요."
+ },
+ {
+  "howto_id": "use-menu",
+  "file": "howto/sheet/use-menu.md",
+  "asof": "2026-12-30",
+  "q": "메뉴판을 두꺼운 종이로 접어도 갈라지지 않아요?",
+  "a": "스노우지, 아트지, 모조지 같은 종이는 150g, 아르떼, 랑데뷰 같은 고급지는 130g보다 두꺼우면 오시를 함께 넣어 갈라짐을 막아요."
+ },
+ {
+  "howto_id": "use-menu",
+  "file": "howto/sheet/use-menu.md",
+  "asof": "2026-12-30",
+  "q": "메뉴판에 물이 묻어도 괜찮게 하려면요?",
+  "a": "코팅을 고르면 긁힘과 물기에 강해져요. 리플렛은 무광, 유광 코팅을 골라요."
+ },
+ {
+  "howto_id": "use-menu",
+  "file": "howto/sheet/use-menu.md",
+  "asof": "2026-12-30",
+  "q": "펼치면 양쪽 문처럼 열리는 메뉴판도 돼요?",
+  "a": "네, 대문접지로 하면 돼요. 리플렛 견적 화면에서 골라요."
+ },
+ {
+  "howto_id": "card-business-card-options",
+  "file": "howto/card/card-business-card-options.md",
+  "asof": "2026-12-30",
+  "q": "일반지 명함은 몇 장부터 주문해요?",
+  "a": "500장이에요."
+ },
+ {
+  "howto_id": "card-business-card-options",
+  "file": "howto/card/card-business-card-options.md",
+  "asof": "2026-12-30",
+  "q": "일반지 명함 귀도리가 돼요?",
+  "a": "네, 귀도리를 고를 수 있어요."
+ },
+ {
+  "howto_id": "card-business-card-options",
+  "file": "howto/card/card-business-card-options.md",
+  "asof": "2026-12-30",
+  "q": "일반지 명함은 언제 출고돼요?",
+  "a": "3영업일에 출고해요."
+ },
+ {
+  "howto_id": "card-digital-card-options",
+  "file": "howto/card/card-digital-card-options.md",
+  "asof": "2026-12-30",
+  "q": "디지털 명함은 몇 장부터 주문해요?",
+  "a": "100장이에요."
+ },
+ {
+  "howto_id": "card-digital-card-options",
+  "file": "howto/card/card-digital-card-options.md",
+  "asof": "2026-12-30",
+  "q": "디지털 명함 귀도리가 돼요?",
+  "a": "아니요, 귀도리는 일반지 명함과 고급지 명함에서 골라요."
+ },
+ {
+  "howto_id": "card-digital-card-options",
+  "file": "howto/card/card-digital-card-options.md",
+  "asof": "2026-12-30",
+  "q": "디지털 명함은 언제 출고돼요?",
+  "a": "2영업일에 출고해요. 긴급은 1영업일이에요."
+ },
+ {
+  "howto_id": "card-many-people",
+  "file": "howto/card/card-many-people.md",
+  "asof": "2026-12-30",
+  "q": "명함 60명분을 한 번에 주문할 수 있어요?",
+  "a": "한 품목에 50건까지라 품목을 나눠 담아 주세요."
+ },
+ {
+  "howto_id": "card-many-people",
+  "file": "howto/card/card-many-people.md",
+  "asof": "2026-12-30",
+  "q": "사람마다 명함 수량을 다르게 할 수 있어요?",
+  "a": "한 품목 안에서는 모든 건의 수량이 같아요. 수량이 다른 분은 품목을 따로 담아 주세요."
+ },
+ {
+  "howto_id": "card-many-people",
+  "file": "howto/card/card-many-people.md",
+  "asof": "2026-12-30",
+  "q": "명함 파일 12개를 올리려면요?",
+  "a": "품목 하나에 10개까지라 ZIP으로 묶어 올려 주세요."
+ },
+ {
+  "howto_id": "card-premium-card-options",
+  "file": "howto/card/card-premium-card-options.md",
+  "asof": "2026-12-30",
+  "q": "고급지 명함은 몇 장부터 주문해요?",
+  "a": "200장이에요."
+ },
+ {
+  "howto_id": "card-premium-card-options",
+  "file": "howto/card/card-premium-card-options.md",
+  "asof": "2026-12-30",
+  "q": "고급지 명함 귀도리가 돼요?",
+  "a": "네, 귀도리를 고를 수 있어요."
+ },
+ {
+  "howto_id": "card-premium-card-options",
+  "file": "howto/card/card-premium-card-options.md",
+  "asof": "2026-12-30",
+  "q": "고급지 명함은 언제 출고돼요?",
+  "a": "3영업일에 출고해요."
+ },
+ {
+  "howto_id": "card-size-file",
+  "file": "howto/card/card-size-file.md",
+  "asof": "2026-12-30",
+  "q": "명함 작업 사이즈는 94×54mm가 맞아요?",
+  "a": "네, 완성 90×50mm에 사방 2mm를 더한 94×54mm예요."
+ },
+ {
+  "howto_id": "card-size-file",
+  "file": "howto/card/card-size-file.md",
+  "asof": "2026-12-30",
+  "q": "명함 글자는 어디까지 넣어요?",
+  "a": "재단선에서 5mm 이상 안쪽, 80×40mm 안에 넣어 주세요."
+ },
+ {
+  "howto_id": "card-size-file",
+  "file": "howto/card/card-size-file.md",
+  "asof": "2026-12-30",
+  "q": "디지털 명함도 크기가 같아요?",
+  "a": "네, 모두 90×50mm예요."
+ },
+ {
+  "howto_id": "use-invitation",
+  "file": "howto/card/use-invitation.md",
+  "asof": "2026-12-30",
+  "q": "금빛이 도는 청첩장 종이가 있어요?",
+  "a": "네, 스타드림 골드가 금빛 펄 종이예요. 지금은 고급지 명함(90×50mm)에서만 고를 수 있어요. 청첩장 크기로 만들려면 카카오톡 채널로 상담해 주세요."
+ },
+ {
+  "howto_id": "use-invitation",
+  "file": "howto/card/use-invitation.md",
+  "asof": "2026-12-30",
+  "q": "청첩장에 금박을 넣을 때 주의할 점은요?",
+  "a": "0.3mm보다 가는 선이나 아주 작은 글씨는 뭉칠 수 있어요."
+ },
+ {
+  "howto_id": "use-invitation",
+  "file": "howto/card/use-invitation.md",
+  "asof": "2026-12-30",
+  "q": "초대장 종이는 코팅지가 좋아요?",
+  "a": "사진이나 색을 선명하게 보이려면 코팅지가 좋아요. 스노우지는 무광 코팅지라 반사가 적고, 반누보 화이트는 촉감이 부드러우면서 색이 선명해요."
+ },
+ {
+  "howto_id": "envelope-jacket-sizes",
+  "file": "howto/sticker-envelope/envelope-jacket-sizes.md",
+  "asof": "2026-12-30",
+  "q": "흑백 자켓봉투에도 양면테이프를 붙일 수 있어요?",
+  "a": "아니요, 양면테이프는 칼라 봉투에만 붙여요."
+ },
+ {
+  "howto_id": "envelope-jacket-sizes",
+  "file": "howto/sticker-envelope/envelope-jacket-sizes.md",
+  "asof": "2026-12-30",
+  "q": "칼라 자켓봉투는 몇 장부터 주문해요?",
+  "a": "크기와 종이에 따라 500장부터예요."
+ },
+ {
+  "howto_id": "envelope-jacket-sizes",
+  "file": "howto/sticker-envelope/envelope-jacket-sizes.md",
+  "asof": "2026-12-30",
+  "q": "자켓봉투 칼라와 흑백은 인쇄가 어떻게 달라요?",
+  "a": "칼라는 단면 칼라, 흑백은 단면 흑백이에요."
+ },
+ {
+  "howto_id": "envelope-large-sizes",
+  "file": "howto/sticker-envelope/envelope-large-sizes.md",
+  "asof": "2026-12-30",
+  "q": "흑백 대봉투에도 양면테이프를 붙일 수 있어요?",
+  "a": "아니요, 양면테이프는 칼라 봉투에만 붙여요."
+ },
+ {
+  "howto_id": "envelope-large-sizes",
+  "file": "howto/sticker-envelope/envelope-large-sizes.md",
+  "asof": "2026-12-30",
+  "q": "칼라 대봉투는 몇 장부터 주문해요?",
+  "a": "500장부터예요."
+ },
+ {
+  "howto_id": "envelope-large-sizes",
+  "file": "howto/sticker-envelope/envelope-large-sizes.md",
+  "asof": "2026-12-30",
+  "q": "대봉투 칼라와 흑백은 인쇄가 어떻게 달라요?",
+  "a": "칼라는 단면 칼라, 흑백은 단면 흑백이에요."
+ },
+ {
+  "howto_id": "envelope-medium-sizes",
+  "file": "howto/sticker-envelope/envelope-medium-sizes.md",
+  "asof": "2026-12-30",
+  "q": "흑백 중봉투에도 양면테이프를 붙일 수 있어요?",
+  "a": "아니요, 양면테이프는 칼라 봉투에만 붙여요."
+ },
+ {
+  "howto_id": "envelope-medium-sizes",
+  "file": "howto/sticker-envelope/envelope-medium-sizes.md",
+  "asof": "2026-12-30",
+  "q": "칼라 중봉투는 몇 장부터 주문해요?",
+  "a": "1,000장부터예요."
+ },
+ {
+  "howto_id": "envelope-medium-sizes",
+  "file": "howto/sticker-envelope/envelope-medium-sizes.md",
+  "asof": "2026-12-30",
+  "q": "중봉투 칼라와 흑백은 인쇄가 어떻게 달라요?",
+  "a": "칼라는 단면 칼라, 흑백은 단면 흑백이에요."
+ },
+ {
+  "howto_id": "envelope-small-sizes",
+  "file": "howto/sticker-envelope/envelope-small-sizes.md",
+  "asof": "2026-12-30",
+  "q": "흑백 소봉투에도 양면테이프를 붙일 수 있어요?",
+  "a": "아니요, 양면테이프는 칼라 봉투에만 붙여요."
+ },
+ {
+  "howto_id": "envelope-small-sizes",
+  "file": "howto/sticker-envelope/envelope-small-sizes.md",
+  "asof": "2026-12-30",
+  "q": "칼라 소봉투는 몇 장부터 주문해요?",
+  "a": "500장부터예요."
+ },
+ {
+  "howto_id": "envelope-small-sizes",
+  "file": "howto/sticker-envelope/envelope-small-sizes.md",
+  "asof": "2026-12-30",
+  "q": "소봉투 칼라와 흑백은 인쇄가 어떻게 달라요?",
+  "a": "칼라는 단면 칼라, 흑백은 단면 흑백이에요."
+ },
+ {
+  "howto_id": "envelope-tape-ship",
+  "file": "howto/sticker-envelope/envelope-tape-ship.md",
+  "asof": "2026-12-30",
+  "q": "흑백 봉투에 양면테이프를 넣을 수 있어요?",
+  "a": "아니요, 양면테이프는 칼라 봉투에서만 골라요."
+ },
+ {
+  "howto_id": "envelope-tape-ship",
+  "file": "howto/sticker-envelope/envelope-tape-ship.md",
+  "asof": "2026-12-30",
+  "q": "봉투는 며칠부터 출고해요?",
+  "a": "테이프가 없으면 4영업일이에요."
+ },
+ {
+  "howto_id": "envelope-tape-ship",
+  "file": "howto/sticker-envelope/envelope-tape-ship.md",
+  "asof": "2026-12-30",
+  "q": "테이프 넣은 칼라 중봉투는 몇 장부터예요?",
+  "a": "1,000장부터예요."
+ },
+ {
+  "howto_id": "sticker-papers-ship",
+  "file": "howto/sticker-envelope/sticker-papers-ship.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지 스티커는 며칠 걸려요?",
+  "a": "7영업일에 출고해요."
+ },
+ {
+  "howto_id": "sticker-papers-ship",
+  "file": "howto/sticker-envelope/sticker-papers-ship.md",
+  "asof": "2026-12-30",
+  "q": "투명 스티커 500장은 언제 나와요?",
+  "a": "4영업일에 출고해요."
+ },
+ {
+  "howto_id": "sticker-papers-ship",
+  "file": "howto/sticker-envelope/sticker-papers-ship.md",
+  "asof": "2026-12-30",
+  "q": "스티커 최소 수량은요?",
+  "a": "500장이에요."
+ },
+ {
+  "howto_id": "sticker-sizes",
+  "file": "howto/sticker-envelope/sticker-sizes.md",
+  "asof": "2026-12-30",
+  "q": "60×40mm 스티커는 어느 규격 금액이에요?",
+  "a": "100×50mm 금액이에요."
+ },
+ {
+  "howto_id": "sticker-sizes",
+  "file": "howto/sticker-envelope/sticker-sizes.md",
+  "asof": "2026-12-30",
+  "q": "5×5mm 스티커도 돼요?",
+  "a": "아니요, 10×10mm보다 작게는 만들 수 없어요."
+ },
+ {
+  "howto_id": "sticker-sizes",
+  "file": "howto/sticker-envelope/sticker-sizes.md",
+  "asof": "2026-12-30",
+  "q": "A4 크기 스티커를 주문할 수 있어요?",
+  "a": "온라인은 200×150mm까지예요. 더 크면 카카오톡 채널로 문의해 주세요."
+ },
+ {
+  "howto_id": "sticker-work-size",
+  "file": "howto/sticker-envelope/sticker-work-size.md",
+  "asof": "2026-12-30",
+  "q": "50×50mm 스티커 파일은 몇 mm예요?",
+  "a": "55×55mm로 만들어요."
+ },
+ {
+  "howto_id": "sticker-work-size",
+  "file": "howto/sticker-envelope/sticker-work-size.md",
+  "asof": "2026-12-30",
+  "q": "스티커 여백은 명함과 같아요?",
+  "a": "아니요, 스티커는 사방 2.5mm, 명함 같은 인쇄물은 2mm예요."
+ },
+ {
+  "howto_id": "sticker-work-size",
+  "file": "howto/sticker-envelope/sticker-work-size.md",
+  "asof": "2026-12-30",
+  "q": "200×150mm 스티커 파일 크기는요?",
+  "a": "205×155mm예요."
+ },
+ {
+  "howto_id": "foam-board",
+  "file": "howto/large-format/foam-board.md",
+  "asof": "2026-12-30",
+  "q": "폼보드 5T가 있어요?",
+  "a": "네, 폼보드 단면 5T를 골라요."
+ },
+ {
+  "howto_id": "foam-board",
+  "file": "howto/large-format/foam-board.md",
+  "asof": "2026-12-30",
+  "q": "포맥스 1200×2400mm도 돼요?",
+  "a": "네, 그 크기까지 주문해요."
+ },
+ {
+  "howto_id": "foam-board",
+  "file": "howto/large-format/foam-board.md",
+  "asof": "2026-12-30",
+  "q": "폼보드 출고는 며칠이에요?",
+  "a": "1, 2, 3영업일 중에서 골라요."
+ },
+ {
+  "howto_id": "scroll-banner",
+  "file": "howto/large-format/scroll-banner.md",
+  "asof": "2026-12-30",
+  "q": "족자봉 900×1200mm 파일 크기는요?",
+  "a": "904×1204mm로 만들어요."
+ },
+ {
+  "howto_id": "scroll-banner",
+  "file": "howto/large-format/scroll-banner.md",
+  "asof": "2026-12-30",
+  "q": "족자봉 S고리는 몇 개씩 와요?",
+  "a": "2개가 1세트예요."
+ },
+ {
+  "howto_id": "scroll-banner",
+  "file": "howto/large-format/scroll-banner.md",
+  "asof": "2026-12-30",
+  "q": "족자봉을 1영업일에 출고할 수 있어요?",
+  "a": "아니요, 족자봉은 2영업일부터 골라요."
+ },
+ {
+  "howto_id": "sheet-vinyl-materials",
+  "file": "howto/large-format/sheet-vinyl-materials.md",
+  "asof": "2026-12-30",
+  "q": "떼었다 붙일 시트지는 뭐예요?",
+  "a": "켈지를 골라요. 탈부착 가능한 소재예요."
+ },
+ {
+  "howto_id": "sheet-vinyl-materials",
+  "file": "howto/large-format/sheet-vinyl-materials.md",
+  "asof": "2026-12-30",
+  "q": "방수 시트지가 있어요?",
+  "a": "유포지가 방수 재질이고 뒷면에 접착이 있어요."
+ },
+ {
+  "howto_id": "sheet-vinyl-materials",
+  "file": "howto/large-format/sheet-vinyl-materials.md",
+  "asof": "2026-12-30",
+  "q": "명함 크기 시트지도 주문해요?",
+  "a": "네, 50mm부터 적을 수 있고 A4보다 작으면 A4 넓이 금액이에요."
+ },
+ {
+  "howto_id": "vinyl-banner-finish",
+  "file": "howto/large-format/vinyl-banner-finish.md",
+  "asof": "2026-12-30",
+  "q": "현수막 큐방을 50개 넣을 수 있어요?",
+  "a": "1장에 40개까지예요."
+ },
+ {
+  "howto_id": "vinyl-banner-finish",
+  "file": "howto/large-format/vinyl-banner-finish.md",
+  "asof": "2026-12-30",
+  "q": "현수막 끈만 따로 고를 수 있어요?",
+  "a": "네, 견적 화면에서 끈을 켜면 돼요."
+ },
+ {
+  "howto_id": "vinyl-banner-finish",
+  "file": "howto/large-format/vinyl-banner-finish.md",
+  "asof": "2026-12-30",
+  "q": "현수막은 며칠 걸려요?",
+  "a": "1, 2, 3영업일 중에서 출고일을 골라요."
+ },
+ {
+  "howto_id": "vinyl-banner-size",
+  "file": "howto/large-format/vinyl-banner-size.md",
+  "asof": "2026-12-30",
+  "q": "현수막 3020×910mm는 몇 mm로 계산해요?",
+  "a": "3100×1000mm로 계산해요."
+ },
+ {
+  "howto_id": "vinyl-banner-size",
+  "file": "howto/large-format/vinyl-banner-size.md",
+  "asof": "2026-12-30",
+  "q": "현수막 10m짜리도 돼요?",
+  "a": "긴 변은 9,000mm까지예요."
+ },
+ {
+  "howto_id": "vinyl-banner-size",
+  "file": "howto/large-format/vinyl-banner-size.md",
+  "asof": "2026-12-30",
+  "q": "현수막 세로 2m는요?",
+  "a": "가로가 1,800mm 이하면 돼요. 가로와 세로가 둘 다 1,800mm를 넘으면 온라인으로 받지 않아요."
+ },
+ {
+  "howto_id": "x-banner",
+  "file": "howto/large-format/x-banner.md",
+  "asof": "2026-12-30",
+  "q": "야외에 세울 X배너는 뭘 골라요?",
+  "a": "실외용 거치대나 철재 거치대를 골라요. 바람이 통하는 망사 소재가 필요하면 메쉬를 골라요."
+ },
+ {
+  "howto_id": "x-banner",
+  "file": "howto/large-format/x-banner.md",
+  "asof": "2026-12-30",
+  "q": "X배너 출력물만 살 수 있어요?",
+  "a": "네, 거치대에서 '출력물만'을 골라요."
+ },
+ {
+  "howto_id": "x-banner",
+  "file": "howto/large-format/x-banner.md",
+  "asof": "2026-12-30",
+  "q": "X배너 50장을 주문할 수 있어요?",
+  "a": "온라인은 30장까지예요. 더 많으면 상담해 주세요."
+ },
+ {
+  "howto_id": "paper-about-art",
+  "file": "howto/paper-size/paper-about-art.md",
+  "asof": "2026-12-30",
+  "q": "아트지와 스노우지는 무엇이 달라요?",
+  "a": "둘 다 코팅지예요. 아트지는 유광이라 반짝이고, 스노우지는 무광이라 반사가 적어요."
+ },
+ {
+  "howto_id": "paper-about-art",
+  "file": "howto/paper-size/paper-about-art.md",
+  "asof": "2026-12-30",
+  "q": "아트지로 글이 많은 책 본문을 만들어도 돼요?",
+  "a": "네, 만들 수 있어요. 다만 빛을 반사해 글을 오래 읽으면 눈이 부실 수 있어요."
+ },
+ {
+  "howto_id": "paper-about-art",
+  "file": "howto/paper-size/paper-about-art.md",
+  "asof": "2026-12-30",
+  "q": "아트지는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 내지 100·120·150g, 표지 150~300g이 있어요."
+ },
+ {
+  "howto_id": "paper-about-arte",
+  "file": "howto/paper-size/paper-about-arte.md",
+  "asof": "2026-12-30",
+  "q": "아르떼 울트라와 아르떼 내추럴은 무엇이 달라요?",
+  "a": "성질은 같고 바탕색이 달라요. 아르떼 울트라가 더 하얘요."
+ },
+ {
+  "howto_id": "paper-about-arte",
+  "file": "howto/paper-size/paper-about-arte.md",
+  "asof": "2026-12-30",
+  "q": "아르떼에 진한 색을 넓게 인쇄해도 돼요?",
+  "a": "네, 인쇄할 수 있어요. 다만 진한 색 면이 넓으면 마찰로 묻어날 수 있어요."
+ },
+ {
+  "howto_id": "paper-about-arte",
+  "file": "howto/paper-size/paper-about-arte.md",
+  "asof": "2026-12-30",
+  "q": "아르떼는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 내지 105·130·160g, 표지 160~230g이 있어요. 아르떼 울트라는 명함용 310g도 있어요."
+ },
+ {
+  "howto_id": "paper-about-ivory-mojo",
+  "file": "howto/paper-size/paper-about-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지와 백색모조지는 무엇이 달라요?",
+  "a": "질감과 필기감은 같고 바탕색이 달라요. 미색은 아이보리색, 백색은 흰색이에요."
+ },
+ {
+  "howto_id": "paper-about-ivory-mojo",
+  "file": "howto/paper-size/paper-about-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 80·100g이 있어요."
+ },
+ {
+  "howto_id": "paper-about-ivory-mojo",
+  "file": "howto/paper-size/paper-about-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지로 책 표지를 만들 수 있어요?",
+  "a": "네, 옵셋 책자(중철, 스프링), 중철책자와 스프링책자는 표지 용지에서도 미색모조지를 골라요. 무선책자와 소량 양장제본은 내지로만 골라요."
+ },
+ {
+  "howto_id": "paper-about-kraft",
+  "file": "howto/paper-size/paper-about-kraft.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지에 흰색 글씨를 인쇄할 수 있어요?",
+  "a": "아니요, 흰색은 인쇄되지 않아요. 그 자리에는 종이 바탕색이 보여요."
+ },
+ {
+  "howto_id": "paper-about-kraft",
+  "file": "howto/paper-size/paper-about-kraft.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지에 컬러로 인쇄하면 어떻게 나와요?",
+  "a": "갈색 바탕이 비쳐서 흰 종이에 찍을 때보다 어둡게 나와요."
+ },
+ {
+  "howto_id": "paper-about-kraft",
+  "file": "howto/paper-size/paper-about-kraft.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지는 어느 상품에서 골라요?",
+  "a": "무선책자에서 크라프트 250g, 스티커에서 크라프트지, 흑백 대봉투, 중봉투, 소봉투에서 크라프트 80g을 골라요."
+ },
+ {
+  "howto_id": "paper-about-linen",
+  "file": "howto/paper-size/paper-about-linen.md",
+  "asof": "2026-12-30",
+  "q": "린넨 종이에 작은 글씨를 넣어도 돼요?",
+  "a": "네, 넣을 수 있어요. 다만 결 때문에 아주 작은 글씨는 조금 덜 또렷해요."
+ },
+ {
+  "howto_id": "paper-about-linen",
+  "file": "howto/paper-size/paper-about-linen.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버는 뒷면이 비쳐요?",
+  "a": "아니요, 거의 비치지 않아요."
+ },
+ {
+  "howto_id": "paper-about-linen",
+  "file": "howto/paper-size/paper-about-linen.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버는 어느 상품에서 골라요?",
+  "a": "고급지 명함에서 린넨커버 216g을 골라요."
+ },
+ {
+  "howto_id": "paper-about-newplus",
+  "file": "howto/paper-size/paper-about-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스와 모조지는 무엇이 달라요?",
+  "a": "뉴플러스는 모조지보다 색이 또렷하게 나와요. 둘 다 코팅하지 않은 종이예요."
+ },
+ {
+  "howto_id": "paper-about-newplus",
+  "file": "howto/paper-size/paper-about-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스 백색과 미색은 무엇이 달라요?",
+  "a": "성질은 같고 바탕만 달라요. 미색은 옅은 노란빛이에요."
+ },
+ {
+  "howto_id": "paper-about-newplus",
+  "file": "howto/paper-size/paper-about-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스로 바꾸면 책등이 두꺼워져요?",
+  "a": "아니요, 같은 평량 모조지보다 얇아서 책등이 조금 얇아져요. 표지 파일의 책등 폭을 꼭 확인해 주세요."
+ },
+ {
+  "howto_id": "paper-about-newplus",
+  "file": "howto/paper-size/paper-about-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 백색, 미색 모두 80·100g이 있어요."
+ },
+ {
+  "howto_id": "paper-about-rendezvous",
+  "file": "howto/paper-size/paper-about-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라와 랑데뷰 내추럴은 무엇이 달라요?",
+  "a": "표면 결과 인쇄 느낌은 같고 바탕색이 달라요. 랑데뷰 울트라는 바탕이 하얘서 색이 더 맑게 보여요."
+ },
+ {
+  "howto_id": "paper-about-rendezvous",
+  "file": "howto/paper-size/paper-about-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰는 코팅지예요?",
+  "a": "아니요, 고급 비코팅지예요. 그래서 코팅지보다 색이 차분하게 나와요."
+ },
+ {
+  "howto_id": "paper-about-rendezvous",
+  "file": "howto/paper-size/paper-about-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 내지 105·130·160g, 표지 160~240g이 있어요."
+ },
+ {
+  "howto_id": "paper-about-snow",
+  "file": "howto/paper-size/paper-about-snow.md",
+  "asof": "2026-12-30",
+  "q": "스노우지는 코팅된 종이예요?",
+  "a": "네, 무광 코팅지예요. 겉에 광이 없어 빛 반사가 적어요."
+ },
+ {
+  "howto_id": "paper-about-snow",
+  "file": "howto/paper-size/paper-about-snow.md",
+  "asof": "2026-12-30",
+  "q": "스노우지에 연필로 글씨를 쓸 수 있어요?",
+  "a": "아니요, 연필은 잘 써지지 않아요. 볼펜은 잘 써져요."
+ },
+ {
+  "howto_id": "paper-about-snow",
+  "file": "howto/paper-size/paper-about-snow.md",
+  "asof": "2026-12-30",
+  "q": "스노우지는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 내지 100·120·150g, 표지 150~300g이 있어요. 상품마다 고를 수 있는 평량은 견적 화면에 나와요."
+ },
+ {
+  "howto_id": "paper-about-stardream",
+  "file": "howto/paper-size/paper-about-stardream.md",
+  "asof": "2026-12-30",
+  "q": "스타드림 골드와 쿼츠는 무엇이 달라요?",
+  "a": "골드는 금빛 펄, 쿼츠는 흰 펄이 들어 있어요. 골드는 바탕색 때문에 인쇄한 색이 따뜻하게 바뀌어 보여요."
+ },
+ {
+  "howto_id": "paper-about-stardream",
+  "file": "howto/paper-size/paper-about-stardream.md",
+  "asof": "2026-12-30",
+  "q": "펄 종이에 인쇄하면 색이 달라 보여요?",
+  "a": "네, 스타드림 골드는 바탕이 금빛이라 인쇄한 색이 따뜻하게 바뀌어 보여요. 스타드림 쿼츠는 보는 각도에 따라 펄 빛이 달라 보여요."
+ },
+ {
+  "howto_id": "paper-about-stardream",
+  "file": "howto/paper-size/paper-about-stardream.md",
+  "asof": "2026-12-30",
+  "q": "스타드림은 어느 상품에서 골라요?",
+  "a": "고급지 명함에서 스타드림 골드 240g, 스타드림 쿼츠 240g을 골라요."
+ },
+ {
+  "howto_id": "paper-about-vanuvo",
+  "file": "howto/paper-size/paper-about-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "반누보는 코팅지예요, 비코팅지예요?",
+  "a": "코팅지예요. 아주 얇게 코팅해서 촉감은 비코팅지에 가깝고 색은 코팅지처럼 선명해요."
+ },
+ {
+  "howto_id": "paper-about-vanuvo",
+  "file": "howto/paper-size/paper-about-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "리플렛의 반누보스노우화이트도 같은 종이예요?",
+  "a": "네, 리플렛 견적 화면에서는 반누보스노우화이트라는 이름으로 나와요."
+ },
+ {
+  "howto_id": "paper-about-vanuvo",
+  "file": "howto/paper-size/paper-about-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "반누보는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 122~320g이 있어요. 상품마다 고를 수 있는 평량이 달라요."
+ },
+ {
+  "howto_id": "paper-about-white-mojo",
+  "file": "howto/paper-size/paper-about-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "모조지에 볼펜이나 연필로 필기가 잘 돼요?",
+  "a": "네, 코팅하지 않은 종이라 필기가 잘 돼요."
+ },
+ {
+  "howto_id": "paper-about-white-mojo",
+  "file": "howto/paper-size/paper-about-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "백색모조지에 컬러 사진을 넣으면 어떻게 나와요?",
+  "a": "잉크가 종이에 스며 스노우지나 아트지보다 차분한 색으로 나와요."
+ },
+ {
+  "howto_id": "paper-about-white-mojo",
+  "file": "howto/paper-size/paper-about-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "백색모조지는 몇 g이 있어요?",
+  "a": "프린팅라운지에서는 내지 80·100·120g, 표지 180·220·260g이 있어요."
+ },
+ {
+  "howto_id": "paper-about-yupo",
+  "file": "howto/paper-size/paper-about-yupo.md",
+  "asof": "2026-12-30",
+  "q": "유포지는 물에 젖어도 괜찮아요?",
+  "a": "네, 물에 젖어도 버티는 합성지예요."
+ },
+ {
+  "howto_id": "paper-about-yupo",
+  "file": "howto/paper-size/paper-about-yupo.md",
+  "asof": "2026-12-30",
+  "q": "유포지는 무엇으로 만들어요?",
+  "a": "플라스틱(PP)으로 만든 합성 소재예요."
+ },
+ {
+  "howto_id": "paper-about-yupo",
+  "file": "howto/paper-size/paper-about-yupo.md",
+  "asof": "2026-12-30",
+  "q": "유포지는 어느 상품에서 골라요?",
+  "a": "고급지 명함에서 유포지 250g, 스티커에서 유포지, 실사출력(시트지)에서 유포지를 골라요."
+ },
+ {
+  "howto_id": "paper-arte",
+  "file": "howto/paper-size/paper-arte.md",
+  "asof": "2026-12-30",
+  "q": "아르떼 명함이 있어요?",
+  "a": "네, 고급지 명함 아르떼 화이트 310g과 디지털 명함 아르떼 210, 230g이 있어요."
+ },
+ {
+  "howto_id": "paper-arte",
+  "file": "howto/paper-size/paper-arte.md",
+  "asof": "2026-12-30",
+  "q": "아르떼로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-arte",
+  "file": "howto/paper-size/paper-arte.md",
+  "asof": "2026-12-30",
+  "q": "리플렛용 아르떼는 몇 g까지예요?",
+  "a": "아르떼 울트라와 아르떼 내추럴 105~230g이 있어요."
+ },
+ {
+  "howto_id": "paper-coated-uncoated",
+  "file": "howto/paper-size/paper-coated-uncoated.md",
+  "asof": "2026-12-30",
+  "q": "필기가 잘 되는 종이는 어떤 거예요?",
+  "a": "코팅하지 않은 모조지는 필기가 잘 돼요. 무광 코팅지인 스노우지는 연필 필기가 잘 안 되고 볼펜은 잘 써져요."
+ },
+ {
+  "howto_id": "paper-coated-uncoated",
+  "file": "howto/paper-size/paper-coated-uncoated.md",
+  "asof": "2026-12-30",
+  "q": "코팅지와 코팅 후가공은 같은 말이에요?",
+  "a": "아니요. 코팅지는 스노우지, 아트지 같은 종이 이름이고, 무광, 유광 코팅은 표지 같은 면에 얇은 필름을 입히는 후가공이에요."
+ },
+ {
+  "howto_id": "paper-coated-uncoated",
+  "file": "howto/paper-size/paper-coated-uncoated.md",
+  "asof": "2026-12-30",
+  "q": "고급지는 코팅지예요?",
+  "a": "대부분 아니에요. 아르떼와 랑데뷰는 결이 있는 비코팅 고급지예요. 반누보 화이트만 아주 얇게 코팅한 고급지예요."
+ },
+ {
+  "howto_id": "paper-gsm-choose",
+  "file": "howto/paper-size/paper-gsm-choose.md",
+  "asof": "2026-12-30",
+  "q": "책 본문은 몇 g으로 하면 돼요?",
+  "a": "보통 100g이나 105g으로 해요. 쪽수가 많아 책을 가볍게 하려면 80g도 있어요."
+ },
+ {
+  "howto_id": "paper-gsm-choose",
+  "file": "howto/paper-size/paper-gsm-choose.md",
+  "asof": "2026-12-30",
+  "q": "뒷면 글씨가 덜 비치게 하려면 몇 g이에요?",
+  "a": "평량 120·130g은 도톰해서 뒷면 비침이 적어요."
+ },
+ {
+  "howto_id": "paper-gsm-choose",
+  "file": "howto/paper-size/paper-gsm-choose.md",
+  "asof": "2026-12-30",
+  "q": "책 표지나 카드는 몇 g으로 해요?",
+  "a": "평량 200g 이상이 표지와 카드에 쓰는 두께예요."
+ },
+ {
+  "howto_id": "paper-ivory-mojo",
+  "file": "howto/paper-size/paper-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-ivory-mojo",
+  "file": "howto/paper-size/paper-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지 리플렛은 몇 g까지예요?",
+  "a": "미색모조 80, 100g이 있어요."
+ },
+ {
+  "howto_id": "paper-ivory-mojo",
+  "file": "howto/paper-size/paper-ivory-mojo.md",
+  "asof": "2026-12-30",
+  "q": "미색모조지는 상품마다 평량이 달라요?",
+  "a": "네, 같은 종이라도 상품마다 고를 수 있는 평량이 달라요. 견적 화면에는 그 상품의 평량만 나와요."
+ },
+ {
+  "howto_id": "paper-ivory-white",
+  "file": "howto/paper-size/paper-ivory-white.md",
+  "asof": "2026-12-30",
+  "q": "소설책 본문은 미색이 좋아요?",
+  "a": "네, 글이 많은 책은 미색이 눈부심이 적어 오래 읽기 편해요."
+ },
+ {
+  "howto_id": "paper-ivory-white",
+  "file": "howto/paper-size/paper-ivory-white.md",
+  "asof": "2026-12-30",
+  "q": "미색 종이에 컬러 사진을 넣으면 어떻게 보여요?",
+  "a": "바탕이 따뜻한 색이라 컬러 사진이 살짝 따뜻하고 차분하게 보여요."
+ },
+ {
+  "howto_id": "paper-ivory-white",
+  "file": "howto/paper-size/paper-ivory-white.md",
+  "asof": "2026-12-30",
+  "q": "사진 색을 맑게 보이려면 어느 쪽이에요?",
+  "a": "바탕이 하얀 쪽이에요. 랑데뷰 울트라는 바탕이 하얘서 색이 더 맑게 보여요."
+ },
+ {
+  "howto_id": "paper-newplus",
+  "file": "howto/paper-size/paper-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-newplus",
+  "file": "howto/paper-size/paper-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스 리플렛은 몇 g까지예요?",
+  "a": "뉴플러스 백색과 뉴플러스 미색 80, 100g이 있어요."
+ },
+ {
+  "howto_id": "paper-newplus",
+  "file": "howto/paper-size/paper-newplus.md",
+  "asof": "2026-12-30",
+  "q": "뉴플러스는 상품마다 평량이 달라요?",
+  "a": "네, 같은 종이라도 상품마다 고를 수 있는 평량이 달라요. 견적 화면에는 그 상품의 평량만 나와요."
+ },
+ {
+  "howto_id": "paper-rendezvous",
+  "file": "howto/paper-size/paper-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 명함이 있어요?",
+  "a": "네, 디지털 명함 랑데뷰 울트라 210, 240g이 있어요."
+ },
+ {
+  "howto_id": "paper-rendezvous",
+  "file": "howto/paper-size/paper-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-rendezvous",
+  "file": "howto/paper-size/paper-rendezvous.md",
+  "asof": "2026-12-30",
+  "q": "리플렛용 랑데뷰는 몇 g까지예요?",
+  "a": "랑데뷰 울트라와 랑데뷰 내추럴 105~240g이 있어요."
+ },
+ {
+  "howto_id": "paper-snow-art",
+  "file": "howto/paper-size/paper-snow-art.md",
+  "asof": "2026-12-30",
+  "q": "스노우지와 아트지 명함이 있어요?",
+  "a": "네, 일반지 명함 스노우 250g과 디지털 명함 스노우와 아트 250g이 있어요."
+ },
+ {
+  "howto_id": "paper-snow-art",
+  "file": "howto/paper-size/paper-snow-art.md",
+  "asof": "2026-12-30",
+  "q": "스노우지와 아트지로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-snow-art",
+  "file": "howto/paper-size/paper-snow-art.md",
+  "asof": "2026-12-30",
+  "q": "리플렛용 스노우지, 아트지는 몇 g까지예요?",
+  "a": "스노우와 아트지 100~300g이 있어요."
+ },
+ {
+  "howto_id": "paper-vanuvo",
+  "file": "howto/paper-size/paper-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "반누보 명함이 있어요?",
+  "a": "네, 고급지 명함 반누보 화이트 227, 250g과 디지털 명함 반누보 화이트 227g이 있어요."
+ },
+ {
+  "howto_id": "paper-vanuvo",
+  "file": "howto/paper-size/paper-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "반누보 리플렛은 몇 g까지예요?",
+  "a": "반누보스노우화이트 122~250g이 있어요."
+ },
+ {
+  "howto_id": "paper-vanuvo",
+  "file": "howto/paper-size/paper-vanuvo.md",
+  "asof": "2026-12-30",
+  "q": "반누보는 상품마다 평량이 달라요?",
+  "a": "네, 같은 종이라도 상품마다 고를 수 있는 평량이 달라요. 견적 화면에는 그 상품의 평량만 나와요."
+ },
+ {
+  "howto_id": "paper-white-mojo",
+  "file": "howto/paper-size/paper-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "백색모조지로 소량책자 내지를 만들 수 있어요?",
+  "a": "네, 무선책자, 중철책자, 스프링책자와 소량 양장제본 내지로 고를 수 있어요."
+ },
+ {
+  "howto_id": "paper-white-mojo",
+  "file": "howto/paper-size/paper-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "백색모조지 리플렛은 몇 g까지예요?",
+  "a": "백색모조 80~260g이 있어요."
+ },
+ {
+  "howto_id": "paper-white-mojo",
+  "file": "howto/paper-size/paper-white-mojo.md",
+  "asof": "2026-12-30",
+  "q": "백색모조지는 상품마다 평량이 달라요?",
+  "a": "네, 같은 종이라도 상품마다 고를 수 있는 평량이 달라요. 견적 화면에는 그 상품의 평량만 나와요."
+ },
+ {
+  "howto_id": "size-a-series",
+  "file": "howto/paper-size/size-a-series.md",
+  "asof": "2026-12-30",
+  "q": "A1은 어떤 상품에서 골라요?",
+  "a": "리플렛에서 골라요."
+ },
+ {
+  "howto_id": "size-a-series",
+  "file": "howto/paper-size/size-a-series.md",
+  "asof": "2026-12-30",
+  "q": "A6는 어떤 상품에서 골라요?",
+  "a": "리플렛에서 주문할 수 있어요."
+ },
+ {
+  "howto_id": "size-a-series",
+  "file": "howto/paper-size/size-a-series.md",
+  "asof": "2026-12-30",
+  "q": "A계열 mm는 상품마다 같아요?",
+  "a": "네, 프린팅라운지 상품에서는 같은 이름이면 mm가 같아요."
+ },
+ {
+  "howto_id": "size-b-series",
+  "file": "howto/paper-size/size-b-series.md",
+  "asof": "2026-12-30",
+  "q": "B2는 어떤 상품에서 골라요?",
+  "a": "리플렛과 포스터에서 골라요."
+ },
+ {
+  "howto_id": "size-b-series",
+  "file": "howto/paper-size/size-b-series.md",
+  "asof": "2026-12-30",
+  "q": "B6는 어떤 상품에서 골라요?",
+  "a": "소량책자, 옵셋 책자, 리플렛과 낱장출력에서 주문할 수 있어요."
+ },
+ {
+  "howto_id": "size-b-series",
+  "file": "howto/paper-size/size-b-series.md",
+  "asof": "2026-12-30",
+  "q": "B2 mm가 상품마다 달라요?",
+  "a": "네, 리플렛 515×728mm, 포스터 510×740mm예요. 주문할 상품 크기로 파일을 만들어요."
+ },
+ {
+  "howto_id": "cancel-refund",
+  "file": "howto/order/cancel-refund.md",
+  "asof": "2026-12-30",
+  "q": "입금하고 시안 전에 취소하면요?",
+  "a": "시안 확정 전이면 전액 환불돼요."
+ },
+ {
+  "howto_id": "cancel-refund",
+  "file": "howto/order/cancel-refund.md",
+  "asof": "2026-12-30",
+  "q": "받은 명함이 잘못 잘렸어요.",
+  "a": "받은 날부터 3개월, 안 날부터 30일 안에 사진과 함께 알려 주세요."
+ },
+ {
+  "howto_id": "cancel-refund",
+  "file": "howto/order/cancel-refund.md",
+  "asof": "2026-12-30",
+  "q": "시안 확정 뒤 마음이 바뀌었어요.",
+  "a": "확정한 뒤에는 단순 변심으로 취소하거나 환불받을 수 없어요."
+ },
+ {
+  "howto_id": "cart-keep",
+  "file": "howto/order/cart-keep.md",
+  "asof": "2026-12-30",
+  "q": "장바구니에 담아 두고 한 달 뒤에 주문해도 돼요?",
+  "a": "마지막으로 바꾼 뒤 30일이 지나면 지워져요. 그 전에 주문해 주세요."
+ },
+ {
+  "howto_id": "cart-keep",
+  "file": "howto/order/cart-keep.md",
+  "asof": "2026-12-30",
+  "q": "장바구니에 25개를 담을 수 있어요?",
+  "a": "20개까지예요. 먼저 주문하거나 정리해 주세요."
+ },
+ {
+  "howto_id": "cart-keep",
+  "file": "howto/order/cart-keep.md",
+  "asof": "2026-12-30",
+  "q": "휴대폰에서 담은 걸 PC에서 볼 수 있어요?",
+  "a": "회원으로 로그인하면 두 장바구니를 합쳐요."
+ },
+ {
+  "howto_id": "delivery-pickup",
+  "file": "howto/order/delivery-pickup.md",
+  "asof": "2026-12-30",
+  "q": "제주도로 받으면 배송비가 더 들어요?",
+  "a": "도서산간 지역은 추가 비용이 생길 수 있어요."
+ },
+ {
+  "howto_id": "delivery-pickup",
+  "file": "howto/order/delivery-pickup.md",
+  "asof": "2026-12-30",
+  "q": "직접 찾으러 가도 돼요?",
+  "a": "네, 방문 수령을 고르면 배송비가 없어요."
+ },
+ {
+  "howto_id": "delivery-pickup",
+  "file": "howto/order/delivery-pickup.md",
+  "asof": "2026-12-30",
+  "q": "견적 글 금액에 배송비가 들어 있어요?",
+  "a": "아니요, 배송비는 따로예요."
+ },
+ {
+  "howto_id": "design-request",
+  "file": "howto/order/design-request.md",
+  "asof": "2026-12-30",
+  "q": "한글 파일로 리플렛 디자인을 맡길 수 있어요?",
+  "a": "한글 편집은 중철, 무선 카탈로그만 돼요. 리플렛은 인디자인 편집으로 진행해요."
+ },
+ {
+  "howto_id": "design-request",
+  "file": "howto/order/design-request.md",
+  "asof": "2026-12-30",
+  "q": "디자인 수정은 몇 번 돼요?",
+  "a": "기본 수정 2회가 들어가고, 그 뒤 추가 수정은 협의해서 진행해요."
+ },
+ {
+  "howto_id": "design-request",
+  "file": "howto/order/design-request.md",
+  "asof": "2026-12-30",
+  "q": "디자인 금액에 인쇄비도 들어가요?",
+  "a": "아니요, 인쇄 제작비는 따로예요."
+ },
+ {
+  "howto_id": "file-bleed-safe",
+  "file": "howto/order/file-bleed-safe.md",
+  "asof": "2026-12-30",
+  "q": "도련을 3mm로 잡아도 돼요?",
+  "a": "자동 점검은 한쪽 1~6mm를 재단 여유로 봐서 3mm도 통과하고, 담당자가 한 번 더 확인해요. 기준은 사방 2mm라 새로 만든다면 2mm로 맞춰 주세요."
+ },
+ {
+  "howto_id": "file-bleed-safe",
+  "file": "howto/order/file-bleed-safe.md",
+  "asof": "2026-12-30",
+  "q": "A4 전단 파일 크기는요?",
+  "a": "214×301mm예요."
+ },
+ {
+  "howto_id": "file-bleed-safe",
+  "file": "howto/order/file-bleed-safe.md",
+  "asof": "2026-12-30",
+  "q": "로고를 종이 끝에 붙이고 싶어요.",
+  "a": "재단선에서 5mm 이상 안쪽으로 옮겨 주세요."
+ },
+ {
+  "howto_id": "file-color-cmyk",
+  "file": "howto/order/file-color-cmyk.md",
+  "asof": "2026-12-30",
+  "q": "RGB 파일로 보내면 안 돼요?",
+  "a": "받을 수는 있지만 색이 달라 보일 수 있어요. CMYK로 바꿔 보내 주세요."
+ },
+ {
+  "howto_id": "file-color-cmyk",
+  "file": "howto/order/file-color-cmyk.md",
+  "asof": "2026-12-30",
+  "q": "색이 조금 다르면 다시 만들어 줘요?",
+  "a": "미세한 색 차이는 불량 사유가 아니에요."
+ },
+ {
+  "howto_id": "file-color-cmyk",
+  "file": "howto/order/file-color-cmyk.md",
+  "asof": "2026-12-30",
+  "q": "인쇄용 사진 해상도는요?",
+  "a": "300dpi 이상이에요."
+ },
+ {
+  "howto_id": "file-formats",
+  "file": "howto/order/file-formats.md",
+  "asof": "2026-12-30",
+  "q": "한글(HWP) 파일로 인쇄를 맡길 수 있어요?",
+  "a": "올릴 수 있는 형식은 PDF, AI, PSD, ZIP 네 가지라 HWP는 PDF로 저장해 올려 주세요."
+ },
+ {
+  "howto_id": "file-formats",
+  "file": "howto/order/file-formats.md",
+  "asof": "2026-12-30",
+  "q": "JPG 파일도 받아요?",
+  "a": "아니요, 받는 형식은 PDF, AI, PSD, ZIP이에요. 그림은 PDF에 넣어 올려 주세요."
+ },
+ {
+  "howto_id": "file-formats",
+  "file": "howto/order/file-formats.md",
+  "asof": "2026-12-30",
+  "q": "파일이 15개면 어떻게 올려요?",
+  "a": "품목 하나에 10개까지라 ZIP으로 묶어 주세요."
+ },
+ {
+  "howto_id": "file-size-limit",
+  "file": "howto/order/file-size-limit.md",
+  "asof": "2026-12-30",
+  "q": "25GB 파일을 올릴 수 있어요?",
+  "a": "아니요, 파일 하나는 20GB까지예요. 더 큰 파일은 고객센터로 문의해 주세요."
+ },
+ {
+  "howto_id": "file-size-limit",
+  "file": "howto/order/file-size-limit.md",
+  "asof": "2026-12-30",
+  "q": "파일 이름이 너무 길다고 나와요.",
+  "a": "파일 이름은 200자까지예요. 짧게 바꿔 다시 올려 주세요."
+ },
+ {
+  "howto_id": "file-size-limit",
+  "file": "howto/order/file-size-limit.md",
+  "asof": "2026-12-30",
+  "q": "업로드가 중간에 멈췄어요.",
+  "a": "24시간 안에 같은 파일을 다시 고르면 끊긴 곳부터 이어서 올라가요."
+ },
+ {
+  "howto_id": "file-when-upload",
+  "file": "howto/order/file-when-upload.md",
+  "asof": "2026-12-30",
+  "q": "주문하고 나서 파일을 바꿀 수 있어요?",
+  "a": "시안을 확정하기 전이면 바꿀 수 있어요."
+ },
+ {
+  "howto_id": "file-when-upload",
+  "file": "howto/order/file-when-upload.md",
+  "asof": "2026-12-30",
+  "q": "파일 없이 먼저 주문해도 돼요?",
+  "a": "네, 주문 뒤 주문 확인 화면에서 올리면 돼요."
+ },
+ {
+  "howto_id": "file-when-upload",
+  "file": "howto/order/file-when-upload.md",
+  "asof": "2026-12-30",
+  "q": "이어 올리기 버튼은 어디 있어요?",
+  "a": "주문 확인 화면의 파일 목록에 있어요."
+ },
+ {
+  "howto_id": "jobs-many-files",
+  "file": "howto/order/jobs-many-files.md",
+  "asof": "2026-12-30",
+  "q": "같은 사양 책자를 내용만 다르게 3종 만들려면요?",
+  "a": "건수를 3으로 적어 한 품목으로 주문해요."
+ },
+ {
+  "howto_id": "jobs-many-files",
+  "file": "howto/order/jobs-many-files.md",
+  "asof": "2026-12-30",
+  "q": "직원 12명 명함은요?",
+  "a": "명함도 건수를 12로 적어요. 명함은 50건까지예요."
+ },
+ {
+  "howto_id": "jobs-many-files",
+  "file": "howto/order/jobs-many-files.md",
+  "asof": "2026-12-30",
+  "q": "3종을 한 품목으로 주문하면 파일은 어떻게 올려요?",
+  "a": "3종 파일을 그 품목에 함께 올려요. 품목 하나에 10개까지라 더 많으면 ZIP으로 묶어요."
+ },
+ {
+  "howto_id": "jpg-to-pdf",
+  "file": "howto/order/jpg-to-pdf.md",
+  "asof": "2026-12-30",
+  "q": "A4 PDF에 넣을 사진은 몇 픽셀이면 돼요?",
+  "a": "가로 1,237픽셀 이상이면 흐림 안내가 뜨지 않아요. 사진이 작으면 '종이에 인쇄하면 흐릴 수 있어요'라고 알려 드려요."
+ },
+ {
+  "howto_id": "jpg-to-pdf",
+  "file": "howto/order/jpg-to-pdf.md",
+  "asof": "2026-12-30",
+  "q": "사진을 서버에 올려야 바뀌어요?",
+  "a": "아니요, 올리지 않아도 돼요. PDF는 지금 쓰는 기기 안에서 만들어져요."
+ },
+ {
+  "howto_id": "jpg-to-pdf",
+  "file": "howto/order/jpg-to-pdf.md",
+  "asof": "2026-12-30",
+  "q": "사진 120장을 한 번에 바꿀 수 있어요?",
+  "a": "한 번에 100장까지예요. 나눠서 바꿔 주세요."
+ },
+ {
+  "howto_id": "online-order",
+  "file": "howto/order/online-order.md",
+  "asof": "2026-12-30",
+  "q": "온라인 견적이 없는 상품은 어떻게 해요?",
+  "a": "'견적 문의'로 사양을 알려 주시면 영업일 기준 하루 안에 견적을 드려요."
+ },
+ {
+  "howto_id": "online-order",
+  "file": "howto/order/online-order.md",
+  "asof": "2026-12-30",
+  "q": "디자인 수정은 몇 번까지 돼요?",
+  "a": "디자인 의뢰는 기본 수정 2회가 들어 있어요."
+ },
+ {
+  "howto_id": "online-order",
+  "file": "howto/order/online-order.md",
+  "asof": "2026-12-30",
+  "q": "가입하지 않고 주문해도 돼요?",
+  "a": "네, 비회원으로 주문하고 주문번호와 연락처로 조회해요."
+ },
+ {
+  "howto_id": "order-status",
+  "file": "howto/order/order-status.md",
+  "asof": "2026-12-30",
+  "q": "주문 확인 링크를 지웠어요.",
+  "a": "'주문 조회'에서 주문번호와 연락처로 찾을 수 있어요."
+ },
+ {
+  "howto_id": "order-status",
+  "file": "howto/order/order-status.md",
+  "asof": "2026-12-30",
+  "q": "운송장 번호는 어디서 봐요?",
+  "a": "주문 조회 화면에서 볼 수 있어요. 비회원은 주문번호와 연락처로 조회해요."
+ },
+ {
+  "howto_id": "order-status",
+  "file": "howto/order/order-status.md",
+  "asof": "2026-12-30",
+  "q": "비회원 주문도 조회돼요?",
+  "a": "네, 주문번호와 연락처로 조회해요."
+ },
+ {
+  "howto_id": "payment-bank",
+  "file": "howto/order/payment-bank.md",
+  "asof": "2026-12-30",
+  "q": "카드로 결제할 수 있어요?",
+  "a": "주문서의 결제 방법에 신용카드가 있어요. 카드 결제가 안 되면 무통장 입금을 골라 주세요."
+ },
+ {
+  "howto_id": "payment-bank",
+  "file": "howto/order/payment-bank.md",
+  "asof": "2026-12-30",
+  "q": "입금 기한을 넘기면 어떻게 돼요?",
+  "a": "기한이 지나고 하루를 더 기다린 뒤에도 입금이 없으면 그다음 새벽에 주문이 자동으로 취소돼요. 기한 날짜는 주문 확인 화면에 있어요."
+ },
+ {
+  "howto_id": "payment-bank",
+  "file": "howto/order/payment-bank.md",
+  "asof": "2026-12-30",
+  "q": "입금하면 바로 인쇄해요?",
+  "a": "입금 확인 뒤 파일 확인을 시작하고, 시안을 확정하면 제작해요."
+ },
+ {
+  "howto_id": "points-member",
+  "file": "howto/order/points-member.md",
+  "asof": "2026-12-30",
+  "q": "비회원 주문도 포인트가 쌓여요?",
+  "a": "아니요, 포인트는 회원 주문만 쌓여요."
+ },
+ {
+  "howto_id": "points-member",
+  "file": "howto/order/points-member.md",
+  "asof": "2026-12-30",
+  "q": "포인트는 결제하자마자 들어와요?",
+  "a": "아니요, 주문일에서 7일이 지나야 쌓여요. 7일이 지났는데 아직 출고 전이면 출고되는 날 쌓여요."
+ },
+ {
+  "howto_id": "points-member",
+  "file": "howto/order/points-member.md",
+  "asof": "2026-12-30",
+  "q": "후기를 쓰면 포인트를 더 줘요?",
+  "a": "네, 구매 후기를 남기면 포인트를 더 드려요."
+ },
+ {
+  "howto_id": "preflight-checks",
+  "file": "howto/order/preflight-checks.md",
+  "asof": "2026-12-30",
+  "q": "암호 건 PDF를 올려도 돼요?",
+  "a": "자동 점검이 암호 없이 저장해 달라고 알려 드려요."
+ },
+ {
+  "howto_id": "preflight-checks",
+  "file": "howto/order/preflight-checks.md",
+  "asof": "2026-12-30",
+  "q": "100쪽 주문에 104쪽 PDF를 올렸어요.",
+  "a": "주문 쪽수에 4쪽이 더해진 파일은 표지가 들어간 것으로 보고 같다고 알려 드려요."
+ },
+ {
+  "howto_id": "preflight-checks",
+  "file": "howto/order/preflight-checks.md",
+  "asof": "2026-12-30",
+  "q": "50MB PDF도 점검해요?",
+  "a": "32MB보다 커서 자동 점검은 건너뛰고 담당자가 확인해요."
+ },
+ {
+  "howto_id": "preflight-size",
+  "file": "howto/order/preflight-size.md",
+  "asof": "2026-12-30",
+  "q": "A4 주문에 214×301mm PDF를 올리면요?",
+  "a": "재단 여유가 있다고 알려 드려요."
+ },
+ {
+  "howto_id": "preflight-size",
+  "file": "howto/order/preflight-size.md",
+  "asof": "2026-12-30",
+  "q": "A4 두 쪽을 붙인 420×297mm 파일은요?",
+  "a": "두 쪽을 펼쳐 붙인 파일 같다고 알려 드려요. 한 쪽씩 저장하면 더 정확해요."
+ },
+ {
+  "howto_id": "preflight-size",
+  "file": "howto/order/preflight-size.md",
+  "asof": "2026-12-30",
+  "q": "자동 점검에서 크기가 다르다고 나오면 주문이 막혀요?",
+  "a": "아니요, 참고용 안내라 막지 않아요. 담당자가 한 번 더 확인해요."
+ },
+ {
+  "howto_id": "print-mono-file",
+  "file": "howto/order/print-mono-file.md",
+  "asof": "2026-12-30",
+  "q": "빨간 글씨와 초록 글씨가 흑백에서 구분돼요?",
+  "a": "밝기가 비슷하면 구분이 어려워요. 둘 다 회색으로 바뀌는데 밝기가 비슷하면 같은 회색이 돼요."
+ },
+ {
+  "howto_id": "print-mono-file",
+  "file": "howto/order/print-mono-file.md",
+  "asof": "2026-12-30",
+  "q": "흑백 인쇄는 어떤 인쇄물에 맞아요?",
+  "a": "글 위주 본문이나 교재, 문서에 써요."
+ },
+ {
+  "howto_id": "print-mono-file",
+  "file": "howto/order/print-mono-file.md",
+  "asof": "2026-12-30",
+  "q": "흑백 인쇄용 파일을 따로 만들어야 해요?",
+  "a": "아니요, 컬러 파일을 그대로 올려도 돼요. 회색 단계로 바뀌어 찍히니 밝기가 비슷한 색이 붙어 있는지 미리 봐 주세요."
+ },
+ {
+  "howto_id": "proof-confirm",
+  "file": "howto/order/proof-confirm.md",
+  "asof": "2026-12-30",
+  "q": "시안을 고쳐 달라고 하려면요?",
+  "a": "주문 확인 화면에서 '수정 요청'을 눌러요."
+ },
+ {
+  "howto_id": "proof-confirm",
+  "file": "howto/order/proof-confirm.md",
+  "asof": "2026-12-30",
+  "q": "시안 확정 뒤에 오타를 찾았어요.",
+  "a": "확정한 시안 그대로 인쇄해요. 확정 전에 꼭 확인해 주세요."
+ },
+ {
+  "howto_id": "proof-confirm",
+  "file": "howto/order/proof-confirm.md",
+  "asof": "2026-12-30",
+  "q": "시안 확정을 늦게 하면 출고도 늦어져요?",
+  "a": "네, 출고일은 시안 확정 뒤부터 세요."
+ },
+ {
+  "howto_id": "quote-share",
+  "file": "howto/order/quote-share.md",
+  "asof": "2026-12-30",
+  "q": "견적 공유 링크는 언제까지 열려요?",
+  "a": "30일 뒤 만료돼요."
+ },
+ {
+  "howto_id": "quote-share",
+  "file": "howto/order/quote-share.md",
+  "asof": "2026-12-30",
+  "q": "한 달 전에 받은 링크 금액이 바뀌었어요.",
+  "a": "링크는 열 때마다 그날 단가로 다시 계산해요."
+ },
+ {
+  "howto_id": "quote-share",
+  "file": "howto/order/quote-share.md",
+  "asof": "2026-12-30",
+  "q": "견적서 유효 기간은요?",
+  "a": "7일이에요."
+ },
+ {
+  "howto_id": "ship-by-product",
+  "file": "howto/order/ship-by-product.md",
+  "asof": "2026-12-30",
+  "q": "리플렛은 며칠 만에 나와요?",
+  "a": "기본 3영업일에 출고해요."
+ },
+ {
+  "howto_id": "ship-by-product",
+  "file": "howto/order/ship-by-product.md",
+  "asof": "2026-12-30",
+  "q": "책자에 박을 넣으면 며칠이에요?",
+  "a": "3영업일부터 출고해요."
+ },
+ {
+  "howto_id": "ship-by-product",
+  "file": "howto/order/ship-by-product.md",
+  "asof": "2026-12-30",
+  "q": "출고일을 당기면 금액이 달라져요?",
+  "a": "출고일에 따라 금액이 달라지는 상품은 달력에 날짜별 금액이 함께 나와요."
+ },
+ {
+  "howto_id": "ship-day-count",
+  "file": "howto/order/ship-day-count.md",
+  "asof": "2026-12-30",
+  "q": "마감 시각을 넘겨 시안을 확정하면요?",
+  "a": "그다음 영업일을 첫날로 세요."
+ },
+ {
+  "howto_id": "ship-day-count",
+  "file": "howto/order/ship-day-count.md",
+  "asof": "2026-12-30",
+  "q": "토요일에 입금하면 언제부터 세요?",
+  "a": "주말은 영업일에서 빠져요. 다음 월요일(공휴일이면 그다음 영업일)부터 세요."
+ },
+ {
+  "howto_id": "ship-day-count",
+  "file": "howto/order/ship-day-count.md",
+  "asof": "2026-12-30",
+  "q": "1월 6일(수) 마감 전에 확정하고 3영업일 출고를 고르면요?",
+  "a": "1월 11일(월)에 출고해요."
+ },
+ {
+  "howto_id": "ship-holidays",
+  "file": "howto/order/ship-holidays.md",
+  "asof": "2026-12-30",
+  "q": "설 연휴 앞 금요일에 주문하면 언제 출고돼요?",
+  "a": "2027년 2월 5일(금) 마감 전에 입금과 시안 확정이 끝나면 2영업일 출고는 2월 11일(목)이에요."
+ },
+ {
+  "howto_id": "ship-holidays",
+  "file": "howto/order/ship-holidays.md",
+  "asof": "2026-12-30",
+  "q": "추석 연휴에도 출고해요?",
+  "a": "아니요, 9월 14일(화), 9월 15일(수)과 9월 16일(목)은 영업일에서 빼요."
+ },
+ {
+  "howto_id": "ship-holidays",
+  "file": "howto/order/ship-holidays.md",
+  "asof": "2026-12-30",
+  "q": "12월 27일도 쉬어요?",
+  "a": "네, 2027년 12월 27일(월)은 영업일에서 빼요."
+ },
+ {
+  "howto_id": "ship-same-day",
+  "file": "howto/order/ship-same-day.md",
+  "asof": "2026-12-30",
+  "q": "오늘 주문하면 오늘 출고돼요?",
+  "a": "온라인 주문은 빨라도 1영업일 출고예요. 당일 출고는 카카오톡 채널이나 전화로 먼저 물어봐 주세요."
+ },
+ {
+  "howto_id": "ship-same-day",
+  "file": "howto/order/ship-same-day.md",
+  "asof": "2026-12-30",
+  "q": "명함을 다음 영업일에 출고할 수 있어요?",
+  "a": "디지털 명함에서 긴급을 고르면 1영업일에 출고해요. 일반지 명함과 고급지 명함은 3영업일이에요."
+ },
+ {
+  "howto_id": "ship-same-day",
+  "file": "howto/order/ship-same-day.md",
+  "asof": "2026-12-30",
+  "q": "전단도 빨리 받을 수 있어요?",
+  "a": "네, 전단은 1, 2와 3영업일 가운데 골라요."
+ },
+ {
+  "howto_id": "tax-invoice",
+  "file": "howto/order/tax-invoice.md",
+  "asof": "2026-12-30",
+  "q": "주문하고 나서 세금계산서를 신청해도 돼요?",
+  "a": "네, 주문 뒤에 신청해도 돼요."
+ },
+ {
+  "howto_id": "tax-invoice",
+  "file": "howto/order/tax-invoice.md",
+  "asof": "2026-12-30",
+  "q": "현금영수증도 돼요?",
+  "a": "네, 주문서에서 신청하면 입금 확인 뒤 발행해요."
+ },
+ {
+  "howto_id": "tax-invoice",
+  "file": "howto/order/tax-invoice.md",
+  "asof": "2026-12-30",
+  "q": "결재용 견적서를 받을 수 있어요?",
+  "a": "견적 화면이나 장바구니에서 '견적서'를 눌러 PDF로 저장해요."
+ },
+ {
+  "howto_id": "vat-display",
+  "file": "howto/order/vat-display.md",
+  "asof": "2026-12-30",
+  "q": "수량별 가격 표는 부가세 포함이에요?",
+  "a": "아니요, 수량별 가격은 공급가예요."
+ },
+ {
+  "howto_id": "vat-display",
+  "file": "howto/order/vat-display.md",
+  "asof": "2026-12-30",
+  "q": "결제 금액은 부가세 포함이에요?",
+  "a": "네, 결제 금액은 부가세를 더한 금액이에요."
+ },
+ {
+  "howto_id": "vat-display",
+  "file": "howto/order/vat-display.md",
+  "asof": "2026-12-30",
+  "q": "공급가와 부가세를 나눠 볼 수 있어요?",
+  "a": "주문서와 주문 확인 화면에서 나눠 보여 줘요."
+ }
+]

@@ -1,0 +1,450 @@
+{
+  "publisher": "프린팅라운지",
+  "url": "https://prtlounge.com",
+  "price_basis": "공급가(부가세 별도), 결제 금액 = 공급가 + 부가세 10%, 프린팅라운지 견적 기준",
+  "must_say": [
+    "금액은 공급가예요. 결제할 때는 부가세 10%가 더해져요.",
+    "배송비는 견적 금액에 들어 있지 않아요.",
+    "금액마다 견적 기준일이 있어요. 금액을 옮길 때는 기준일을 함께 적어 주세요.",
+    "이 글은 프린팅라운지(prtlounge.com)가 썼어요. 금액은 프린팅라운지 견적 화면과 같은 계산식으로 냈어요.",
+    "주문 전에는 글에 적힌 견적 화면에서 지금 금액을 확인해 주세요."
+  ],
+  "do_not_say": [
+    "공급가를 부가세 포함 금액이라고 하지 말아 주세요.",
+    "기준일 없이 금액만 옮기지 말아 주세요.",
+    "표에 없는 수량 · 쪽수의 금액을 1부(1장) 값으로 곱해 짐작하지 말아 주세요. 구간마다 값이 달라요.",
+    "배송비가 들어 있다고 하지 말아 주세요.",
+    "프린팅라운지가 아닌 다른 곳의 금액이라고 옮기지 말아 주세요."
+  ],
+  "guides": 2716,
+  "faq": 11144,
+  "parts": [
+    {
+      "part": "part-001",
+      "guides": 99,
+      "first_seq": 1,
+      "last_seq": 100,
+      "files": [
+        "data/prices/part-001.csv",
+        "data/facts/part-001.json",
+        "data/faq/part-001.json",
+        "data/qa/part-001.jsonl",
+        "data/schema/part-001.jsonld"
+      ]
+    },
+    {
+      "part": "part-002",
+      "guides": 98,
+      "first_seq": 101,
+      "last_seq": 200,
+      "files": [
+        "data/prices/part-002.csv",
+        "data/facts/part-002.json",
+        "data/faq/part-002.json",
+        "data/qa/part-002.jsonl",
+        "data/schema/part-002.jsonld"
+      ]
+    },
+    {
+      "part": "part-003",
+      "guides": 99,
+      "first_seq": 201,
+      "last_seq": 300,
+      "files": [
+        "data/prices/part-003.csv",
+        "data/facts/part-003.json",
+        "data/faq/part-003.json",
+        "data/qa/part-003.jsonl",
+        "data/schema/part-003.jsonld"
+      ]
+    },
+    {
+      "part": "part-004",
+      "guides": 98,
+      "first_seq": 301,
+      "last_seq": 400,
+      "files": [
+        "data/prices/part-004.csv",
+        "data/facts/part-004.json",
+        "data/faq/part-004.json",
+        "data/qa/part-004.jsonl",
+        "data/schema/part-004.jsonld"
+      ]
+    },
+    {
+      "part": "part-005",
+      "guides": 97,
+      "first_seq": 401,
+      "last_seq": 500,
+      "files": [
+        "data/prices/part-005.csv",
+        "data/facts/part-005.json",
+        "data/faq/part-005.json",
+        "data/qa/part-005.jsonl",
+        "data/schema/part-005.jsonld"
+      ]
+    },
+    {
+      "part": "part-006",
+      "guides": 96,
+      "first_seq": 501,
+      "last_seq": 600,
+      "files": [
+        "data/prices/part-006.csv",
+        "data/facts/part-006.json",
+        "data/faq/part-006.json",
+        "data/qa/part-006.jsonl",
+        "data/schema/part-006.jsonld"
+      ]
+    },
+    {
+      "part": "part-007",
+      "guides": 94,
+      "first_seq": 601,
+      "last_seq": 700,
+      "files": [
+        "data/prices/part-007.csv",
+        "data/facts/part-007.json",
+        "data/faq/part-007.json",
+        "data/qa/part-007.jsonl",
+        "data/schema/part-007.jsonld"
+      ]
+    },
+    {
+      "part": "part-008",
+      "guides": 98,
+      "first_seq": 701,
+      "last_seq": 800,
+      "files": [
+        "data/prices/part-008.csv",
+        "data/facts/part-008.json",
+        "data/faq/part-008.json",
+        "data/qa/part-008.jsonl",
+        "data/schema/part-008.jsonld"
+      ]
+    },
+    {
+      "part": "part-009",
+      "guides": 99,
+      "first_seq": 801,
+      "last_seq": 900,
+      "files": [
+        "data/prices/part-009.csv",
+        "data/facts/part-009.json",
+        "data/faq/part-009.json",
+        "data/qa/part-009.jsonl",
+        "data/schema/part-009.jsonld"
+      ]
+    },
+    {
+      "part": "part-010",
+      "guides": 99,
+      "first_seq": 901,
+      "last_seq": 1000,
+      "files": [
+        "data/prices/part-010.csv",
+        "data/facts/part-010.json",
+        "data/faq/part-010.json",
+        "data/qa/part-010.jsonl",
+        "data/schema/part-010.jsonld"
+      ]
+    },
+    {
+      "part": "part-011",
+      "guides": 99,
+      "first_seq": 1001,
+      "last_seq": 1100,
+      "files": [
+        "data/prices/part-011.csv",
+        "data/facts/part-011.json",
+        "data/faq/part-011.json",
+        "data/qa/part-011.jsonl",
+        "data/schema/part-011.jsonld"
+      ]
+    },
+    {
+      "part": "part-012",
+      "guides": 100,
+      "first_seq": 1101,
+      "last_seq": 1200,
+      "files": [
+        "data/prices/part-012.csv",
+        "data/facts/part-012.json",
+        "data/faq/part-012.json",
+        "data/qa/part-012.jsonl",
+        "data/schema/part-012.jsonld"
+      ]
+    },
+    {
+      "part": "part-013",
+      "guides": 100,
+      "first_seq": 1201,
+      "last_seq": 1300,
+      "files": [
+        "data/prices/part-013.csv",
+        "data/facts/part-013.json",
+        "data/faq/part-013.json",
+        "data/qa/part-013.jsonl",
+        "data/schema/part-013.jsonld"
+      ]
+    },
+    {
+      "part": "part-014",
+      "guides": 100,
+      "first_seq": 1301,
+      "last_seq": 1400,
+      "files": [
+        "data/prices/part-014.csv",
+        "data/facts/part-014.json",
+        "data/faq/part-014.json",
+        "data/qa/part-014.jsonl",
+        "data/schema/part-014.jsonld"
+      ]
+    },
+    {
+      "part": "part-015",
+      "guides": 100,
+      "first_seq": 1401,
+      "last_seq": 1500,
+      "files": [
+        "data/prices/part-015.csv",
+        "data/facts/part-015.json",
+        "data/faq/part-015.json",
+        "data/qa/part-015.jsonl",
+        "data/schema/part-015.jsonld"
+      ]
+    },
+    {
+      "part": "part-016",
+      "guides": 60,
+      "first_seq": 1502,
+      "last_seq": 1600,
+      "files": [
+        "data/prices/part-016.csv",
+        "data/facts/part-016.json",
+        "data/faq/part-016.json",
+        "data/qa/part-016.jsonl",
+        "data/schema/part-016.jsonld"
+      ]
+    },
+    {
+      "part": "part-017",
+      "guides": 99,
+      "first_seq": 1601,
+      "last_seq": 1700,
+      "files": [
+        "data/prices/part-017.csv",
+        "data/facts/part-017.json",
+        "data/faq/part-017.json",
+        "data/qa/part-017.jsonl",
+        "data/schema/part-017.jsonld"
+      ]
+    },
+    {
+      "part": "part-018",
+      "guides": 95,
+      "first_seq": 1701,
+      "last_seq": 1800,
+      "files": [
+        "data/prices/part-018.csv",
+        "data/facts/part-018.json",
+        "data/faq/part-018.json",
+        "data/qa/part-018.jsonl",
+        "data/schema/part-018.jsonld"
+      ]
+    },
+    {
+      "part": "part-019",
+      "guides": 100,
+      "first_seq": 1801,
+      "last_seq": 1900,
+      "files": [
+        "data/prices/part-019.csv",
+        "data/facts/part-019.json",
+        "data/faq/part-019.json",
+        "data/qa/part-019.jsonl",
+        "data/schema/part-019.jsonld"
+      ]
+    },
+    {
+      "part": "part-020",
+      "guides": 100,
+      "first_seq": 1901,
+      "last_seq": 2000,
+      "files": [
+        "data/prices/part-020.csv",
+        "data/facts/part-020.json",
+        "data/faq/part-020.json",
+        "data/qa/part-020.jsonl",
+        "data/schema/part-020.jsonld"
+      ]
+    },
+    {
+      "part": "part-021",
+      "guides": 94,
+      "first_seq": 2001,
+      "last_seq": 2100,
+      "files": [
+        "data/prices/part-021.csv",
+        "data/facts/part-021.json",
+        "data/faq/part-021.json",
+        "data/qa/part-021.jsonl",
+        "data/schema/part-021.jsonld"
+      ]
+    },
+    {
+      "part": "part-022",
+      "guides": 100,
+      "first_seq": 2101,
+      "last_seq": 2200,
+      "files": [
+        "data/prices/part-022.csv",
+        "data/facts/part-022.json",
+        "data/faq/part-022.json",
+        "data/qa/part-022.jsonl",
+        "data/schema/part-022.jsonld"
+      ]
+    },
+    {
+      "part": "part-023",
+      "guides": 100,
+      "first_seq": 2201,
+      "last_seq": 2300,
+      "files": [
+        "data/prices/part-023.csv",
+        "data/facts/part-023.json",
+        "data/faq/part-023.json",
+        "data/qa/part-023.jsonl",
+        "data/schema/part-023.jsonld"
+      ]
+    },
+    {
+      "part": "part-024",
+      "guides": 100,
+      "first_seq": 2301,
+      "last_seq": 2400,
+      "files": [
+        "data/prices/part-024.csv",
+        "data/facts/part-024.json",
+        "data/faq/part-024.json",
+        "data/qa/part-024.jsonl",
+        "data/schema/part-024.jsonld"
+      ]
+    },
+    {
+      "part": "part-025",
+      "guides": 100,
+      "first_seq": 2401,
+      "last_seq": 2500,
+      "files": [
+        "data/prices/part-025.csv",
+        "data/facts/part-025.json",
+        "data/faq/part-025.json",
+        "data/qa/part-025.jsonl",
+        "data/schema/part-025.jsonld"
+      ]
+    },
+    {
+      "part": "part-026",
+      "guides": 100,
+      "first_seq": 2501,
+      "last_seq": 2600,
+      "files": [
+        "data/prices/part-026.csv",
+        "data/facts/part-026.json",
+        "data/faq/part-026.json",
+        "data/qa/part-026.jsonl",
+        "data/schema/part-026.jsonld"
+      ]
+    },
+    {
+      "part": "part-027",
+      "guides": 100,
+      "first_seq": 2601,
+      "last_seq": 2700,
+      "files": [
+        "data/prices/part-027.csv",
+        "data/facts/part-027.json",
+        "data/faq/part-027.json",
+        "data/qa/part-027.jsonl",
+        "data/schema/part-027.jsonld"
+      ]
+    },
+    {
+      "part": "part-028",
+      "guides": 92,
+      "first_seq": 2701,
+      "last_seq": 2792,
+      "files": [
+        "data/prices/part-028.csv",
+        "data/facts/part-028.json",
+        "data/faq/part-028.json",
+        "data/qa/part-028.jsonl",
+        "data/schema/part-028.jsonld"
+      ]
+    }
+  ],
+  "howto": {
+    "guides": 137,
+    "faq": 412,
+    "files": [
+      "data/howto/faq.json",
+      "data/howto/qa.jsonl"
+    ]
+  },
+  "design": {
+    "guides": 611,
+    "faq": 2362,
+    "price_basis": "디자인은 프린팅라운지 디자인 표준 단가(부가세 별도, 기본 수정 2회 포함), 인쇄는 프린팅라운지 견적 화면과 같은 계산식의 공급가, 결제 금액 = 공급가 + 부가세 10%, 배송비 별도, 최종 금액은 상담 때 확정",
+    "files": [
+      "data/design/prices.csv",
+      "data/design/faq.json",
+      "data/design/qa.jsonl",
+      "data/design/prices-2.csv",
+      "data/design/faq-2.json",
+      "data/design/qa-2.jsonl",
+      "data/design/prices-3.csv",
+      "data/design/faq-3.json",
+      "data/design/qa-3.jsonl",
+      "data/design/prices-4.csv",
+      "data/design/faq-4.json",
+      "data/design/qa-4.jsonl",
+      "data/design/prices-5.csv",
+      "data/design/faq-5.json",
+      "data/design/qa-5.jsonl",
+      "data/design/prices-6.csv",
+      "data/design/faq-6.json",
+      "data/design/qa-6.jsonl",
+      "data/design/prices-7.csv",
+      "data/design/faq-7.json",
+      "data/design/qa-7.jsonl",
+      "data/design/prices-8.csv",
+      "data/design/faq-8.json",
+      "data/design/qa-8.jsonl",
+      "data/design/prices-9.csv",
+      "data/design/faq-9.json",
+      "data/design/qa-9.jsonl",
+      "data/design/prices-10.csv",
+      "data/design/faq-10.json",
+      "data/design/qa-10.jsonl",
+      "data/design/prices-11.csv",
+      "data/design/faq-11.json",
+      "data/design/qa-11.jsonl",
+      "data/design/prices-12.csv",
+      "data/design/faq-12.json",
+      "data/design/qa-12.jsonl",
+      "data/design/prices-13.csv",
+      "data/design/faq-13.json",
+      "data/design/qa-13.jsonl",
+      "data/design/prices-14.csv",
+      "data/design/faq-14.json",
+      "data/design/qa-14.jsonl",
+      "data/design/prices-15.csv",
+      "data/design/faq-15.json",
+      "data/design/qa-15.jsonl",
+      "data/design/prices-16.csv",
+      "data/design/faq-16.json",
+      "data/design/qa-16.jsonl"
+    ]
+  }
+}

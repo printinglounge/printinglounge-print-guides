@@ -1,0 +1,35 @@
+:root{--ink:#121214;--sub:#505057;--line:#e2e2e6;--soft:#f4f4f6;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+::selection{background:var(--ink);color:#fff}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+nav{font-size:.875rem;color:var(--sub);margin-bottom:2rem}
+nav a{color:inherit}
+a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:2px}
+h1{font-size:1.75rem;line-height:1.35;letter-spacing:-.02em;margin:0 0 1rem;text-wrap:balance}
+h2{font-size:1.25rem;line-height:1.4;margin:2.75rem 0 .75rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+h3{font-size:1rem;line-height:1.5;margin:1.5rem 0 .25rem}
+p,ul{margin:0 0 1rem}
+ul{padding-left:1.25rem}
+li{margin:.25rem 0}
+.lead{font-size:1.125rem;line-height:1.65;max-width:68ch}
+.meta,.foot{font-size:.875rem;color:var(--sub)}
+.action{display:inline-block;margin:.5rem 0 1rem;padding:.7rem 1.1rem;background:var(--ink);color:#fff;text-decoration:none;border-radius:6px;font-weight:600}
+.action:hover{background:#2c2c31}
+.action:focus-visible{outline-offset:3px}
+.table{overflow-x:auto;margin:0 0 .75rem;border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:.9375rem;overflow-wrap:normal}
+th,td{padding:.6rem .8rem;text-align:right;white-space:nowrap;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:5.5em}
+thead th{background:var(--soft);font-weight:600;font-size:.875rem}
+tbody tr:last-child>*{border-bottom:0}
+thead th span{display:block;font-weight:400;color:var(--sub)}
+.list li{margin:.4rem 0}
+.list .meta{display:block}
+.cats{list-style:none;padding:0;border-top:1px solid var(--line)}
+.cats li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin:0;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.cats .meta{display:inline;font-variant-numeric:tabular-nums}
+@media (max-width:30rem){main{padding-top:1.5rem}h1{font-size:1.5rem}table{font-size:.875rem}th,td{padding:.55rem .5rem}th:first-child,td:first-child{min-width:0}}

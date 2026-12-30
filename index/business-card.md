@@ -1,0 +1,93 @@
+# 프린팅라운지 인쇄 안내: 명함
+
+명함 글 87편이에요. 금액은 글마다 적힌 견적 기준일의 공급가(부가세 별도)예요.
+
+- [명함 500장, 일반지 · 고급지 · 디지털 명함 중 무엇이 얼마예요?](../guides/business-card/0015-card-compare-500.md) · 2026년 12월 30일 기준
+- [명함 1,000장, 일반지 · 고급지 · 디지털 명함 중 무엇이 얼마예요?](../guides/business-card/0033-card-compare-1000.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g 양면, 수량별 가격은요?](../guides/business-card/0051-card-business-card-snow250-double-none-square-qty.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g 양면 무광 코팅 몇 장에 얼마예요?](../guides/business-card/0069-card-business-card-snow250-double-matte-square-qty.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g 단면 귀도리 몇 장에 얼마예요?](../guides/business-card/0087-card-business-card-snow250-single-none-corner-qty.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g 단면 무광 코팅 귀도리, 수량별 가격은요?](../guides/business-card/0105-card-business-card-snow250-single-matte-corner-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g 양면, 수량별 가격은요?](../guides/business-card/0123-card-premium-card-nuvo227-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g 양면 귀도리, 수량별 가격은요?](../guides/business-card/0141-card-premium-card-nuvo227-double-x-corner-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 린넨커버 216g 양면 귀도리, 수량별 가격은요?](../guides/business-card/0158-card-premium-card-linen216-double-x-corner-qty.md) · 2026년 12월 30일 기준
+- [명함 1,000장 가격은 얼마예요?](../guides/business-card/0176-card-premium-card-yupo250-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g 단면 귀도리, 수량별 가격은요?](../guides/business-card/0194-card-premium-card-yupo250-single-x-corner-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g 양면 몇 장에 얼마예요?](../guides/business-card/0212-card-premium-card-arte310-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g 단면 귀도리, 수량별 가격은요?](../guides/business-card/0230-card-premium-card-arte310-single-x-corner-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g 양면 몇 장에 얼마예요?](../guides/business-card/0248-card-premium-card-stardream-gold240-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g 양면, 수량별 가격은요?](../guides/business-card/0266-card-premium-card-stardream-quartz240-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g 양면, 수량별 가격은요?](../guides/business-card/0284-card-digital-card-rendezvous210-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g 양면 몇 장에 얼마예요?](../guides/business-card/0301-card-digital-card-nuvo227-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [디지털 명함 스노우 250g 양면, 수량별 가격은요?](../guides/business-card/0319-card-digital-card-snow250-double-x-square-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 양면, 종이별 가격 차이는요?](../guides/business-card/0337-card-premium-card-papers-double-square.md) · 2026년 12월 30일 기준
+- [고급지 명함 단면, 종이별 가격 차이는요?](../guides/business-card/0355-card-premium-card-papers-single-square.md) · 2026년 12월 30일 기준
+- [디지털 명함 양면, 종이별 가격 차이는요?](../guides/business-card/0373-card-digital-card-papers-double-square.md) · 2026년 12월 30일 기준
+- [일반지 명함 양면, 무광 코팅하면 얼마 더 들어요?](../guides/business-card/0390-card-business-card-coat-double-square.md) · 2026년 12월 30일 기준
+- [일반지 명함 단면 귀도리, 무광 코팅하면 얼마 더 들어요?](../guides/business-card/0407-card-business-card-coat-single-corner.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g, 1영업일에 출고하는 긴급 주문은 얼마예요?](../guides/business-card/0424-card-digital-card-rendezvous210-rush.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g, 1영업일에 출고하는 긴급 주문은 얼마예요?](../guides/business-card/0441-card-digital-card-nuvo227-rush.md) · 2026년 12월 30일 기준
+- [디지털 명함 스노우 250g, 1영업일에 출고하는 긴급 주문은 얼마예요?](../guides/business-card/0458-card-digital-card-snow250-rush.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0475-card-business-card-snow250-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0492-card-premium-card-nuvo227-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0508-card-premium-card-yupo250-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0524-card-premium-card-arte310-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0541-card-premium-card-stardream-gold240-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 귀도리(둥근 모서리)를 넣으면 얼마 더 들어요?](../guides/business-card/0558-card-premium-card-stardream-quartz240-corner.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0575-card-business-card-snow250-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0592-card-premium-card-nuvo227-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0609-card-premium-card-yupo250-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0626-card-premium-card-arte310-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0643-card-premium-card-stardream-gold240-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 단면과 양면은 얼마나 달라요?](../guides/business-card/0660-card-premium-card-stardream-quartz240-sides.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0677-card-business-card-snow250-jobs.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0694-card-premium-card-nuvo227-jobs.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0711-card-premium-card-yupo250-jobs.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0728-card-premium-card-arte310-jobs.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0745-card-premium-card-stardream-gold240-jobs.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0762-card-premium-card-stardream-quartz240-jobs.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0779-card-digital-card-rendezvous210-jobs.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0795-card-digital-card-nuvo227-jobs.md) · 2026년 12월 30일 기준
+- [디지털 명함 스노우 250g, 직원 여러 명 명함을 한 번에 만들면 얼마예요?](../guides/business-card/0811-card-digital-card-snow250-jobs.md) · 2026년 12월 30일 기준
+- [물이나 땀에 젖기 쉬운 현장용 명함, 200장이면 종이별로 얼마예요?](../guides/business-card/0827-x-card-use-water-200.md) · 2026년 12월 30일 기준
+- [펄 빛이 도는 명함, 200장이면 종이별로 얼마예요?](../guides/business-card/0843-x-card-use-pearl-200.md) · 2026년 12월 30일 기준
+- [만졌을 때 질감이 느껴지는 명함, 200장이면 종이별로 얼마예요?](../guides/business-card/0859-x-card-use-texture-200.md) · 2026년 12월 30일 기준
+- [도톰하고 단단한 명함, 200장이면 종이별로 얼마예요?](../guides/business-card/0875-x-card-use-thick-200.md) · 2026년 12월 30일 기준
+- [적은 수량을 빨리 받는 명함, 100장이면 종이별로 얼마예요?](../guides/business-card/0891-x-card-use-fewfast-100.md) · 2026년 12월 30일 기준
+- [적은 수량의 도톰한 명함, 100장이면 종이별로 얼마예요?](../guides/business-card/0907-x-card-use-fewthick-100.md) · 2026년 12월 30일 기준
+- [적은 수량의 도톰한 명함, 300장이면 종이별로 얼마예요?](../guides/business-card/0923-x-card-use-fewthick-300.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/0937-x-card-business-card-snow250-qty-sides.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 귀도리를 넣으면 수량별로 얼마예요?](../guides/business-card/0951-x-card-business-card-snow250-qty-corner.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/0965-x-card-business-card-snow250-jobs-qty.md) · 2026년 12월 30일 기준
+- [일반지 명함 스노우 250g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/0978-x-card-business-card-snow250-vat.md) · 2026년 12월 30일 기준
+- [명함 가격은 얼마예요?](../guides/business-card/0991-x-card-business-card-coat-qty-square.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/1004-x-card-premium-card-nuvo227-qty-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 귀도리를 넣으면 수량별로 얼마예요?](../guides/business-card/1017-x-card-premium-card-nuvo227-qty-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1030-x-card-premium-card-nuvo227-jobs-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 227g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1043-x-card-premium-card-nuvo227-vat.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/1056-x-card-premium-card-yupo250-qty-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 귀도리를 넣으면 수량별로 얼마예요?](../guides/business-card/1069-x-card-premium-card-yupo250-qty-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1081-x-card-premium-card-yupo250-jobs-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 유포지 250g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1093-x-card-premium-card-yupo250-vat.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/1105-x-card-premium-card-arte310-qty-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 귀도리를 넣으면 수량별로 얼마예요?](../guides/business-card/1117-x-card-premium-card-arte310-qty-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1129-x-card-premium-card-arte310-jobs-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 아르떼 화이트 310g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1140-x-card-premium-card-arte310-vat.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/1152-x-card-premium-card-stardream-gold240-qty-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 귀도리를 넣으면 수량별로 얼마예요?](../guides/business-card/1164-x-card-premium-card-stardream-gold240-qty-corner.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 골드 240g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1176-x-card-premium-card-stardream-gold240-vat.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 수량과 단면·양면에 따라 얼마예요?](../guides/business-card/1187-x-card-premium-card-stardream-quartz240-qty-sides.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1198-x-card-premium-card-stardream-quartz240-jobs-qty.md) · 2026년 12월 30일 기준
+- [고급지 명함 스타드림 쿼츠 240g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1208-x-card-premium-card-stardream-quartz240-vat.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g, 긴급 출고는 수량별로 얼마 더 들어요?](../guides/business-card/1218-x-card-digital-card-rendezvous210-qty-rush.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1228-x-card-digital-card-rendezvous210-jobs-qty.md) · 2026년 12월 30일 기준
+- [디지털 명함 랑데뷰 울트라 210g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1238-x-card-digital-card-rendezvous210-vat.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g, 긴급 출고는 수량별로 얼마 더 들어요?](../guides/business-card/1249-x-card-digital-card-nuvo227-qty-rush.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1259-x-card-digital-card-nuvo227-jobs-qty.md) · 2026년 12월 30일 기준
+- [디지털 명함 반누보 화이트 227g, 부가세까지 넣은 결제 금액은요?](../guides/business-card/1269-x-card-digital-card-nuvo227-vat.md) · 2026년 12월 30일 기준
+- [명함, 빨리 받으려면 얼마예요?](../guides/business-card/1279-x-card-digital-card-snow250-qty-rush.md) · 2026년 12월 30일 기준
+- [디지털 명함 스노우 250g, 사람 수와 1인당 장수에 따라 얼마예요?](../guides/business-card/1289-x-card-digital-card-snow250-jobs-qty.md) · 2026년 12월 30일 기준
+- [명함 100장 가격은 얼마예요?](../guides/business-card/1299-x-card-digital-card-snow250-vat.md) · 2026년 12월 30일 기준
+- [고급지 명함 반누보 화이트 250g 단면 귀도리 몇 장에 얼마예요?](../guides/business-card/1728-card-premium-card-nuvo250-single-x-corner-qty.md) · 2026년 12월 30일 기준
+
+- [프린팅라운지 인쇄 안내 처음으로](../README.md)

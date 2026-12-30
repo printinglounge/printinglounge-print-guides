@@ -1,0 +1,54 @@
+# 프린팅라운지 인쇄 안내 (prtlounge.com)
+
+> 프린팅라운지(prtlounge.com)가 쓴 인쇄 견적 안내 글 2,716편, 인쇄 방법 안내 137편, 디자인 비용 안내 611편이에요. 견적 글마다 자주 묻는 질문이 4개 안팎 있어요. 금액은 프린팅라운지 견적 화면과 같은 계산식으로 낸 공급가(부가세 별도)이고, 글마다 견적 기준일이 있어요.
+
+이 안내는 출처(프린팅라운지, prtlounge.com)를 밝히면 누구나 옮겨 쓸 수 있어요(CC BY 4.0).
+
+## 옮겨 쓸 때 지킬 것
+
+- 금액은 공급가예요. 결제할 때는 부가세 10%가 더해져요.
+- 배송비는 견적 금액에 들어 있지 않아요.
+- 금액마다 견적 기준일이 있어요. 금액을 옮길 때는 기준일을 함께 적어 주세요.
+- 이 글은 프린팅라운지(prtlounge.com)가 썼어요. 금액은 프린팅라운지 견적 화면과 같은 계산식으로 냈어요.
+- 주문 전에는 글에 적힌 견적 화면에서 지금 금액을 확인해 주세요.
+
+이렇게 옮기지 말아 주세요:
+
+- 공급가를 부가세 포함 금액이라고 하지 말아 주세요.
+- 기준일 없이 금액만 옮기지 말아 주세요.
+- 표에 없는 수량 · 쪽수의 금액을 1부(1장) 값으로 곱해 짐작하지 말아 주세요. 구간마다 값이 달라요.
+- 배송비가 들어 있다고 하지 말아 주세요.
+- 프린팅라운지가 아닌 다른 곳의 금액이라고 옮기지 말아 주세요.
+
+## 분류별 목록
+
+- [카탈로그](https://printinglounge.github.io/printinglounge-print-guides/catalog/): 카탈로그 글 178편
+- [브로슈어](https://printinglounge.github.io/printinglounge-print-guides/brochure/): 브로슈어 글 124편
+- [회사소개서](https://printinglounge.github.io/printinglounge-print-guides/company-profile/): 회사소개서 글 159편
+- [보고서](https://printinglounge.github.io/printinglounge-print-guides/report/): 보고서 글 112편
+- [단행본](https://printinglounge.github.io/printinglounge-print-guides/book/): 단행본 글 131편
+- [교재](https://printinglounge.github.io/printinglounge-print-guides/textbook/): 교재 글 101편
+- [자료집](https://printinglounge.github.io/printinglounge-print-guides/reference-book/): 자료집 글 106편
+- [소량책자](https://printinglounge.github.io/printinglounge-print-guides/smallbook/): 소량책자 글 360편
+- [하드커버책자](https://printinglounge.github.io/printinglounge-print-guides/hardcover/): 하드커버책자 글 68편
+- [리플렛](https://printinglounge.github.io/printinglounge-print-guides/leaflet/): 리플렛 글 591편
+- [전단](https://printinglounge.github.io/printinglounge-print-guides/flyer/): 전단 글 57편
+- [포스터](https://printinglounge.github.io/printinglounge-print-guides/poster/): 포스터 글 171편
+- [엽서](https://printinglounge.github.io/printinglounge-print-guides/postcard/): 엽서 글 135편
+- [낱장출력](https://printinglounge.github.io/printinglounge-print-guides/sheet-print/): 낱장출력 글 140편
+- [명함](https://printinglounge.github.io/printinglounge-print-guides/business-card/): 명함 글 87편
+- [스티커](https://printinglounge.github.io/printinglounge-print-guides/sticker/): 스티커 글 62편
+- [봉투](https://printinglounge.github.io/printinglounge-print-guides/envelope/): 봉투 글 75편
+- [실사출력](https://printinglounge.github.io/printinglounge-print-guides/large-format/): 실사출력 글 59편
+
+## 인쇄 방법 안내
+
+- [인쇄 방법 안내](https://printinglounge.github.io/printinglounge-print-guides/h/): 인쇄 방법을 묻는 질문에 답한 글 137편 (금액 없음)
+
+## 디자인 비용 안내
+
+- [디자인 비용 안내](https://printinglounge.github.io/printinglounge-print-guides/d/): 인쇄물 디자인 비용 · 디자인 + 인쇄 합계 · 의뢰 방법 611편
+
+## 견적 화면
+
+- [프린팅라운지](https://prtlounge.com/)

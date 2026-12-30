@@ -1,0 +1,2788 @@
+[
+ {
+  "guide_id": "profile-small-foil",
+  "file": "guides/smallbook/0401-profile-small-foil.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 20부) 가격은 얼마예요?",
+  "a": "A4 무선 컬러 소량책자(40쪽, 20부)는 프린팅라운지 기준 후가공 없음 공급가 78,000원, 박 128,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-foil",
+  "file": "guides/smallbook/0401-profile-small-foil.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 20부)에 박을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 78,000원에서 128,000원으로 50,000원 올라가요."
+ },
+ {
+  "guide_id": "profile-small-foil",
+  "file": "guides/smallbook/0401-profile-small-foil.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 20부)를 박으로 하면 1부 값이 얼마예요?",
+  "a": "박은 1부에 공급가 6,400원이에요."
+ },
+ {
+  "guide_id": "profile-small-foil",
+  "file": "guides/smallbook/0401-profile-small-foil.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 20부)를 후가공 없이 하면 1부 값이 얼마예요?",
+  "a": "후가공 없음은 1부에 공급가 3,900원이에요."
+ },
+ {
+  "guide_id": "profile-small-foil",
+  "file": "guides/smallbook/0401-profile-small-foil.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 20부)는 후가공에 따라 출고일이 달라요?",
+  "a": "네, 후가공 없음만 2영업일이고 나머지 후가공은 3영업일이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-mono-mojo-white-size",
+  "file": "guides/hardcover/0402-bk-hardcover-mono-mojo-white-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 흑백 소량책자(백색모조 100g, 100쪽 10부) 가격은 얼마예요?",
+  "a": "양장 흑백 소량책자(백색모조 100g, 100쪽 10부)는 프린팅라운지 기준 A4(210×297mm) 공급가 545,000원, B5(182×257mm) 545,000원, A5(148×210mm) 530,000원, B6(128×182mm) 545,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "bk-hardcover-mono-mojo-white-size",
+  "file": "guides/hardcover/0402-bk-hardcover-mono-mojo-white-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 흑백 소량책자(백색모조 100g, 100쪽 10부)는 A5(148×210mm)에서 A4(210×297mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 530,000원에서 545,000원으로 15,000원 올라가요."
+ },
+ {
+  "guide_id": "bk-hardcover-mono-mojo-white-size",
+  "file": "guides/hardcover/0402-bk-hardcover-mono-mojo-white-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 흑백 소량책자(백색모조 100g, 100쪽 10부)는 B5(182×257mm)로 하면 공급가가 얼마예요?",
+  "a": "B5는 공급가 545,000원이에요. A5보다 15,000원 더 들어요."
+ },
+ {
+  "guide_id": "bk-hardcover-mono-mojo-white-size",
+  "file": "guides/hardcover/0402-bk-hardcover-mono-mojo-white-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 흑백 소량책자(백색모조 100g, 100쪽 10부)를 A5(148×210mm)로 하면 1부 값이 얼마예요?",
+  "a": "A5는 1부에 공급가 53,000원이에요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-200-sides",
+  "file": "guides/flyer/0403-flyer-b4-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 200g 전단(100장) 가격은 얼마예요?",
+  "a": "B4 스노우 200g 전단(100장)은 프린팅라운지 기준 단면 공급가 41,340원, 양면 68,510원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-200-sides",
+  "file": "guides/flyer/0403-flyer-b4-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 200g 전단(100장)은 단면에서 양면으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 41,340원에서 68,510원으로 27,170원 올라가요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-200-sides",
+  "file": "guides/flyer/0403-flyer-b4-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 200g 전단(100장)을 양면으로 하면 1장 값이 얼마예요?",
+  "a": "양면은 1장에 공급가 685원이에요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-200-sides",
+  "file": "guides/flyer/0403-flyer-b4-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 200g 전단(100장)을 단면으로 하면 1장 값이 얼마예요?",
+  "a": "단면은 1장에 공급가 413원이에요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-110",
+  "file": "guides/poster/0404-poster-a2-kinds-110.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 130g~아트 120g) 가격은 얼마예요?",
+  "a": "A2 단면 포스터(100장)는 프린팅라운지 기준 랑데뷰 울트라 130g 공급가 79,560원, 백색모조 120g 67,470원, 스노우 120g 67,340원, 아트 120g 67,340원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-110",
+  "file": "guides/poster/0404-poster-a2-kinds-110.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 130g~아트 120g)는 스노우 120g에서 랑데뷰 울트라 130g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 67,340원에서 79,560원으로 12,220원 올라가요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-110",
+  "file": "guides/poster/0404-poster-a2-kinds-110.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 130g~아트 120g)는 백색모조 120g으로 하면 공급가가 얼마예요?",
+  "a": "백색모조 120g은 공급가 67,470원이에요. 스노우 120g보다 130원 더 들어요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-110",
+  "file": "guides/poster/0404-poster-a2-kinds-110.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 130g~아트 120g)를 스노우 120g으로 하면 1장 값이 얼마예요?",
+  "a": "스노우 120g은 1장에 공급가 673원이에요."
+ },
+ {
+  "guide_id": "postcard-b4-snow-double-weight",
+  "file": "guides/postcard/0405-postcard-b4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 양면 엽서(100장) 가격은 얼마예요?",
+  "a": "B4 스노우 양면 엽서(100장)는 프린팅라운지 기준 스노우 250g 공급가 69,680원, 스노우 300g 70,850원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "postcard-b4-snow-double-weight",
+  "file": "guides/postcard/0405-postcard-b4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 양면 엽서(100장)는 스노우 250g에서 스노우 300g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 69,680원에서 70,850원으로 1,170원 올라가요."
+ },
+ {
+  "guide_id": "postcard-b4-snow-double-weight",
+  "file": "guides/postcard/0405-postcard-b4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 양면 엽서(100장)를 스노우 300g으로 하면 1장 값이 얼마예요?",
+  "a": "스노우 300g은 1장에 공급가 709원이에요."
+ },
+ {
+  "guide_id": "postcard-b4-snow-double-weight",
+  "file": "guides/postcard/0405-postcard-b4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 양면 엽서(100장)를 스노우 250g으로 하면 1장 값이 얼마예요?",
+  "a": "스노우 250g은 1장에 공급가 697원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-newplus-white-80-double-pages",
+  "file": "guides/sheet-print/0406-loose-sheet-b6-newplus-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 뉴플러스 백색 80g 양면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "B6 뉴플러스 백색 80g 양면 낱장출력(10부)은 프린팅라운지 기준 2쪽 공급가 9,600원, 300쪽 공급가 168,600원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-newplus-white-80-double-pages",
+  "file": "guides/sheet-print/0406-loose-sheet-b6-newplus-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 뉴플러스 백색 80g 양면 낱장출력(10부)은 2쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 9,600원에서 168,600원으로 159,000원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-newplus-white-80-double-pages",
+  "file": "guides/sheet-print/0406-loose-sheet-b6-newplus-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 뉴플러스 백색 80g 양면 낱장출력(10부)은 10쪽으로 하면 공급가가 얼마예요?",
+  "a": "10쪽은 공급가 10,920원이에요. 2쪽보다 1,320원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-newplus-white-80-double-pages",
+  "file": "guides/sheet-print/0406-loose-sheet-b6-newplus-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 뉴플러스 백색 80g 양면 낱장출력(10부)을 2쪽으로 하면 1부 값이 얼마예요?",
+  "a": "2쪽은 1부에 공급가 960원이에요."
+ },
+ {
+  "guide_id": "card-business-card-coat-single-corner",
+  "file": "guides/business-card/0407-card-business-card-coat-single-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 단면 일반지 명함(500장) 가격은 얼마예요?",
+  "a": "스노우 250g 단면 일반지 명함(500장)은 프린팅라운지 기준 코팅 없음 공급가 7,380원, 무광 코팅 8,370원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-business-card-coat-single-corner",
+  "file": "guides/business-card/0407-card-business-card-coat-single-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 단면 일반지 명함(500장)에 무광 코팅을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 7,380원에서 8,370원으로 990원 올라가요."
+ },
+ {
+  "guide_id": "card-business-card-coat-single-corner",
+  "file": "guides/business-card/0407-card-business-card-coat-single-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 단면 일반지 명함(500장)을 무광 코팅으로 하면 1장 값이 얼마예요?",
+  "a": "무광 코팅은 1장에 공급가 17원이에요."
+ },
+ {
+  "guide_id": "card-business-card-coat-single-corner",
+  "file": "guides/business-card/0407-card-business-card-coat-single-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 단면 일반지 명함(500장)을 코팅 없이 하면 1장 값이 얼마예요?",
+  "a": "코팅 없음은 1장에 공급가 15원이에요."
+ },
+ {
+  "guide_id": "sticker-kraft-custom-0",
+  "file": "guides/sticker/0408-sticker-kraft-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지 스티커(1,000장, 30×30mm~70×70mm) 가격은 얼마예요?",
+  "a": "크라프트지 스티커(1,000장)는 프린팅라운지 기준 30×30mm 공급가 26,280원, 40×40mm 26,280원, 60×40mm 27,840원, 70×70mm 55,560원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sticker-kraft-custom-0",
+  "file": "guides/sticker/0408-sticker-kraft-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지 스티커(1,000장, 30×30mm~70×70mm)는 30×30mm에서 70×70mm로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 26,280원에서 55,560원으로 29,280원 올라가요."
+ },
+ {
+  "guide_id": "sticker-kraft-custom-0",
+  "file": "guides/sticker/0408-sticker-kraft-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지 스티커(1,000장, 30×30mm~70×70mm)는 40×40mm로 하면 공급가가 얼마예요?",
+  "a": "40×40mm는 공급가 26,280원이에요. 30×30mm와 같아요."
+ },
+ {
+  "guide_id": "sticker-kraft-custom-0",
+  "file": "guides/sticker/0408-sticker-kraft-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "크라프트지 스티커(1,000장, 30×30mm~70×70mm)를 30×30mm로 하면 1장 값이 얼마예요?",
+  "a": "30×30mm는 1장에 공급가 26원이에요."
+ },
+ {
+  "guide_id": "env-envelope-medium-mono-260x190-papers",
+  "file": "guides/envelope/0409-env-envelope-medium-mono-260x190-papers.md",
+  "asof": "2026-12-30",
+  "q": "260×190mm 흑백 중봉투(1,000장) 가격은 얼마예요?",
+  "a": "260×190mm 흑백 중봉투(1,000장)는 프린팅라운지 기준 모조 100g 공급가 64,000원, 크라프트 80g 60,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-medium-mono-260x190-papers",
+  "file": "guides/envelope/0409-env-envelope-medium-mono-260x190-papers.md",
+  "asof": "2026-12-30",
+  "q": "260×190mm 흑백 중봉투(1,000장)는 크라프트 80g에서 모조 100g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 60,000원에서 64,000원으로 4,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-medium-mono-260x190-papers",
+  "file": "guides/envelope/0409-env-envelope-medium-mono-260x190-papers.md",
+  "asof": "2026-12-30",
+  "q": "260×190mm 흑백 중봉투(1,000장)를 모조 100g으로 하면 1장 값이 얼마예요?",
+  "a": "모조 100g은 1장에 공급가 64원이에요."
+ },
+ {
+  "guide_id": "env-envelope-medium-mono-260x190-papers",
+  "file": "guides/envelope/0409-env-envelope-medium-mono-260x190-papers.md",
+  "asof": "2026-12-30",
+  "q": "260×190mm 흑백 중봉투(1,000장)를 크라프트 80g으로 하면 1장 값이 얼마예요?",
+  "a": "크라프트 80g은 1장에 공급가 60원이에요."
+ },
+ {
+  "guide_id": "scroll-600x900-days",
+  "file": "guides/large-format/0410-scroll-600x900-days.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 족자봉(1장) 가격은 얼마예요?",
+  "a": "600×900mm 족자봉(1장)은 프린팅라운지 기준 3영업일 출고 공급가 30,000원, 2영업일 출고 공급가 33,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "scroll-600x900-days",
+  "file": "guides/large-format/0410-scroll-600x900-days.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 족자봉(1장)은 출고를 서두르지 않으면 얼마예요?",
+  "a": "3영업일 출고 공급가는 30,000원이에요. 출고를 당길수록 올라가요."
+ },
+ {
+  "guide_id": "scroll-600x900-days",
+  "file": "guides/large-format/0410-scroll-600x900-days.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 족자봉(1장)은 출고일을 당기면 얼마 더 들어요?",
+  "a": "2영업일 출고는 공급가가 30,000원에서 33,000원으로 3,000원 올라가요."
+ },
+ {
+  "guide_id": "scroll-600x900-days",
+  "file": "guides/large-format/0410-scroll-600x900-days.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 족자봉(1장)은 2영업일 출고로 받으면 1장 값이 얼마예요?",
+  "a": "2영업일 출고는 1장에 공급가 33,000원이에요."
+ },
+ {
+  "guide_id": "catalog-inner-mojo-newplus",
+  "file": "guides/catalog/0411-catalog-inner-mojo-newplus.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 32쪽, 1,000부) 가격은 얼마예요?",
+  "a": "아니요, 이 사양에서는 공급가가 줄지 않아요. A4 중철 카탈로그(내지 32쪽, 1,000부)는 프린팅라운지 기준 스노우지 백색 100g 공급가 898,500원, 모조지 백색 100g 899,600원, 뉴플러스 백색 100g 915,000원, 미색모조지 100g 905,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-inner-mojo-newplus",
+  "file": "guides/catalog/0411-catalog-inner-mojo-newplus.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 32쪽, 1,000부)는 스노우지 백색 100g에서 뉴플러스 백색 100g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 898,500원에서 915,000원으로 16,500원 올라가요."
+ },
+ {
+  "guide_id": "catalog-inner-mojo-newplus",
+  "file": "guides/catalog/0411-catalog-inner-mojo-newplus.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 32쪽, 1,000부)는 모조지 백색 100g으로 하면 공급가가 얼마예요?",
+  "a": "모조지 백색 100g은 공급가 899,600원이에요. 스노우지 백색 100g보다 1,100원 더 들어요."
+ },
+ {
+  "guide_id": "catalog-inner-mojo-newplus",
+  "file": "guides/catalog/0411-catalog-inner-mojo-newplus.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 32쪽, 1,000부)를 스노우지 백색 100g으로 하면 1부 값이 얼마예요?",
+  "a": "스노우지 백색 100g은 1부에 공급가 899원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-m-snow-100-qty",
+  "file": "guides/brochure/0412-cat-perfect-b6-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽) 가격은 얼마예요?",
+  "a": "B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽)는 프린팅라운지 기준 300부 공급가 731,700원, 10,000부 공급가 4,843,200원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-m-snow-100-qty",
+  "file": "guides/brochure/0412-cat-perfect-b6-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,439원에서 10,000부 484원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-m-snow-100-qty",
+  "file": "guides/brochure/0412-cat-perfect-b6-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 731,700원에서 780,100원으로 48,400원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-m-snow-100-qty",
+  "file": "guides/brochure/0412-cat-perfect-b6-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 4,843,200원, 1부 484원이에요."
+ },
+ {
+  "guide_id": "profile-size-1000",
+  "file": "guides/company-profile/0413-profile-size-1000.md",
+  "asof": "2026-12-30",
+  "q": "중철 회사소개서(내지 16쪽, 1,000부) 가격은 얼마예요?",
+  "a": "중철 회사소개서(내지 16쪽, 1,000부)는 프린팅라운지 기준 A4(210×297mm) 공급가 707,100원, B5(182×257mm) 617,300원, A5(148×210mm) 529,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-size-1000",
+  "file": "guides/company-profile/0413-profile-size-1000.md",
+  "asof": "2026-12-30",
+  "q": "중철 회사소개서(내지 16쪽, 1,000부)는 A5(148×210mm)에서 A4(210×297mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 529,000원에서 707,100원으로 178,100원 올라가요."
+ },
+ {
+  "guide_id": "profile-size-1000",
+  "file": "guides/company-profile/0413-profile-size-1000.md",
+  "asof": "2026-12-30",
+  "q": "중철 회사소개서(내지 16쪽, 1,000부)는 B5(182×257mm)로 하면 공급가가 얼마예요?",
+  "a": "B5는 공급가 617,300원이에요. A5보다 88,300원 더 들어요."
+ },
+ {
+  "guide_id": "profile-size-1000",
+  "file": "guides/company-profile/0413-profile-size-1000.md",
+  "asof": "2026-12-30",
+  "q": "중철 회사소개서(내지 16쪽, 1,000부)를 A5(148×210mm)로 하면 1부 값이 얼마예요?",
+  "a": "A5는 1부에 공급가 529원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-c-mojo-white-100-pages",
+  "file": "guides/report/0414-cat-perfect-b5-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 보고서(내지 모조지 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "B5 무선 보고서(내지 모조지 백색 100g, 500부)는 프린팅라운지 기준 내지 40쪽 공급가 896,500원, 내지 240쪽 공급가 3,147,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-c-mojo-white-100-pages",
+  "file": "guides/report/0414-cat-perfect-b5-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 보고서(내지 모조지 백색 100g, 500부)는 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 896,500원에서 3,147,000원으로 2,250,500원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-c-mojo-white-100-pages",
+  "file": "guides/report/0414-cat-perfect-b5-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 보고서(내지 모조지 백색 100g, 500부)는 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 1,122,000원이에요. 내지 40쪽보다 225,500원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-c-mojo-white-100-pages",
+  "file": "guides/report/0414-cat-perfect-b5-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 보고서(내지 모조지 백색 100g, 500부)를 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,793원이에요."
+ },
+ {
+  "guide_id": "cat-saddle-b6-m-newplus-white-100-pages",
+  "file": "guides/book/0415-cat-saddle-b6-m-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 중철 단행본(내지 뉴플러스 백색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "B6 중철 단행본(내지 뉴플러스 백색 100g 흑백, 500부)은 프린팅라운지 기준 내지 8쪽 공급가 299,100원, 내지 40쪽 공급가 415,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-saddle-b6-m-newplus-white-100-pages",
+  "file": "guides/book/0415-cat-saddle-b6-m-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 중철 단행본(내지 뉴플러스 백색 100g 흑백, 500부)은 내지 8쪽에서 내지 40쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 299,100원에서 415,500원으로 116,400원 올라가요."
+ },
+ {
+  "guide_id": "cat-saddle-b6-m-newplus-white-100-pages",
+  "file": "guides/book/0415-cat-saddle-b6-m-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 중철 단행본(내지 뉴플러스 백색 100g 흑백, 500부)은 내지 12쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 12쪽은 공급가 309,400원이에요. 내지 8쪽보다 10,300원 더 들어요."
+ },
+ {
+  "guide_id": "cat-saddle-b6-m-newplus-white-100-pages",
+  "file": "guides/book/0415-cat-saddle-b6-m-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 중철 단행본(내지 뉴플러스 백색 100g 흑백, 500부)을 내지 8쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 8쪽은 1부에 공급가 598원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-mojo-ivory-100-pages",
+  "file": "guides/textbook/0416-cat-perfect-a5-m-mojo-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 교재(내지 미색모조지 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A5 무선 교재(내지 미색모조지 100g 흑백, 500부)는 프린팅라운지 기준 내지 40쪽 공급가 592,600원, 내지 240쪽 공급가 1,417,600원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-mojo-ivory-100-pages",
+  "file": "guides/textbook/0416-cat-perfect-a5-m-mojo-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 교재(내지 미색모조지 100g 흑백, 500부)는 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 592,600원에서 1,417,600원으로 825,000원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-mojo-ivory-100-pages",
+  "file": "guides/textbook/0416-cat-perfect-a5-m-mojo-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 교재(내지 미색모조지 100g 흑백, 500부)는 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 644,100원이에요. 내지 40쪽보다 51,500원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-mojo-ivory-100-pages",
+  "file": "guides/textbook/0416-cat-perfect-a5-m-mojo-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 교재(내지 미색모조지 100g 흑백, 500부)를 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,185원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-snow-100-pages",
+  "file": "guides/reference-book/0417-cat-ring-a5-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 스노우지 백색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A5 스프링 자료집(내지 스노우지 백색 100g 흑백, 500부)은 프린팅라운지 기준 내지 16쪽 공급가 667,800원, 내지 120쪽 공급가 1,207,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-snow-100-pages",
+  "file": "guides/reference-book/0417-cat-ring-a5-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 스노우지 백색 100g 흑백, 500부)은 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 667,800원에서 1,207,500원으로 539,700원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-snow-100-pages",
+  "file": "guides/reference-book/0417-cat-ring-a5-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 스노우지 백색 100g 흑백, 500부)은 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 705,900원이에요. 내지 16쪽보다 38,100원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-snow-100-pages",
+  "file": "guides/reference-book/0417-cat-ring-a5-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 스노우지 백색 100g 흑백, 500부)을 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,336원이에요."
+ },
+ {
+  "guide_id": "profile-small-emboss",
+  "file": "guides/smallbook/0418-profile-small-emboss.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 30부, 형압, 박) 가격은 얼마예요?",
+  "a": "A4 무선 컬러 소량책자(40쪽, 30부)는 프린팅라운지 기준 후가공 없음 공급가 117,000원, 형압 167,000원, 박 167,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-emboss",
+  "file": "guides/smallbook/0418-profile-small-emboss.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 30부, 형압, 박)에 형압을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 117,000원에서 167,000원으로 50,000원 올라가요."
+ },
+ {
+  "guide_id": "profile-small-emboss",
+  "file": "guides/smallbook/0418-profile-small-emboss.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 30부, 형압, 박)는 박으로 하면 공급가가 얼마예요?",
+  "a": "박은 공급가 167,000원이에요. 후가공 없음보다 50,000원 더 들어요."
+ },
+ {
+  "guide_id": "profile-small-emboss",
+  "file": "guides/smallbook/0418-profile-small-emboss.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 30부, 형압, 박)를 후가공 없이 하면 1부 값이 얼마예요?",
+  "a": "후가공 없음은 1부에 공급가 3,900원이에요."
+ },
+ {
+  "guide_id": "profile-small-emboss",
+  "file": "guides/smallbook/0418-profile-small-emboss.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(40쪽, 30부, 형압, 박)는 후가공에 따라 출고일이 달라요?",
+  "a": "네, 후가공 없음만 2영업일이고 나머지 후가공은 3영업일이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-color-rdv-ultra-size",
+  "file": "guides/hardcover/0419-bk-hardcover-color-rdv-ultra-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 컬러 소량책자(랑데뷰 울트라 105g, 100쪽 10부) 가격은 얼마예요?",
+  "a": "양장 컬러 소량책자(랑데뷰 울트라 105g, 100쪽 10부)는 프린팅라운지 기준 A4, B5, A5, B6 모두 공급가 600,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "bk-hardcover-color-rdv-ultra-size",
+  "file": "guides/hardcover/0419-bk-hardcover-color-rdv-ultra-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 컬러 소량책자(랑데뷰 울트라 105g, 100쪽 10부)는 크기를 바꾸면 금액이 달라져요?",
+  "a": "이 표 안에서는 600,000원으로 같아요. 표에 없는 크기는 견적 화면에서 확인해 주세요."
+ },
+ {
+  "guide_id": "bk-hardcover-color-rdv-ultra-size",
+  "file": "guides/hardcover/0419-bk-hardcover-color-rdv-ultra-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 컬러 소량책자(랑데뷰 울트라 105g, 100쪽 10부)는 A4(210×297mm) 대신 B6(128×182mm)를 골라도 공급가가 같아요?",
+  "a": "네, A4와 B6 모두 600,000원이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-color-rdv-ultra-size",
+  "file": "guides/hardcover/0419-bk-hardcover-color-rdv-ultra-size.md",
+  "asof": "2026-12-30",
+  "q": "양장 컬러 소량책자(랑데뷰 울트라 105g, 100쪽 10부)는 1부 값이 얼마예요?",
+  "a": "1부에 공급가 60,000원이에요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-100-sides",
+  "file": "guides/flyer/0420-flyer-a3-snow-100-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 100g 전단(100장) 가격은 얼마예요?",
+  "a": "A3 스노우 100g 전단(100장)은 프린팅라운지 기준 단면 공급가 39,910원, 양면 67,080원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-100-sides",
+  "file": "guides/flyer/0420-flyer-a3-snow-100-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 100g 전단(100장)은 단면에서 양면으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 39,910원에서 67,080원으로 27,170원 올라가요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-100-sides",
+  "file": "guides/flyer/0420-flyer-a3-snow-100-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 100g 전단(100장)을 양면으로 하면 1장 값이 얼마예요?",
+  "a": "양면은 1장에 공급가 671원이에요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-100-sides",
+  "file": "guides/flyer/0420-flyer-a3-snow-100-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 100g 전단(100장)을 단면으로 하면 1장 값이 얼마예요?",
+  "a": "단면은 1장에 공급가 399원이에요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-150",
+  "file": "guides/poster/0421-poster-a2-kinds-150.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 160g~아트 150g) 가격은 얼마예요?",
+  "a": "A2 단면 포스터(100장)는 프린팅라운지 기준 랑데뷰 울트라 160g 공급가 84,110원, 백색모조 150g 69,290원, 스노우 150g 69,420원, 아트 150g 69,420원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-150",
+  "file": "guides/poster/0421-poster-a2-kinds-150.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 160g~아트 150g)는 백색모조 150g에서 랑데뷰 울트라 160g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 69,290원에서 84,110원으로 14,820원 올라가요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-150",
+  "file": "guides/poster/0421-poster-a2-kinds-150.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 160g~아트 150g)는 스노우 150g으로 하면 공급가가 얼마예요?",
+  "a": "스노우 150g은 공급가 69,420원이에요. 백색모조 150g보다 130원 더 들어요."
+ },
+ {
+  "guide_id": "poster-a2-kinds-150",
+  "file": "guides/poster/0421-poster-a2-kinds-150.md",
+  "asof": "2026-12-30",
+  "q": "A2 단면 포스터(100장, 랑데뷰 울트라 160g~아트 150g)를 백색모조 150g으로 하면 1장 값이 얼마예요?",
+  "a": "백색모조 150g은 1장에 공급가 693원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-mojo-white-80-double-pages",
+  "file": "guides/sheet-print/0423-loose-sheet-b6-mojo-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 백색모조 80g 양면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "B6 백색모조 80g 양면 낱장출력(10부)은 프린팅라운지 기준 2쪽 공급가 9,600원, 300쪽 공급가 168,360원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-mojo-white-80-double-pages",
+  "file": "guides/sheet-print/0423-loose-sheet-b6-mojo-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 백색모조 80g 양면 낱장출력(10부)은 2쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 9,600원에서 168,360원으로 158,760원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-mojo-white-80-double-pages",
+  "file": "guides/sheet-print/0423-loose-sheet-b6-mojo-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 백색모조 80g 양면 낱장출력(10부)은 10쪽으로 하면 공급가가 얼마예요?",
+  "a": "10쪽은 공급가 10,920원이에요. 2쪽보다 1,320원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-b6-mojo-white-80-double-pages",
+  "file": "guides/sheet-print/0423-loose-sheet-b6-mojo-white-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 백색모조 80g 양면 낱장출력(10부)을 2쪽으로 하면 1부 값이 얼마예요?",
+  "a": "2쪽은 1부에 공급가 960원이에요."
+ },
+ {
+  "guide_id": "card-digital-card-rendezvous210-rush",
+  "file": "guides/business-card/0424-card-digital-card-rendezvous210-rush.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 210g 양면 디지털 명함(200장) 가격은 얼마예요?",
+  "a": "랑데뷰 울트라 210g 양면 디지털 명함(200장)은 프린팅라운지 기준 일반(2영업일 출고) 공급가 10,824원, 긴급(1영업일 출고) 12,936원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-digital-card-rendezvous210-rush",
+  "file": "guides/business-card/0424-card-digital-card-rendezvous210-rush.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 210g 양면 디지털 명함(200장)은 출고를 서두르지 않으면 얼마예요?",
+  "a": "2영업일 출고 공급가는 10,824원이에요. 출고를 당길수록 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-rendezvous210-rush",
+  "file": "guides/business-card/0424-card-digital-card-rendezvous210-rush.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 210g 양면 디지털 명함(200장)은 출고일을 당기면 얼마 더 들어요?",
+  "a": "1영업일 출고는 공급가가 10,824원에서 12,936원으로 2,112원 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-rendezvous210-rush",
+  "file": "guides/business-card/0424-card-digital-card-rendezvous210-rush.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 210g 양면 디지털 명함(200장)은 긴급(1영업일 출고)으로 받으면 1장 값이 얼마예요?",
+  "a": "1영업일 출고는 1장에 공급가 65원이에요."
+ },
+ {
+  "guide_id": "sticker-mojo-custom-0",
+  "file": "guides/sticker/0425-sticker-mojo-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "모조지 스티커(1,000장, 30×30mm~70×70mm) 가격은 얼마예요?",
+  "a": "모조지 스티커(1,000장)는 프린팅라운지 기준 30×30mm 공급가 18,720원, 40×40mm 18,720원, 60×40mm 19,200원, 70×70mm 38,400원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sticker-mojo-custom-0",
+  "file": "guides/sticker/0425-sticker-mojo-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "모조지 스티커(1,000장, 30×30mm~70×70mm)는 30×30mm에서 70×70mm로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 18,720원에서 38,400원으로 19,680원 올라가요."
+ },
+ {
+  "guide_id": "sticker-mojo-custom-0",
+  "file": "guides/sticker/0425-sticker-mojo-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "모조지 스티커(1,000장, 30×30mm~70×70mm)는 40×40mm로 하면 공급가가 얼마예요?",
+  "a": "40×40mm는 공급가 18,720원이에요. 30×30mm와 같아요."
+ },
+ {
+  "guide_id": "sticker-mojo-custom-0",
+  "file": "guides/sticker/0425-sticker-mojo-custom-0.md",
+  "asof": "2026-12-30",
+  "q": "모조지 스티커(1,000장, 30×30mm~70×70mm)를 30×30mm로 하면 1장 값이 얼마예요?",
+  "a": "30×30mm는 1장에 공급가 19원이에요."
+ },
+ {
+  "guide_id": "env-envelope-small-mono-220x105-papers",
+  "file": "guides/envelope/0426-env-envelope-small-mono-220x105-papers.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 흑백 소봉투(1,000장) 가격은 얼마예요?",
+  "a": "220×105mm 흑백 소봉투(1,000장)는 프린팅라운지 기준 모조 100g 공급가 25,000원, 크라프트 80g 38,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-small-mono-220x105-papers",
+  "file": "guides/envelope/0426-env-envelope-small-mono-220x105-papers.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 흑백 소봉투(1,000장)는 모조 100g에서 크라프트 80g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 25,000원에서 38,000원으로 13,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-small-mono-220x105-papers",
+  "file": "guides/envelope/0426-env-envelope-small-mono-220x105-papers.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 흑백 소봉투(1,000장)를 크라프트 80g으로 하면 1장 값이 얼마예요?",
+  "a": "크라프트 80g은 1장에 공급가 38원이에요."
+ },
+ {
+  "guide_id": "env-envelope-small-mono-220x105-papers",
+  "file": "guides/envelope/0426-env-envelope-small-mono-220x105-papers.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 흑백 소봉투(1,000장)를 모조 100g으로 하면 1장 값이 얼마예요?",
+  "a": "모조 100g은 1장에 공급가 25원이에요."
+ },
+ {
+  "guide_id": "vinyl-3000x900-qty",
+  "file": "guides/large-format/0427-vinyl-3000x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "3000×900mm 현수막 가격은 얼마예요?",
+  "a": "3000×900mm 현수막은 프린팅라운지 기준 1장 공급가 40,500원, 10장 공급가 405,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "vinyl-3000x900-qty",
+  "file": "guides/large-format/0427-vinyl-3000x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "3000×900mm 현수막은 많이 주문할수록 1장 값이 내려가요?",
+  "a": "아니요, 1장 값은 그대로예요."
+ },
+ {
+  "guide_id": "vinyl-3000x900-qty",
+  "file": "guides/large-format/0427-vinyl-3000x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "3000×900mm 현수막은 1장에서 2장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 40,500원에서 81,000원으로 40,500원 올라가요."
+ },
+ {
+  "guide_id": "vinyl-3000x900-qty",
+  "file": "guides/large-format/0427-vinyl-3000x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "3000×900mm 현수막을 10장 주문하면 공급가가 얼마예요?",
+  "a": "10장 공급가는 405,000원, 1장 40,500원이에요."
+ },
+ {
+  "guide_id": "catalog-double-coat-perfect",
+  "file": "guides/catalog/0428-catalog-double-coat-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 1,000부, 스노우지 백색 120g 양면 컬러) 가격은 얼마예요?",
+  "a": "A4 무선 카탈로그(내지 64쪽, 1,000부)는 프린팅라운지 기준 코팅 없음 공급가 1,680,300원, 단면 무광 코팅 1,743,300원, 단면 유광 코팅 1,734,100원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-double-coat-perfect",
+  "file": "guides/catalog/0428-catalog-double-coat-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 1,000부, 스노우지 백색 120g 양면 컬러)에 단면 무광 코팅을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 1,680,300원에서 1,743,300원으로 63,000원 올라가요."
+ },
+ {
+  "guide_id": "catalog-double-coat-perfect",
+  "file": "guides/catalog/0428-catalog-double-coat-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 1,000부, 스노우지 백색 120g 양면 컬러)는 단면 유광 코팅으로 하면 공급가가 얼마예요?",
+  "a": "단면 유광 코팅은 공급가 1,734,100원이에요. 코팅 없음보다 53,800원 더 들어요."
+ },
+ {
+  "guide_id": "catalog-double-coat-perfect",
+  "file": "guides/catalog/0428-catalog-double-coat-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 1,000부, 스노우지 백색 120g 양면 컬러)를 코팅 없이 하면 1부 값이 얼마예요?",
+  "a": "코팅 없음은 1부에 공급가 1,680원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-rdv-ultra-105-qty",
+  "file": "guides/brochure/0429-cat-ring-a4-c-rdv-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽) 가격은 얼마예요?",
+  "a": "A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽)는 프린팅라운지 기준 300부 공급가 1,204,600원, 10,000부 공급가 15,622,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-rdv-ultra-105-qty",
+  "file": "guides/brochure/0429-cat-ring-a4-c-rdv-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 4,015원에서 10,000부 1,562원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-rdv-ultra-105-qty",
+  "file": "guides/brochure/0429-cat-ring-a4-c-rdv-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 1,204,600원에서 1,471,400원으로 266,800원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-rdv-ultra-105-qty",
+  "file": "guides/brochure/0429-cat-ring-a4-c-rdv-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 15,622,700원, 1부 1,562원이에요."
+ },
+ {
+  "guide_id": "profile-300-vs-500",
+  "file": "guides/company-profile/0430-profile-300-vs-500.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 24쪽, 300부~500부) 가격은 얼마예요?",
+  "a": "A4 중철 회사소개서(내지 24쪽)는 프린팅라운지 기준 300부 공급가 652,600원, 500부 공급가 703,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-300-vs-500",
+  "file": "guides/company-profile/0430-profile-300-vs-500.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 24쪽, 300부~500부)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,175원에서 500부 1,406원까지 내려가요."
+ },
+ {
+  "guide_id": "profile-300-vs-500",
+  "file": "guides/company-profile/0430-profile-300-vs-500.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 24쪽, 300부~500부)는 300부에서 400부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 652,600원에서 677,300원으로 24,700원 올라가요."
+ },
+ {
+  "guide_id": "profile-300-vs-500",
+  "file": "guides/company-profile/0430-profile-300-vs-500.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 24쪽, 300부~500부)를 500부 주문하면 공급가가 얼마예요?",
+  "a": "500부 공급가는 703,000원, 1부 1,406원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-c-snow-100-pages",
+  "file": "guides/report/0431-cat-perfect-a5-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 보고서(내지 스노우지 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "A5 무선 보고서(내지 스노우지 백색 100g, 500부)는 프린팅라운지 기준 내지 40쪽 공급가 721,400원, 내지 240쪽 공급가 1,976,900원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-c-snow-100-pages",
+  "file": "guides/report/0431-cat-perfect-a5-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 보고서(내지 스노우지 백색 100g, 500부)는 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 721,400원에서 1,976,900원으로 1,255,500원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-c-snow-100-pages",
+  "file": "guides/report/0431-cat-perfect-a5-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 보고서(내지 스노우지 백색 100g, 500부)는 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 787,300원이에요. 내지 40쪽보다 65,900원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-c-snow-100-pages",
+  "file": "guides/report/0431-cat-perfect-a5-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 보고서(내지 스노우지 백색 100g, 500부)를 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,443원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-a4-m-snow-100-pages",
+  "file": "guides/book/0432-cat-perfect-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 단행본(내지 스노우지 백색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A4 무선 단행본(내지 스노우지 백색 100g 흑백, 500부)은 프린팅라운지 기준 내지 40쪽 공급가 733,700원, 내지 240쪽 공급가 2,288,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-a4-m-snow-100-pages",
+  "file": "guides/book/0432-cat-perfect-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 단행본(내지 스노우지 백색 100g 흑백, 500부)은 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 733,700원에서 2,288,000원으로 1,554,300원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-a4-m-snow-100-pages",
+  "file": "guides/book/0432-cat-perfect-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 단행본(내지 스노우지 백색 100g 흑백, 500부)은 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 891,300원이에요. 내지 40쪽보다 157,600원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-a4-m-snow-100-pages",
+  "file": "guides/book/0432-cat-perfect-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 단행본(내지 스노우지 백색 100g 흑백, 500부)을 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,467원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0433-cat-perfect-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 교재(내지 아르떼 울트라 105g, 500부) 가격은 얼마예요?",
+  "a": "B6 무선 교재(내지 아르떼 울트라 105g, 500부)는 프린팅라운지 기준 내지 40쪽 공급가 725,500원, 내지 240쪽 공급가 2,213,300원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0433-cat-perfect-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 교재(내지 아르떼 울트라 105g, 500부)는 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 725,500원에서 2,213,300원으로 1,487,800원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0433-cat-perfect-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 교재(내지 아르떼 울트라 105g, 500부)는 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 847,800원이에요. 내지 40쪽보다 122,300원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0433-cat-perfect-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 교재(내지 아르떼 울트라 105g, 500부)를 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,451원이에요."
+ },
+ {
+  "guide_id": "cat-ring-b6-c-arte-ultra-105-pages",
+  "file": "guides/reference-book/0434-cat-ring-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 스프링 자료집(내지 아르떼 울트라 105g, 500부) 가격은 얼마예요?",
+  "a": "B6 스프링 자료집(내지 아르떼 울트라 105g, 500부)은 프린팅라운지 기준 내지 16쪽 공급가 750,600원, 내지 120쪽 공급가 1,595,800원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-b6-c-arte-ultra-105-pages",
+  "file": "guides/reference-book/0434-cat-ring-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 스프링 자료집(내지 아르떼 울트라 105g, 500부)은 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 750,600원에서 1,595,800원으로 845,200원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-b6-c-arte-ultra-105-pages",
+  "file": "guides/reference-book/0434-cat-ring-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 스프링 자료집(내지 아르떼 울트라 105g, 500부)은 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 811,400원이에요. 내지 16쪽보다 60,800원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-b6-c-arte-ultra-105-pages",
+  "file": "guides/reference-book/0434-cat-ring-b6-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 스프링 자료집(내지 아르떼 울트라 105g, 500부)을 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,501원이에요."
+ },
+ {
+  "guide_id": "profile-small-epoxy",
+  "file": "guides/smallbook/0435-profile-small-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 50부) 가격은 얼마예요?",
+  "a": "A4 중철 컬러 소량책자(20쪽, 50부)는 프린팅라운지 기준 후가공 없음 공급가 135,000원, 에폭시 185,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-epoxy",
+  "file": "guides/smallbook/0435-profile-small-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 50부)에 에폭시를 넣으면 얼마 더 들어요?",
+  "a": "공급가가 135,000원에서 185,000원으로 50,000원 올라가요."
+ },
+ {
+  "guide_id": "profile-small-epoxy",
+  "file": "guides/smallbook/0435-profile-small-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 50부)를 에폭시로 하면 1부 값이 얼마예요?",
+  "a": "에폭시는 1부에 공급가 3,700원이에요."
+ },
+ {
+  "guide_id": "profile-small-epoxy",
+  "file": "guides/smallbook/0435-profile-small-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 50부)를 후가공 없이 하면 1부 값이 얼마예요?",
+  "a": "후가공 없음은 1부에 공급가 2,700원이에요."
+ },
+ {
+  "guide_id": "profile-small-epoxy",
+  "file": "guides/smallbook/0435-profile-small-epoxy.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 50부)는 후가공에 따라 출고일이 달라요?",
+  "a": "네, 후가공 없음만 2영업일이고 나머지 후가공은 3영업일이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-snow-color",
+  "file": "guides/hardcover/0436-bk-hardcover-a4-snow-color.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 소량책자(스노우 100g, 100쪽 10부) 가격은 얼마예요?",
+  "a": "A4 양장 소량책자(스노우 100g, 100쪽 10부)는 프린팅라운지 기준 양면 흑백 공급가 560,000원, 양면 컬러 580,000원, 단면 흑백 560,000원, 단면 컬러 580,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-snow-color",
+  "file": "guides/hardcover/0436-bk-hardcover-a4-snow-color.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 소량책자(스노우 100g, 100쪽 10부)를 양면 컬러로 찍으면 흑백보다 얼마 더 들어요?",
+  "a": "공급가가 560,000원에서 580,000원으로 20,000원 올라가요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-snow-color",
+  "file": "guides/hardcover/0436-bk-hardcover-a4-snow-color.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 소량책자(스노우 100g, 100쪽 10부)는 단면 흑백으로 하면 공급가가 얼마예요?",
+  "a": "단면 흑백은 공급가 560,000원이에요. 양면 흑백과 같아요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-snow-color",
+  "file": "guides/hardcover/0436-bk-hardcover-a4-snow-color.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 소량책자(스노우 100g, 100쪽 10부)를 양면 흑백으로 하면 1부 값이 얼마예요?",
+  "a": "양면 흑백은 1부에 공급가 56,000원이에요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-200-sides",
+  "file": "guides/flyer/0437-flyer-a3-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 200g 전단(100장) 가격은 얼마예요?",
+  "a": "A3 스노우 200g 전단(100장)은 프린팅라운지 기준 단면 공급가 43,160원, 양면 70,330원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-200-sides",
+  "file": "guides/flyer/0437-flyer-a3-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 200g 전단(100장)은 단면에서 양면으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 43,160원에서 70,330원으로 27,170원 올라가요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-200-sides",
+  "file": "guides/flyer/0437-flyer-a3-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 200g 전단(100장)을 양면으로 하면 1장 값이 얼마예요?",
+  "a": "양면은 1장에 공급가 703원이에요."
+ },
+ {
+  "guide_id": "flyer-a3-snow-200-sides",
+  "file": "guides/flyer/0437-flyer-a3-snow-200-sides.md",
+  "asof": "2026-12-30",
+  "q": "A3 스노우 200g 전단(100장)을 단면으로 하면 1장 값이 얼마예요?",
+  "a": "단면은 1장에 공급가 432원이에요."
+ },
+ {
+  "guide_id": "poster-b3-rendezvous-single-weight",
+  "file": "guides/poster/0438-poster-b3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 랑데뷰 울트라 단면 포스터(100장) 가격은 얼마예요?",
+  "a": "B3 랑데뷰 울트라 단면 포스터(100장)는 프린팅라운지 기준 랑데뷰 울트라 105g 공급가 54,340원부터 랑데뷰 울트라 240g 69,160원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "poster-b3-rendezvous-single-weight",
+  "file": "guides/poster/0438-poster-b3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 랑데뷰 울트라 단면 포스터(100장)는 랑데뷰 울트라 105g에서 랑데뷰 울트라 240g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 54,340원에서 69,160원으로 14,820원 올라가요."
+ },
+ {
+  "guide_id": "poster-b3-rendezvous-single-weight",
+  "file": "guides/poster/0438-poster-b3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 랑데뷰 울트라 단면 포스터(100장)는 랑데뷰 울트라 130g으로 하면 공급가가 얼마예요?",
+  "a": "랑데뷰 울트라 130g은 공급가 57,070원이에요. 랑데뷰 울트라 105g보다 2,730원 더 들어요."
+ },
+ {
+  "guide_id": "poster-b3-rendezvous-single-weight",
+  "file": "guides/poster/0438-poster-b3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 랑데뷰 울트라 단면 포스터(100장)를 랑데뷰 울트라 105g으로 하면 1장 값이 얼마예요?",
+  "a": "랑데뷰 울트라 105g은 1장에 공급가 543원이에요."
+ },
+ {
+  "guide_id": "postcard-a3-rendezvous-single-weight",
+  "file": "guides/postcard/0439-postcard-a3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "A3 랑데뷰 울트라 단면 엽서(100장) 가격은 얼마예요?",
+  "a": "A3 랑데뷰 울트라 단면 엽서(100장)는 프린팅라운지 기준 랑데뷰 울트라 105g 공급가 44,720원부터 랑데뷰 울트라 240g 54,990원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "postcard-a3-rendezvous-single-weight",
+  "file": "guides/postcard/0439-postcard-a3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "A3 랑데뷰 울트라 단면 엽서(100장)는 랑데뷰 울트라 105g에서 랑데뷰 울트라 240g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 44,720원에서 54,990원으로 10,270원 올라가요."
+ },
+ {
+  "guide_id": "postcard-a3-rendezvous-single-weight",
+  "file": "guides/postcard/0439-postcard-a3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "A3 랑데뷰 울트라 단면 엽서(100장)는 랑데뷰 울트라 130g으로 하면 공급가가 얼마예요?",
+  "a": "랑데뷰 울트라 130g은 공급가 46,670원이에요. 랑데뷰 울트라 105g보다 1,950원 더 들어요."
+ },
+ {
+  "guide_id": "postcard-a3-rendezvous-single-weight",
+  "file": "guides/postcard/0439-postcard-a3-rendezvous-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "A3 랑데뷰 울트라 단면 엽서(100장)를 랑데뷰 울트라 105g으로 하면 1장 값이 얼마예요?",
+  "a": "랑데뷰 울트라 105g은 1장에 공급가 447원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0440-loose-sheet-a5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 미색 80g 양면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "A5 뉴플러스 미색 80g 양면 낱장출력(10부)은 프린팅라운지 기준 2쪽 공급가 9,600원, 300쪽 공급가 170,640원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0440-loose-sheet-a5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 미색 80g 양면 낱장출력(10부)은 2쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 9,600원에서 170,640원으로 161,040원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0440-loose-sheet-a5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 미색 80g 양면 낱장출력(10부)은 10쪽으로 하면 공급가가 얼마예요?",
+  "a": "10쪽은 공급가 11,040원이에요. 2쪽보다 1,440원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0440-loose-sheet-a5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 미색 80g 양면 낱장출력(10부)을 2쪽으로 하면 1부 값이 얼마예요?",
+  "a": "2쪽은 1부에 공급가 960원이에요."
+ },
+ {
+  "guide_id": "card-digital-card-nuvo227-rush",
+  "file": "guides/business-card/0441-card-digital-card-nuvo227-rush.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 디지털 명함(200장) 가격은 얼마예요?",
+  "a": "반누보 화이트 227g 양면 디지털 명함(200장)은 프린팅라운지 기준 일반(2영업일 출고) 공급가 12,804원, 긴급(1영업일 출고) 15,312원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-digital-card-nuvo227-rush",
+  "file": "guides/business-card/0441-card-digital-card-nuvo227-rush.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 디지털 명함(200장)은 출고를 서두르지 않으면 얼마예요?",
+  "a": "2영업일 출고 공급가는 12,804원이에요. 출고를 당길수록 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-nuvo227-rush",
+  "file": "guides/business-card/0441-card-digital-card-nuvo227-rush.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 디지털 명함(200장)은 출고일을 당기면 얼마 더 들어요?",
+  "a": "1영업일 출고는 공급가가 12,804원에서 15,312원으로 2,508원 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-nuvo227-rush",
+  "file": "guides/business-card/0441-card-digital-card-nuvo227-rush.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 디지털 명함(200장)은 긴급(1영업일 출고)으로 받으면 1장 값이 얼마예요?",
+  "a": "1영업일 출고는 1장에 공급가 77원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-water-10x10-1000",
+  "file": "guides/sticker/0442-x-sticker-use-water-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장) 가격은 얼마예요?",
+  "a": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장)은 프린팅라운지 기준 유포지 공급가 20,760원, 아트지 유광코팅 7,200원, 아트지 무광코팅 7,200원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "x-sticker-use-water-10x10-1000",
+  "file": "guides/sticker/0442-x-sticker-use-water-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장)은 아트지 유광코팅에서 유포지로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 7,200원에서 20,760원으로 13,560원 올라가요."
+ },
+ {
+  "guide_id": "x-sticker-use-water-10x10-1000",
+  "file": "guides/sticker/0442-x-sticker-use-water-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장)은 아트지 무광코팅으로 하면 공급가가 얼마예요?",
+  "a": "아트지 무광코팅은 공급가 7,200원이에요. 아트지 유광코팅과 같아요."
+ },
+ {
+  "guide_id": "x-sticker-use-water-10x10-1000",
+  "file": "guides/sticker/0442-x-sticker-use-water-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장)을 아트지 유광코팅으로 하면 1장 값이 얼마예요?",
+  "a": "아트지 유광코팅은 1장에 공급가 7원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-water-10x10-1000",
+  "file": "guides/sticker/0442-x-sticker-use-water-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "물기가 닿는 병, 용기 라벨(10×10mm 1,000장)은 종이에 따라 출고일이 달라요?",
+  "a": "네, 아트지 무광코팅만 4영업일이고 나머지 종이는 3영업일이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-mojo120-tape",
+  "file": "guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 모조 120g 칼라 대봉투(1,000장) 가격은 얼마예요?",
+  "a": "330×245mm 모조 120g 칼라 대봉투(1,000장)는 프린팅라운지 기준 양면테이프 없음 공급가 92,000원, 양면테이프 붙임 118,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-mojo120-tape",
+  "file": "guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 모조 120g 칼라 대봉투(1,000장)에 양면테이프 붙임을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 92,000원에서 118,000원으로 26,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-mojo120-tape",
+  "file": "guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 모조 120g 칼라 대봉투(1,000장)를 양면테이프 붙임으로 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 붙임은 1장에 공급가 118원이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-mojo120-tape",
+  "file": "guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 모조 120g 칼라 대봉투(1,000장)를 양면테이프 없이 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 없음은 1장에 공급가 92원이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-mojo120-tape",
+  "file": "guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 모조 120g 칼라 대봉투(1,000장)는 양면테이프에 따라 출고일이 달라요?",
+  "a": "네, 양면테이프 없음만 4영업일이고 나머지 양면테이프는 5영업일이에요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-297x420-qty",
+  "file": "guides/large-format/0444-sheet-vinyl-yupo-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 유포지 시트지 가격은 얼마예요?",
+  "a": "297×420mm 유포지 시트지는 프린팅라운지 기준 1장 공급가 10,000원, 10장 공급가 22,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-297x420-qty",
+  "file": "guides/large-format/0444-sheet-vinyl-yupo-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 유포지 시트지는 많이 주문할수록 1장 값이 내려가요?",
+  "a": "네, 1장 값은 1장 10,000원에서 10장 2,250원까지 내려가요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-297x420-qty",
+  "file": "guides/large-format/0444-sheet-vinyl-yupo-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 유포지 시트지는 1장에서 2장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 10,000원으로 같아요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-297x420-qty",
+  "file": "guides/large-format/0444-sheet-vinyl-yupo-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 유포지 시트지를 10장 주문하면 공급가가 얼마예요?",
+  "a": "10장 공급가는 22,500원, 1장 2,250원이에요."
+ },
+ {
+  "guide_id": "catalog-1000-pages-art",
+  "file": "guides/catalog/0445-catalog-1000-pages-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(1,000부) 가격은 얼마예요?",
+  "a": "A4 중철 카탈로그(1,000부)는 프린팅라운지 기준 내지 8쪽 공급가 484,500원, 내지 40쪽 공급가 1,213,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-1000-pages-art",
+  "file": "guides/catalog/0445-catalog-1000-pages-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(1,000부)는 내지 8쪽에서 내지 40쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 484,500원에서 1,213,700원으로 729,200원 올라가요."
+ },
+ {
+  "guide_id": "catalog-1000-pages-art",
+  "file": "guides/catalog/0445-catalog-1000-pages-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(1,000부)는 내지 16쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 16쪽은 공급가 644,100원이에요. 내지 8쪽보다 159,600원 더 들어요."
+ },
+ {
+  "guide_id": "catalog-1000-pages-art",
+  "file": "guides/catalog/0445-catalog-1000-pages-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(1,000부)를 내지 8쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 8쪽은 1부에 공급가 485원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-mojo-white-100-qty",
+  "file": "guides/brochure/0446-cat-ring-a4-m-mojo-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 모조지 백색 100g 흑백, 48쪽) 가격은 얼마예요?",
+  "a": "A4 스프링 브로슈어(내지 모조지 백색 100g 흑백, 48쪽)는 프린팅라운지 기준 300부 공급가 769,800원, 1,000부 1,438,200원, 5,000부 5,566,900원이에요. 10,000부는 10,516,900원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-mojo-white-100-qty",
+  "file": "guides/brochure/0446-cat-ring-a4-m-mojo-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 모조지 백색 100g 흑백, 48쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,566원에서 10,000부 1,052원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-mojo-white-100-qty",
+  "file": "guides/brochure/0446-cat-ring-a4-m-mojo-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 모조지 백색 100g 흑백, 48쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 769,800원에서 959,300원으로 189,500원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-mojo-white-100-qty",
+  "file": "guides/brochure/0446-cat-ring-a4-m-mojo-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 브로슈어(내지 모조지 백색 100g 흑백, 48쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 10,516,900원, 1부 1,052원이에요."
+ },
+ {
+  "guide_id": "profile-premium-inner-perfect",
+  "file": "guides/company-profile/0447-profile-premium-inner-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽, 500부, 표지 랑데뷰 울트라 240g 양면 컬러) 가격은 얼마예요?",
+  "a": "A4 무선 회사소개서(내지 48쪽, 500부)는 프린팅라운지 기준 랑데뷰 울트라 130g 공급가 1,454,900원, 랑데뷰 내추럴 130g 1,454,900원, 아르떼 울트라 130g 1,304,500원, 아르떼 내추럴 130g 1,304,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-premium-inner-perfect",
+  "file": "guides/company-profile/0447-profile-premium-inner-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽, 500부, 표지 랑데뷰 울트라 240g 양면 컬러)는 아르떼 울트라 130g에서 랑데뷰 울트라 130g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 1,304,500원에서 1,454,900원으로 150,400원 올라가요."
+ },
+ {
+  "guide_id": "profile-premium-inner-perfect",
+  "file": "guides/company-profile/0447-profile-premium-inner-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽, 500부, 표지 랑데뷰 울트라 240g 양면 컬러)는 랑데뷰 내추럴 130g으로 하면 공급가가 얼마예요?",
+  "a": "랑데뷰 내추럴 130g은 공급가 1,454,900원이에요. 아르떼 울트라 130g보다 150,400원 더 들어요."
+ },
+ {
+  "guide_id": "profile-premium-inner-perfect",
+  "file": "guides/company-profile/0447-profile-premium-inner-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽, 500부, 표지 랑데뷰 울트라 240g 양면 컬러)를 아르떼 울트라 130g으로 하면 1부 값이 얼마예요?",
+  "a": "아르떼 울트라 130g은 1부에 공급가 2,609원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-art-100-pages",
+  "file": "guides/report/0448-cat-perfect-b6-c-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 보고서(내지 아트지 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "B6 무선 보고서(내지 아트지 백색 100g, 500부)는 프린팅라운지 기준 내지 40쪽 공급가 659,600원, 내지 240쪽 공급가 1,885,800원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-art-100-pages",
+  "file": "guides/report/0448-cat-perfect-b6-c-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 보고서(내지 아트지 백색 100g, 500부)는 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 659,600원에서 1,885,800원으로 1,226,200원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-art-100-pages",
+  "file": "guides/report/0448-cat-perfect-b6-c-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 보고서(내지 아트지 백색 100g, 500부)는 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 763,600원이에요. 내지 40쪽보다 104,000원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-art-100-pages",
+  "file": "guides/report/0448-cat-perfect-b6-c-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 보고서(내지 아트지 백색 100g, 500부)를 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,319원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-art-100-pages",
+  "file": "guides/book/0449-cat-perfect-b5-m-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 단행본(내지 아트지 백색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "B5 무선 단행본(내지 아트지 백색 100g 흑백, 500부)은 프린팅라운지 기준 내지 40쪽 공급가 689,400원, 내지 240쪽 공급가 2,030,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-art-100-pages",
+  "file": "guides/book/0449-cat-perfect-b5-m-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 단행본(내지 아트지 백색 100g 흑백, 500부)은 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 689,400원에서 2,030,500원으로 1,341,100원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-art-100-pages",
+  "file": "guides/book/0449-cat-perfect-b5-m-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 단행본(내지 아트지 백색 100g 흑백, 500부)은 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 824,400원이에요. 내지 40쪽보다 135,000원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-art-100-pages",
+  "file": "guides/book/0449-cat-perfect-b5-m-art-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 단행본(내지 아트지 백색 100g 흑백, 500부)을 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,379원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-snow-100-pages",
+  "file": "guides/textbook/0450-cat-ring-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 교재(내지 스노우지 백색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A4 스프링 교재(내지 스노우지 백색 100g 흑백, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 719,300원, 내지 120쪽 공급가 1,665,900원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-snow-100-pages",
+  "file": "guides/textbook/0450-cat-ring-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 교재(내지 스노우지 백색 100g 흑백, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 719,300원에서 1,665,900원으로 946,600원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-snow-100-pages",
+  "file": "guides/textbook/0450-cat-ring-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 교재(내지 스노우지 백색 100g 흑백, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 838,800원이에요. 내지 16쪽보다 119,500원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a4-m-snow-100-pages",
+  "file": "guides/textbook/0450-cat-ring-a4-m-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 교재(내지 스노우지 백색 100g 흑백, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,439원이에요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-cover",
+  "file": "guides/reference-book/0451-cat-ring-b5-m-cover.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 자료집(내지 흑백 48쪽, 500부) 가격은 얼마예요?",
+  "a": "B5 스프링 자료집(내지 흑백 48쪽, 500부)은 프린팅라운지 기준 미색모조지 100g 공급가 940,300원부터 랑데뷰 울트라 240g 1,041,700원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-cover",
+  "file": "guides/reference-book/0451-cat-ring-b5-m-cover.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 자료집(내지 흑백 48쪽, 500부)은 미색모조지 100g에서 랑데뷰 울트라 240g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 940,300원에서 1,041,700원으로 101,400원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-cover",
+  "file": "guides/reference-book/0451-cat-ring-b5-m-cover.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 자료집(내지 흑백 48쪽, 500부)은 스노우지 백색 250g으로 하면 공급가가 얼마예요?",
+  "a": "스노우지 백색 250g은 공급가 977,800원이에요. 미색모조지 100g보다 37,500원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-cover",
+  "file": "guides/reference-book/0451-cat-ring-b5-m-cover.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 자료집(내지 흑백 48쪽, 500부)을 미색모조지 100g으로 하면 1부 값이 얼마예요?",
+  "a": "미색모조지 100g은 1부에 공급가 1,881원이에요."
+ },
+ {
+  "guide_id": "profile-small-premium-paper-perfect",
+  "file": "guides/smallbook/0452-profile-small-premium-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(48쪽, 20부) 가격은 얼마예요?",
+  "a": "A4 무선 컬러 소량책자(48쪽, 20부)는 프린팅라운지 기준 스노우 120g 공급가 87,600원, 랑데뷰 울트라 130g 97,200원, 랑데뷰 내추럴 130g 97,200원, 아르떼 내추럴 130g 97,200원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-premium-paper-perfect",
+  "file": "guides/smallbook/0452-profile-small-premium-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(48쪽, 20부)는 스노우 120g에서 랑데뷰 울트라 130g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 87,600원에서 97,200원으로 9,600원 올라가요."
+ },
+ {
+  "guide_id": "profile-small-premium-paper-perfect",
+  "file": "guides/smallbook/0452-profile-small-premium-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(48쪽, 20부)는 랑데뷰 내추럴 130g으로 하면 공급가가 얼마예요?",
+  "a": "랑데뷰 내추럴 130g은 공급가 97,200원이에요. 스노우 120g보다 9,600원 더 들어요."
+ },
+ {
+  "guide_id": "profile-small-premium-paper-perfect",
+  "file": "guides/smallbook/0452-profile-small-premium-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(48쪽, 20부)를 스노우 120g으로 하면 1부 값이 얼마예요?",
+  "a": "스노우 120g은 1부에 공급가 4,380원이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-a5-mojo-white-color",
+  "file": "guides/hardcover/0453-bk-hardcover-a5-mojo-white-color.md",
+  "asof": "2026-12-30",
+  "q": "A5 양장 소량책자(백색모조 100g, 100쪽 10부) 가격은 얼마예요?",
+  "a": "A5 양장 소량책자(백색모조 100g, 100쪽 10부)는 프린팅라운지 기준 양면 흑백 공급가 530,000원, 양면 컬러 545,000원, 단면 흑백 530,000원, 단면 컬러 545,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "bk-hardcover-a5-mojo-white-color",
+  "file": "guides/hardcover/0453-bk-hardcover-a5-mojo-white-color.md",
+  "asof": "2026-12-30",
+  "q": "A5 양장 소량책자(백색모조 100g, 100쪽 10부)를 양면 컬러로 찍으면 흑백보다 얼마 더 들어요?",
+  "a": "공급가가 530,000원에서 545,000원으로 15,000원 올라가요."
+ },
+ {
+  "guide_id": "bk-hardcover-a5-mojo-white-color",
+  "file": "guides/hardcover/0453-bk-hardcover-a5-mojo-white-color.md",
+  "asof": "2026-12-30",
+  "q": "A5 양장 소량책자(백색모조 100g, 100쪽 10부)는 단면 흑백으로 하면 공급가가 얼마예요?",
+  "a": "단면 흑백은 공급가 530,000원이에요. 양면 흑백과 같아요."
+ },
+ {
+  "guide_id": "bk-hardcover-a5-mojo-white-color",
+  "file": "guides/hardcover/0453-bk-hardcover-a5-mojo-white-color.md",
+  "asof": "2026-12-30",
+  "q": "A5 양장 소량책자(백색모조 100g, 100쪽 10부)를 양면 흑백으로 하면 1부 값이 얼마예요?",
+  "a": "양면 흑백은 1부에 공급가 53,000원이에요."
+ },
+ {
+  "guide_id": "flyer-a5-snow-150-single-coat-qty",
+  "file": "guides/flyer/0454-flyer-a5-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스노우 150g 전단(양면 인쇄, 단면 코팅) 가격은 얼마예요?",
+  "a": "A5 스노우 150g 전단(양면 인쇄, 단면 코팅)은 프린팅라운지 기준 50장 공급가 34,970원, 500장 공급가 160,810원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-a5-snow-150-single-coat-qty",
+  "file": "guides/flyer/0454-flyer-a5-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스노우 150g 전단(양면 인쇄, 단면 코팅)은 많이 주문할수록 1장 값이 내려가요?",
+  "a": "네, 1장 값은 50장 699원에서 500장 322원까지 내려가요."
+ },
+ {
+  "guide_id": "flyer-a5-snow-150-single-coat-qty",
+  "file": "guides/flyer/0454-flyer-a5-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스노우 150g 전단(양면 인쇄, 단면 코팅)은 50장에서 100장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 34,970원에서 49,140원으로 14,170원 올라가요."
+ },
+ {
+  "guide_id": "flyer-a5-snow-150-single-coat-qty",
+  "file": "guides/flyer/0454-flyer-a5-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스노우 150g 전단(양면 인쇄, 단면 코팅)을 500장 주문하면 공급가가 얼마예요?",
+  "a": "500장 공급가는 160,810원, 1장 322원이에요."
+ },
+ {
+  "guide_id": "poster-b3-mojo-white-single-weight",
+  "file": "guides/poster/0455-poster-b3-mojo-white-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 백색모조 단면 포스터(100장) 가격은 얼마예요?",
+  "a": "B3 백색모조 단면 포스터(100장)는 프린팅라운지 기준 백색모조 100g 공급가 47,450원부터 백색모조 260g 55,380원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "poster-b3-mojo-white-single-weight",
+  "file": "guides/poster/0455-poster-b3-mojo-white-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 백색모조 단면 포스터(100장)는 백색모조 100g에서 백색모조 260g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 47,450원에서 55,380원으로 7,930원 올라가요."
+ },
+ {
+  "guide_id": "poster-b3-mojo-white-single-weight",
+  "file": "guides/poster/0455-poster-b3-mojo-white-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 백색모조 단면 포스터(100장)는 백색모조 120g으로 하면 공급가가 얼마예요?",
+  "a": "백색모조 120g은 공급가 48,360원이에요. 백색모조 100g보다 910원 더 들어요."
+ },
+ {
+  "guide_id": "poster-b3-mojo-white-single-weight",
+  "file": "guides/poster/0455-poster-b3-mojo-white-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 백색모조 단면 포스터(100장)를 백색모조 100g으로 하면 1장 값이 얼마예요?",
+  "a": "백색모조 100g은 1장에 공급가 475원이에요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-105-single-size",
+  "file": "guides/postcard/0456-postcard-rendezvous-105-single-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 105g 단면 엽서(100장) 가격은 얼마예요?",
+  "a": "랑데뷰 울트라 105g 단면 엽서(100장)는 프린팅라운지 기준 A5(148×210mm) 공급가 19,240원, A4(210×297mm) 30,290원, B4(257×364mm) 42,510원, A3(297×420mm) 44,720원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-105-single-size",
+  "file": "guides/postcard/0456-postcard-rendezvous-105-single-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 105g 단면 엽서(100장)는 A5(148×210mm)에서 A3(297×420mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 19,240원에서 44,720원으로 25,480원 올라가요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-105-single-size",
+  "file": "guides/postcard/0456-postcard-rendezvous-105-single-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 105g 단면 엽서(100장)는 A4(210×297mm)로 하면 공급가가 얼마예요?",
+  "a": "A4는 공급가 30,290원이에요. A5보다 11,050원 더 들어요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-105-single-size",
+  "file": "guides/postcard/0456-postcard-rendezvous-105-single-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 105g 단면 엽서(100장)를 A5(148×210mm)로 하면 1장 값이 얼마예요?",
+  "a": "A5는 1장에 공급가 192원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-white-80-single-pages",
+  "file": "guides/sheet-print/0457-loose-sheet-a5-newplus-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 백색 80g 단면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "A5 뉴플러스 백색 80g 단면 낱장출력(10부)은 프린팅라운지 기준 1쪽 공급가 24,480원, 300쪽 공급가 175,320원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-white-80-single-pages",
+  "file": "guides/sheet-print/0457-loose-sheet-a5-newplus-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 백색 80g 단면 낱장출력(10부)은 10쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 10,800원에서 175,320원으로 164,520원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-white-80-single-pages",
+  "file": "guides/sheet-print/0457-loose-sheet-a5-newplus-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 백색 80g 단면 낱장출력(10부)은 1쪽으로 하면 공급가가 얼마예요?",
+  "a": "1쪽은 공급가 24,480원이에요. 10쪽보다 13,680원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-newplus-white-80-single-pages",
+  "file": "guides/sheet-print/0457-loose-sheet-a5-newplus-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 뉴플러스 백색 80g 단면 낱장출력(10부)을 10쪽으로 하면 1부 값이 얼마예요?",
+  "a": "10쪽은 1부에 공급가 1,080원이에요."
+ },
+ {
+  "guide_id": "card-digital-card-snow250-rush",
+  "file": "guides/business-card/0458-card-digital-card-snow250-rush.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 디지털 명함(200장) 가격은 얼마예요?",
+  "a": "스노우 250g 양면 디지털 명함(200장)은 프린팅라운지 기준 일반(2영업일 출고) 공급가 10,164원, 긴급(1영업일 출고) 12,144원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-digital-card-snow250-rush",
+  "file": "guides/business-card/0458-card-digital-card-snow250-rush.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 디지털 명함(200장)은 출고를 서두르지 않으면 얼마예요?",
+  "a": "2영업일 출고 공급가는 10,164원이에요. 출고를 당길수록 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-snow250-rush",
+  "file": "guides/business-card/0458-card-digital-card-snow250-rush.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 디지털 명함(200장)은 출고일을 당기면 얼마 더 들어요?",
+  "a": "1영업일 출고는 공급가가 10,164원에서 12,144원으로 1,980원 올라가요."
+ },
+ {
+  "guide_id": "card-digital-card-snow250-rush",
+  "file": "guides/business-card/0458-card-digital-card-snow250-rush.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 디지털 명함(200장)은 긴급(1영업일 출고)으로 받으면 1장 값이 얼마예요?",
+  "a": "1영업일 출고는 1장에 공급가 61원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-10x10-1000",
+  "file": "guides/sticker/0459-x-sticker-use-write-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장) 가격은 얼마예요?",
+  "a": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장)은 프린팅라운지 기준 모조지 공급가 18,720원, 크라프트지 26,280원, 아트지 무코팅 7,200원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-10x10-1000",
+  "file": "guides/sticker/0459-x-sticker-use-write-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장)은 아트지 무코팅에서 크라프트지로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 7,200원에서 26,280원으로 19,080원 올라가요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-10x10-1000",
+  "file": "guides/sticker/0459-x-sticker-use-write-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장)은 모조지로 하면 공급가가 얼마예요?",
+  "a": "모조지는 공급가 18,720원이에요. 아트지 무코팅보다 11,520원 더 들어요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-10x10-1000",
+  "file": "guides/sticker/0459-x-sticker-use-write-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장)을 아트지 무코팅으로 하면 1장 값이 얼마예요?",
+  "a": "아트지 무코팅은 1장에 공급가 7원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-10x10-1000",
+  "file": "guides/sticker/0459-x-sticker-use-write-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(10×10mm 1,000장)은 종이에 따라 출고일이 달라요?",
+  "a": "네, 아트지 무코팅만 3영업일이고 나머지 종이는 7영업일이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-check110-tape",
+  "file": "guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장) 가격은 얼마예요?",
+  "a": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장)는 프린팅라운지 기준 양면테이프 없음 공급가 106,000원, 양면테이프 붙임 132,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-check110-tape",
+  "file": "guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장)에 양면테이프 붙임을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 106,000원에서 132,000원으로 26,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-check110-tape",
+  "file": "guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장)를 양면테이프 붙임으로 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 붙임은 1장에 공급가 132원이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-check110-tape",
+  "file": "guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장)를 양면테이프 없이 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 없음은 1장에 공급가 106원이에요."
+ },
+ {
+  "guide_id": "env-envelope-large-color-330x245-check110-tape",
+  "file": "guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md",
+  "asof": "2026-12-30",
+  "q": "330×245mm 체크레자크 110g 칼라 대봉투(1,000장)는 양면테이프에 따라 출고일이 달라요?",
+  "a": "네, 양면테이프 없음만 4영업일이고 나머지 양면테이프는 5영업일이에요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-297x420-qty",
+  "file": "guides/large-format/0461-sheet-vinyl-kel-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 켈지 시트지 가격은 얼마예요?",
+  "a": "297×420mm 켈지 시트지는 프린팅라운지 기준 1장 공급가 10,000원, 10장 공급가 24,300원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-297x420-qty",
+  "file": "guides/large-format/0461-sheet-vinyl-kel-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 켈지 시트지는 많이 주문할수록 1장 값이 내려가요?",
+  "a": "네, 1장 값은 1장 10,000원에서 10장 2,430원까지 내려가요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-297x420-qty",
+  "file": "guides/large-format/0461-sheet-vinyl-kel-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 켈지 시트지는 1장에서 2장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 10,000원으로 같아요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-297x420-qty",
+  "file": "guides/large-format/0461-sheet-vinyl-kel-297x420-qty.md",
+  "asof": "2026-12-30",
+  "q": "297×420mm 켈지 시트지를 10장 주문하면 공급가가 얼마예요?",
+  "a": "10장 공급가는 24,300원, 1장 2,430원이에요."
+ },
+ {
+  "guide_id": "catalog-saddle-vs-perfect-32",
+  "file": "guides/catalog/0462-catalog-saddle-vs-perfect-32.md",
+  "asof": "2026-12-30",
+  "q": "A4 카탈로그(내지 32쪽, 1,000부) 가격은 얼마예요?",
+  "a": "A4 카탈로그(내지 32쪽, 1,000부)는 프린팅라운지 기준 중철 제본 공급가 1,009,800원, 무선 제본 1,133,400원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-saddle-vs-perfect-32",
+  "file": "guides/catalog/0462-catalog-saddle-vs-perfect-32.md",
+  "asof": "2026-12-30",
+  "q": "A4 카탈로그(내지 32쪽, 1,000부)는 중철 제본에서 무선 제본으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 1,009,800원에서 1,133,400원으로 123,600원 올라가요."
+ },
+ {
+  "guide_id": "catalog-saddle-vs-perfect-32",
+  "file": "guides/catalog/0462-catalog-saddle-vs-perfect-32.md",
+  "asof": "2026-12-30",
+  "q": "A4 카탈로그(내지 32쪽, 1,000부)를 무선 제본으로 하면 1부 값이 얼마예요?",
+  "a": "무선 제본은 1부에 공급가 1,133원이에요."
+ },
+ {
+  "guide_id": "catalog-saddle-vs-perfect-32",
+  "file": "guides/catalog/0462-catalog-saddle-vs-perfect-32.md",
+  "asof": "2026-12-30",
+  "q": "A4 카탈로그(내지 32쪽, 1,000부)를 중철 제본으로 하면 1부 값이 얼마예요?",
+  "a": "중철 제본은 1부에 공급가 1,010원이에요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-snow-100-qty",
+  "file": "guides/brochure/0463-cat-ring-b5-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 브로슈어(내지 스노우지 백색 100g 흑백, 48쪽) 가격은 얼마예요?",
+  "a": "B5 스프링 브로슈어(내지 스노우지 백색 100g 흑백, 48쪽)는 프린팅라운지 기준 300부 공급가 736,800원, 1,000부 1,285,800원, 5,000부 4,936,000원이에요. 10,000부는 9,402,600원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-snow-100-qty",
+  "file": "guides/brochure/0463-cat-ring-b5-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 브로슈어(내지 스노우지 백색 100g 흑백, 48쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,456원에서 10,000부 940원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-snow-100-qty",
+  "file": "guides/brochure/0463-cat-ring-b5-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 브로슈어(내지 스노우지 백색 100g 흑백, 48쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 736,800원에서 908,800원으로 172,000원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-b5-m-snow-100-qty",
+  "file": "guides/brochure/0463-cat-ring-b5-m-snow-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 브로슈어(내지 스노우지 백색 100g 흑백, 48쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 9,402,600원, 1부 940원이에요."
+ },
+ {
+  "guide_id": "profile-ir-perfect-80",
+  "file": "guides/company-profile/0464-profile-ir-perfect-80.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 80쪽) 가격은 얼마예요?",
+  "a": "A4 무선 회사소개서(내지 80쪽)는 프린팅라운지 기준 300부 공급가 1,374,600원, 2,000부 공급가 3,033,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-ir-perfect-80",
+  "file": "guides/company-profile/0464-profile-ir-perfect-80.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 80쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 4,582원에서 2,000부 1,517원까지 내려가요."
+ },
+ {
+  "guide_id": "profile-ir-perfect-80",
+  "file": "guides/company-profile/0464-profile-ir-perfect-80.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 80쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 1,374,600원에서 1,506,400원으로 131,800원 올라가요."
+ },
+ {
+  "guide_id": "profile-ir-perfect-80",
+  "file": "guides/company-profile/0464-profile-ir-perfect-80.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 80쪽)를 2,000부 주문하면 공급가가 얼마예요?",
+  "a": "2,000부 공급가는 3,033,700원, 1부 1,517원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-snow-100-pages",
+  "file": "guides/report/0465-cat-ring-a4-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 보고서(내지 스노우지 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "A4 스프링 보고서(내지 스노우지 백색 100g, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 793,500원, 내지 120쪽 공급가 2,242,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-snow-100-pages",
+  "file": "guides/report/0465-cat-ring-a4-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 보고서(내지 스노우지 백색 100g, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 793,500원에서 2,242,700원으로 1,449,200원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-snow-100-pages",
+  "file": "guides/report/0465-cat-ring-a4-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 보고서(내지 스노우지 백색 100g, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 987,100원이에요. 내지 16쪽보다 193,600원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-snow-100-pages",
+  "file": "guides/report/0465-cat-ring-a4-c-snow-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 보고서(내지 스노우지 백색 100g, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,587원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-newplus-ivory-100-pages",
+  "file": "guides/book/0466-cat-perfect-a5-m-newplus-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 단행본(내지 뉴플러스 미색 100g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A5 무선 단행본(내지 뉴플러스 미색 100g 흑백, 500부)은 프린팅라운지 기준 내지 40쪽 공급가 599,800원, 내지 240쪽 공급가 1,453,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-newplus-ivory-100-pages",
+  "file": "guides/book/0466-cat-perfect-a5-m-newplus-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 단행본(내지 뉴플러스 미색 100g 흑백, 500부)은 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 599,800원에서 1,453,700원으로 853,900원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-newplus-ivory-100-pages",
+  "file": "guides/book/0466-cat-perfect-a5-m-newplus-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 단행본(내지 뉴플러스 미색 100g 흑백, 500부)은 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 653,400원이에요. 내지 40쪽보다 53,600원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-a5-m-newplus-ivory-100-pages",
+  "file": "guides/book/0466-cat-perfect-a5-m-newplus-ivory-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 무선 단행본(내지 뉴플러스 미색 100g 흑백, 500부)을 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,200원이에요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0467-cat-ring-b5-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 교재(내지 아르떼 울트라 105g, 500부) 가격은 얼마예요?",
+  "a": "B5 스프링 교재(내지 아르떼 울트라 105g, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 820,700원, 내지 120쪽 공급가 2,413,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0467-cat-ring-b5-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 교재(내지 아르떼 울트라 105g, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 820,700원에서 2,413,700원으로 1,593,000원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0467-cat-ring-b5-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 교재(내지 아르떼 울트라 105g, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 1,039,400원이에요. 내지 16쪽보다 218,700원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-arte-ultra-105-pages",
+  "file": "guides/textbook/0467-cat-ring-b5-c-arte-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 교재(내지 아르떼 울트라 105g, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,641원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-coat",
+  "file": "guides/reference-book/0468-cat-perfect-b5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 자료집(내지 흑백 100쪽, 500부) 가격은 얼마예요?",
+  "a": "B5 무선 자료집(내지 흑백 100쪽, 500부)은 프린팅라운지 기준 코팅 없음 공급가 1,241,500원, 단면 무광 코팅 1,315,700원, 단면 유광 코팅 1,306,400원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-coat",
+  "file": "guides/reference-book/0468-cat-perfect-b5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 자료집(내지 흑백 100쪽, 500부)에 단면 무광 코팅을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 1,241,500원에서 1,315,700원으로 74,200원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-coat",
+  "file": "guides/reference-book/0468-cat-perfect-b5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 자료집(내지 흑백 100쪽, 500부)은 단면 유광 코팅으로 하면 공급가가 얼마예요?",
+  "a": "단면 유광 코팅은 공급가 1,306,400원이에요. 코팅 없음보다 64,900원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b5-m-coat",
+  "file": "guides/reference-book/0468-cat-perfect-b5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "B5 무선 자료집(내지 흑백 100쪽, 500부)을 코팅 없이 하면 1부 값이 얼마예요?",
+  "a": "코팅 없음은 1부에 공급가 2,483원이에요."
+ },
+ {
+  "guide_id": "profile-small-cover-paper",
+  "file": "guides/smallbook/0469-profile-small-cover-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(32쪽, 20부) 가격은 얼마예요?",
+  "a": "이 표에서는 공급가가 같아요. A4 무선 컬러 소량책자(32쪽, 20부)는 프린팅라운지 기준 스노우 250g, 아트지 250g, 랑데뷰 울트라 240g, 아르떼 울트라 230g 모두 공급가 68,400원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-cover-paper",
+  "file": "guides/smallbook/0469-profile-small-cover-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(32쪽, 20부)는 표지 종이를 바꾸면 금액이 달라져요?",
+  "a": "이 표 안에서는 68,400원으로 같아요. 표에 없는 표지 종이는 견적 화면에서 확인해 주세요."
+ },
+ {
+  "guide_id": "profile-small-cover-paper",
+  "file": "guides/smallbook/0469-profile-small-cover-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(32쪽, 20부)는 스노우 250g 대신 아르떼 울트라 230g을 골라도 공급가가 같아요?",
+  "a": "네, 스노우 250g과 아르떼 울트라 230g 모두 68,400원이에요."
+ },
+ {
+  "guide_id": "profile-small-cover-paper",
+  "file": "guides/smallbook/0469-profile-small-cover-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 컬러 소량책자(32쪽, 20부)는 1부 값이 얼마예요?",
+  "a": "1부에 공급가 3,420원이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-mono-snow-weight",
+  "file": "guides/hardcover/0470-bk-hardcover-a4-mono-snow-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 흑백 소량책자(내지 스노우, 100쪽 10부) 가격은 얼마예요?",
+  "a": "A4 양장 흑백 소량책자(내지 스노우, 100쪽 10부)는 프린팅라운지 기준 스노우 100g, 스노우 120g, 스노우 150g 모두 공급가 560,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-mono-snow-weight",
+  "file": "guides/hardcover/0470-bk-hardcover-a4-mono-snow-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 흑백 소량책자(내지 스노우, 100쪽 10부)는 내지 두께를 바꾸면 금액이 달라져요?",
+  "a": "이 표 안에서는 560,000원으로 같아요. 표에 없는 내지 두께는 견적 화면에서 확인해 주세요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-mono-snow-weight",
+  "file": "guides/hardcover/0470-bk-hardcover-a4-mono-snow-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 흑백 소량책자(내지 스노우, 100쪽 10부)는 스노우 100g 대신 스노우 150g을 골라도 공급가가 같아요?",
+  "a": "네, 스노우 100g과 스노우 150g 모두 560,000원이에요."
+ },
+ {
+  "guide_id": "bk-hardcover-a4-mono-snow-weight",
+  "file": "guides/hardcover/0470-bk-hardcover-a4-mono-snow-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 양장 흑백 소량책자(내지 스노우, 100쪽 10부)는 1부 값이 얼마예요?",
+  "a": "1부에 공급가 56,000원이에요."
+ },
+ {
+  "guide_id": "flyer-a4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0471-flyer-a4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 150g 전단(양면 인쇄, 단면 코팅) 가격은 얼마예요?",
+  "a": "A4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 프린팅라운지 기준 50장 공급가 49,660원, 500장 공급가 201,240원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-a4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0471-flyer-a4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 많이 주문할수록 1장 값이 내려가요?",
+  "a": "네, 1장 값은 50장 993원에서 500장 402원까지 내려가요."
+ },
+ {
+  "guide_id": "flyer-a4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0471-flyer-a4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 50장에서 100장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 49,660원에서 66,300원으로 16,640원 올라가요."
+ },
+ {
+  "guide_id": "flyer-a4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0471-flyer-a4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 150g 전단(양면 인쇄, 단면 코팅)을 500장 주문하면 공급가가 얼마예요?",
+  "a": "500장 공급가는 201,240원, 1장 402원이에요."
+ },
+ {
+  "guide_id": "poster-b3-snow-single-weight",
+  "file": "guides/poster/0472-poster-b3-snow-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 스노우 단면 포스터(100장) 가격은 얼마예요?",
+  "a": "B3 스노우 단면 포스터(100장)는 프린팅라운지 기준 스노우 120g 공급가 48,360원부터 스노우 300g 56,810원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "poster-b3-snow-single-weight",
+  "file": "guides/poster/0472-poster-b3-snow-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 스노우 단면 포스터(100장)는 스노우 120g에서 스노우 300g으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 48,360원에서 56,810원으로 8,450원 올라가요."
+ },
+ {
+  "guide_id": "poster-b3-snow-single-weight",
+  "file": "guides/poster/0472-poster-b3-snow-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 스노우 단면 포스터(100장)는 스노우 150g으로 하면 공급가가 얼마예요?",
+  "a": "스노우 150g은 공급가 49,790원이에요. 스노우 120g보다 1,430원 더 들어요."
+ },
+ {
+  "guide_id": "poster-b3-snow-single-weight",
+  "file": "guides/poster/0472-poster-b3-snow-single-weight.md",
+  "asof": "2026-12-30",
+  "q": "B3 스노우 단면 포스터(100장)를 스노우 120g으로 하면 1장 값이 얼마예요?",
+  "a": "스노우 120g은 1장에 공급가 484원이에요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-160-double-size",
+  "file": "guides/postcard/0473-postcard-rendezvous-160-double-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 160g 양면 엽서(100장) 가격은 얼마예요?",
+  "a": "랑데뷰 울트라 160g 양면 엽서(100장)는 프린팅라운지 기준 A5(148×210mm) 공급가 32,110원, A4(210×297mm) 51,220원, B4(257×364mm) 72,670원, A3(297×420mm) 76,050원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-160-double-size",
+  "file": "guides/postcard/0473-postcard-rendezvous-160-double-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 160g 양면 엽서(100장)는 A5(148×210mm)에서 A3(297×420mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 32,110원에서 76,050원으로 43,940원 올라가요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-160-double-size",
+  "file": "guides/postcard/0473-postcard-rendezvous-160-double-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 160g 양면 엽서(100장)는 A4(210×297mm)로 하면 공급가가 얼마예요?",
+  "a": "A4는 공급가 51,220원이에요. A5보다 19,110원 더 들어요."
+ },
+ {
+  "guide_id": "postcard-rendezvous-160-double-size",
+  "file": "guides/postcard/0473-postcard-rendezvous-160-double-size.md",
+  "asof": "2026-12-30",
+  "q": "랑데뷰 울트라 160g 양면 엽서(100장)를 A5(148×210mm)로 하면 1장 값이 얼마예요?",
+  "a": "A5는 1장에 공급가 321원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-mojo-white-80-single-pages",
+  "file": "guides/sheet-print/0474-loose-sheet-a5-mojo-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 백색모조 80g 단면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "A5 백색모조 80g 단면 낱장출력(10부)은 프린팅라운지 기준 1쪽 공급가 24,480원, 300쪽 공급가 174,840원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-mojo-white-80-single-pages",
+  "file": "guides/sheet-print/0474-loose-sheet-a5-mojo-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 백색모조 80g 단면 낱장출력(10부)은 10쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 10,800원에서 174,840원으로 164,040원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-mojo-white-80-single-pages",
+  "file": "guides/sheet-print/0474-loose-sheet-a5-mojo-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 백색모조 80g 단면 낱장출력(10부)은 1쪽으로 하면 공급가가 얼마예요?",
+  "a": "1쪽은 공급가 24,480원이에요. 10쪽보다 13,680원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-a5-mojo-white-80-single-pages",
+  "file": "guides/sheet-print/0474-loose-sheet-a5-mojo-white-80-single-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 백색모조 80g 단면 낱장출력(10부)을 10쪽으로 하면 1부 값이 얼마예요?",
+  "a": "10쪽은 1부에 공급가 1,080원이에요."
+ },
+ {
+  "guide_id": "card-business-card-snow250-corner",
+  "file": "guides/business-card/0475-card-business-card-snow250-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 일반지 명함(500장, 귀도리) 가격은 얼마예요?",
+  "a": "스노우 250g 양면 일반지 명함(500장)은 프린팅라운지 기준 귀도리 없음 공급가 5,400원, 귀도리 8,640원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-business-card-snow250-corner",
+  "file": "guides/business-card/0475-card-business-card-snow250-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 일반지 명함(500장, 귀도리)에 귀도리를 넣으면 얼마 더 들어요?",
+  "a": "공급가가 5,400원에서 8,640원으로 3,240원 올라가요."
+ },
+ {
+  "guide_id": "card-business-card-snow250-corner",
+  "file": "guides/business-card/0475-card-business-card-snow250-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 일반지 명함(500장, 귀도리)을 귀도리로 하면 1장 값이 얼마예요?",
+  "a": "귀도리는 1장에 공급가 17원이에요."
+ },
+ {
+  "guide_id": "card-business-card-snow250-corner",
+  "file": "guides/business-card/0475-card-business-card-snow250-corner.md",
+  "asof": "2026-12-30",
+  "q": "스노우 250g 양면 일반지 명함(500장, 귀도리)을 귀도리 없이 하면 1장 값이 얼마예요?",
+  "a": "귀도리 없음은 1장에 공급가 11원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-100x50-1000",
+  "file": "guides/sticker/0476-x-sticker-use-write-100x50-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장) 가격은 얼마예요?",
+  "a": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장)은 프린팅라운지 기준 모조지 공급가 19,200원, 크라프트지 27,840원, 아트지 무코팅 21,120원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-100x50-1000",
+  "file": "guides/sticker/0476-x-sticker-use-write-100x50-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장)은 모조지에서 크라프트지로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 19,200원에서 27,840원으로 8,640원 올라가요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-100x50-1000",
+  "file": "guides/sticker/0476-x-sticker-use-write-100x50-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장)은 아트지 무코팅으로 하면 공급가가 얼마예요?",
+  "a": "아트지 무코팅은 공급가 21,120원이에요. 모조지보다 1,920원 더 들어요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-100x50-1000",
+  "file": "guides/sticker/0476-x-sticker-use-write-100x50-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장)을 모조지로 하면 1장 값이 얼마예요?",
+  "a": "모조지는 1장에 공급가 19원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-write-100x50-1000",
+  "file": "guides/sticker/0476-x-sticker-use-write-100x50-1000.md",
+  "asof": "2026-12-30",
+  "q": "볼펜으로 이름, 날짜를 적는 라벨(100×50mm 1,000장)은 종이에 따라 출고일이 달라요?",
+  "a": "네, 아트지 무코팅만 3영업일이고 나머지 종이는 7영업일이에요."
+ },
+ {
+  "guide_id": "env-envelope-medium-color-250x190-line110-tape",
+  "file": "guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장) 가격은 얼마예요?",
+  "a": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장)는 프린팅라운지 기준 양면테이프 없음 공급가 115,000원, 양면테이프 붙임 141,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-medium-color-250x190-line110-tape",
+  "file": "guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장)에 양면테이프 붙임을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 115,000원에서 141,000원으로 26,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-medium-color-250x190-line110-tape",
+  "file": "guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장)를 양면테이프 붙임으로 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 붙임은 1장에 공급가 141원이에요."
+ },
+ {
+  "guide_id": "env-envelope-medium-color-250x190-line110-tape",
+  "file": "guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장)를 양면테이프 없이 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 없음은 1장에 공급가 115원이에요."
+ },
+ {
+  "guide_id": "env-envelope-medium-color-250x190-line110-tape",
+  "file": "guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 줄레자크 110g 칼라 중봉투(1,000장)는 양면테이프에 따라 출고일이 달라요?",
+  "a": "네, 양면테이프 없음만 4영업일이고 나머지 양면테이프는 5영업일이에요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-600x900-qty",
+  "file": "guides/large-format/0478-sheet-vinyl-kel-600x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 켈지 시트지 가격은 얼마예요?",
+  "a": "600×900mm 켈지 시트지는 프린팅라운지 기준 1장 공급가 10,530원이에요. 10장은 105,300원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-600x900-qty",
+  "file": "guides/large-format/0478-sheet-vinyl-kel-600x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 켈지 시트지는 많이 주문할수록 1장 값이 내려가요?",
+  "a": "아니요, 1장 값은 그대로예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-600x900-qty",
+  "file": "guides/large-format/0478-sheet-vinyl-kel-600x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 켈지 시트지는 1장에서 2장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 10,530원에서 21,060원으로 10,530원 올라가요."
+ },
+ {
+  "guide_id": "sheet-vinyl-kel-600x900-qty",
+  "file": "guides/large-format/0478-sheet-vinyl-kel-600x900-qty.md",
+  "asof": "2026-12-30",
+  "q": "600×900mm 켈지 시트지를 10장 주문하면 공급가가 얼마예요?",
+  "a": "10장 공급가는 105,300원, 1장 10,530원이에요."
+ },
+ {
+  "guide_id": "catalog-spring-pages",
+  "file": "guides/catalog/0479-catalog-spring-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 카탈로그(500부) 가격은 얼마예요?",
+  "a": "A4 스프링 카탈로그(500부)는 프린팅라운지 기준 내지 20쪽 공급가 967,500원, 내지 100쪽 공급가 2,270,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-spring-pages",
+  "file": "guides/catalog/0479-catalog-spring-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 카탈로그(500부)는 내지 20쪽에서 내지 100쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 967,500원에서 2,270,500원으로 1,303,000원 올라가요."
+ },
+ {
+  "guide_id": "catalog-spring-pages",
+  "file": "guides/catalog/0479-catalog-spring-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 카탈로그(500부)는 내지 40쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 40쪽은 공급가 1,210,600원이에요. 내지 20쪽보다 243,100원 더 들어요."
+ },
+ {
+  "guide_id": "catalog-spring-pages",
+  "file": "guides/catalog/0479-catalog-spring-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 카탈로그(500부)를 내지 20쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 20쪽은 1부에 공급가 1,935원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-arte-ultra-105-qty",
+  "file": "guides/brochure/0480-cat-ring-a5-c-arte-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽) 가격은 얼마예요?",
+  "a": "A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽)는 프린팅라운지 기준 300부 공급가 833,400원, 10,000부 공급가 10,283,600원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-arte-ultra-105-qty",
+  "file": "guides/brochure/0480-cat-ring-a5-c-arte-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,778원에서 10,000부 1,028원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-arte-ultra-105-qty",
+  "file": "guides/brochure/0480-cat-ring-a5-c-arte-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 833,400원에서 1,013,700원으로 180,300원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-arte-ultra-105-qty",
+  "file": "guides/brochure/0480-cat-ring-a5-c-arte-ultra-105-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 10,283,600원, 1부 1,028원이에요."
+ },
+ {
+  "guide_id": "profile-b5-saddle-pages",
+  "file": "guides/company-profile/0481-profile-b5-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 회사소개서(500부) 가격은 얼마예요?",
+  "a": "B5 중철 회사소개서(500부)는 프린팅라운지 기준 내지 8쪽 공급가 461,800원, 내지 24쪽 공급가 649,300원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-b5-saddle-pages",
+  "file": "guides/company-profile/0481-profile-b5-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 회사소개서(500부)는 내지 8쪽에서 내지 24쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 461,800원에서 649,300원으로 187,500원 올라가요."
+ },
+ {
+  "guide_id": "profile-b5-saddle-pages",
+  "file": "guides/company-profile/0481-profile-b5-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 회사소개서(500부)는 내지 12쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 12쪽은 공급가 531,800원이에요. 내지 8쪽보다 70,000원 더 들어요."
+ },
+ {
+  "guide_id": "profile-b5-saddle-pages",
+  "file": "guides/company-profile/0481-profile-b5-saddle-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 회사소개서(500부)를 내지 8쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 8쪽은 1부에 공급가 924원이에요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-newplus-white-100-pages",
+  "file": "guides/report/0482-cat-ring-b5-c-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 782,100원, 내지 120쪽 공급가 2,113,900원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-newplus-white-100-pages",
+  "file": "guides/report/0482-cat-ring-b5-c-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 782,100원에서 2,113,900원으로 1,331,800원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-newplus-white-100-pages",
+  "file": "guides/report/0482-cat-ring-b5-c-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 962,400원이에요. 내지 16쪽보다 180,300원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-b5-c-newplus-white-100-pages",
+  "file": "guides/report/0482-cat-ring-b5-c-newplus-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,564원이에요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-mojo-white-100-pages",
+  "file": "guides/book/0483-cat-perfect-b6-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 단행본(내지 모조지 백색 100g, 500부) 가격은 얼마예요?",
+  "a": "B6 무선 단행본(내지 모조지 백색 100g, 500부)은 프린팅라운지 기준 내지 40쪽 공급가 659,600원, 내지 240쪽 공급가 1,887,800원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-mojo-white-100-pages",
+  "file": "guides/book/0483-cat-perfect-b6-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 단행본(내지 모조지 백색 100g, 500부)은 내지 40쪽에서 내지 240쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 659,600원에서 1,887,800원으로 1,228,200원 올라가요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-mojo-white-100-pages",
+  "file": "guides/book/0483-cat-perfect-b6-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 단행본(내지 모조지 백색 100g, 500부)은 내지 64쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 64쪽은 공급가 763,600원이에요. 내지 40쪽보다 104,000원 더 들어요."
+ },
+ {
+  "guide_id": "cat-perfect-b6-c-mojo-white-100-pages",
+  "file": "guides/book/0483-cat-perfect-b6-c-mojo-white-100-pages.md",
+  "asof": "2026-12-30",
+  "q": "B6 무선 단행본(내지 모조지 백색 100g, 500부)을 내지 40쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 40쪽은 1부에 공급가 1,319원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-rdv-ultra-105-pages",
+  "file": "guides/textbook/0484-cat-ring-a5-m-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 교재(내지 랑데뷰 울트라 105g 흑백, 500부) 가격은 얼마예요?",
+  "a": "A5 스프링 교재(내지 랑데뷰 울트라 105g 흑백, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 728,000원, 내지 120쪽 공급가 1,568,600원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-rdv-ultra-105-pages",
+  "file": "guides/textbook/0484-cat-ring-a5-m-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 교재(내지 랑데뷰 울트라 105g 흑백, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 728,000원에서 1,568,600원으로 840,600원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-rdv-ultra-105-pages",
+  "file": "guides/textbook/0484-cat-ring-a5-m-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 교재(내지 랑데뷰 울트라 105g 흑백, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 799,000원이에요. 내지 16쪽보다 71,000원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-rdv-ultra-105-pages",
+  "file": "guides/textbook/0484-cat-ring-a5-m-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 교재(내지 랑데뷰 울트라 105g 흑백, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,456원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-coat",
+  "file": "guides/reference-book/0485-cat-ring-a5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 흑백 48쪽, 500부) 가격은 얼마예요?",
+  "a": "A5 스프링 자료집(내지 흑백 48쪽, 500부)은 프린팅라운지 기준 코팅 없음 공급가 839,800원부터 양면 무광 코팅 965,900원까지예요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-coat",
+  "file": "guides/reference-book/0485-cat-ring-a5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 흑백 48쪽, 500부)에 양면 무광 코팅을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 839,800원에서 965,900원으로 126,100원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-coat",
+  "file": "guides/reference-book/0485-cat-ring-a5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 흑백 48쪽, 500부)은 단면 무광 코팅으로 하면 공급가가 얼마예요?",
+  "a": "단면 무광 코팅은 공급가 902,800원이에요. 코팅 없음보다 63,000원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-coat",
+  "file": "guides/reference-book/0485-cat-ring-a5-m-coat.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 자료집(내지 흑백 48쪽, 500부)을 코팅 없이 하면 1부 값이 얼마예요?",
+  "a": "코팅 없음은 1부에 공급가 1,680원이에요."
+ },
+ {
+  "guide_id": "profile-small-landscape-saddle",
+  "file": "guides/smallbook/0486-profile-small-landscape-saddle.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 30부) 가격은 얼마예요?",
+  "a": "A4 중철 컬러 소량책자(20쪽, 30부)는 프린팅라운지 기준 세로형 좌철 공급가 81,000원, 가로형 좌철 183,100원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-small-landscape-saddle",
+  "file": "guides/smallbook/0486-profile-small-landscape-saddle.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 30부)는 세로형 좌철에서 가로형 좌철로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 81,000원에서 183,100원으로 102,100원 올라가요."
+ },
+ {
+  "guide_id": "profile-small-landscape-saddle",
+  "file": "guides/smallbook/0486-profile-small-landscape-saddle.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 30부)를 가로형 좌철로 하면 1부 값이 얼마예요?",
+  "a": "가로형 좌철은 1부에 공급가 6,103원이에요."
+ },
+ {
+  "guide_id": "profile-small-landscape-saddle",
+  "file": "guides/smallbook/0486-profile-small-landscape-saddle.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(20쪽, 30부)를 세로형 좌철로 하면 1부 값이 얼마예요?",
+  "a": "세로형 좌철은 1부에 공급가 2,700원이에요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0488-flyer-b4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 150g 전단(양면 인쇄, 단면 코팅) 가격은 얼마예요?",
+  "a": "B4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 프린팅라운지 기준 50장 공급가 64,870원, 500장 공급가 375,570원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0488-flyer-b4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 많이 주문할수록 1장 값이 내려가요?",
+  "a": "네, 1장 값은 50장 1,297원에서 500장 751원까지 내려가요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0488-flyer-b4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 150g 전단(양면 인쇄, 단면 코팅)은 50장에서 100장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 64,870원에서 99,060원으로 34,190원 올라가요."
+ },
+ {
+  "guide_id": "flyer-b4-snow-150-single-coat-qty",
+  "file": "guides/flyer/0488-flyer-b4-snow-150-single-coat-qty.md",
+  "asof": "2026-12-30",
+  "q": "B4 스노우 150g 전단(양면 인쇄, 단면 코팅)을 500장 주문하면 공급가가 얼마예요?",
+  "a": "500장 공급가는 375,570원, 1장 751원이에요."
+ },
+ {
+  "guide_id": "postcard-vanuovo-227-double-size",
+  "file": "guides/postcard/0490-postcard-vanuovo-227-double-size.md",
+  "asof": "2026-12-30",
+  "q": "반누보 227g 양면 엽서(100장, A5(148×210mm)~A3(297×420mm)) 가격은 얼마예요?",
+  "a": "반누보 227g 양면 엽서(100장)는 프린팅라운지 기준 A5(148×210mm) 공급가 38,480원, A4(210×297mm) 65,260원, B4(257×364mm) 92,430원, A3(297×420mm) 104,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "postcard-vanuovo-227-double-size",
+  "file": "guides/postcard/0490-postcard-vanuovo-227-double-size.md",
+  "asof": "2026-12-30",
+  "q": "반누보 227g 양면 엽서(100장, A5(148×210mm)~A3(297×420mm))는 A5(148×210mm)에서 A3(297×420mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 38,480원에서 104,000원으로 65,520원 올라가요."
+ },
+ {
+  "guide_id": "postcard-vanuovo-227-double-size",
+  "file": "guides/postcard/0490-postcard-vanuovo-227-double-size.md",
+  "asof": "2026-12-30",
+  "q": "반누보 227g 양면 엽서(100장, A5(148×210mm)~A3(297×420mm))는 A4(210×297mm)로 하면 공급가가 얼마예요?",
+  "a": "A4는 공급가 65,260원이에요. A5보다 26,780원 더 들어요."
+ },
+ {
+  "guide_id": "postcard-vanuovo-227-double-size",
+  "file": "guides/postcard/0490-postcard-vanuovo-227-double-size.md",
+  "asof": "2026-12-30",
+  "q": "반누보 227g 양면 엽서(100장, A5(148×210mm)~A3(297×420mm))를 A5(148×210mm)로 하면 1장 값이 얼마예요?",
+  "a": "A5는 1장에 공급가 385원이에요."
+ },
+ {
+  "guide_id": "loose-sheet-b5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0491-loose-sheet-b5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 뉴플러스 미색 80g 양면 낱장출력(10부) 가격은 얼마예요?",
+  "a": "B5 뉴플러스 미색 80g 양면 낱장출력(10부)은 프린팅라운지 기준 2쪽 공급가 9,600원, 300쪽 공급가 312,360원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "loose-sheet-b5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0491-loose-sheet-b5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 뉴플러스 미색 80g 양면 낱장출력(10부)은 2쪽에서 300쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 9,600원에서 312,360원으로 302,760원 올라가요."
+ },
+ {
+  "guide_id": "loose-sheet-b5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0491-loose-sheet-b5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 뉴플러스 미색 80g 양면 낱장출력(10부)은 10쪽으로 하면 공급가가 얼마예요?",
+  "a": "10쪽은 공급가 20,280원이에요. 2쪽보다 10,680원 더 들어요."
+ },
+ {
+  "guide_id": "loose-sheet-b5-newplus-ivory-80-double-pages",
+  "file": "guides/sheet-print/0491-loose-sheet-b5-newplus-ivory-80-double-pages.md",
+  "asof": "2026-12-30",
+  "q": "B5 뉴플러스 미색 80g 양면 낱장출력(10부)을 2쪽으로 하면 1부 값이 얼마예요?",
+  "a": "2쪽은 1부에 공급가 960원이에요."
+ },
+ {
+  "guide_id": "card-premium-card-nuvo227-corner",
+  "file": "guides/business-card/0492-card-premium-card-nuvo227-corner.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장, 귀도리) 가격은 얼마예요?",
+  "a": "반누보 화이트 227g 양면 고급지 명함(200장)은 프린팅라운지 기준 귀도리 없음 공급가 8,460원, 귀도리 11,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "card-premium-card-nuvo227-corner",
+  "file": "guides/business-card/0492-card-premium-card-nuvo227-corner.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장, 귀도리)에 귀도리를 넣으면 얼마 더 들어요?",
+  "a": "공급가가 8,460원에서 11,700원으로 3,240원 올라가요."
+ },
+ {
+  "guide_id": "card-premium-card-nuvo227-corner",
+  "file": "guides/business-card/0492-card-premium-card-nuvo227-corner.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장, 귀도리)을 귀도리로 하면 1장 값이 얼마예요?",
+  "a": "귀도리는 1장에 공급가 59원이에요."
+ },
+ {
+  "guide_id": "card-premium-card-nuvo227-corner",
+  "file": "guides/business-card/0492-card-premium-card-nuvo227-corner.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장, 귀도리)을 귀도리 없이 하면 1장 값이 얼마예요?",
+  "a": "귀도리 없음은 1장에 공급가 42원이에요."
+ },
+ {
+  "guide_id": "x-sticker-use-see-10x10-1000",
+  "file": "guides/sticker/0493-x-sticker-use-see-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "투명 포장, 유리에 붙이는 스티커(10×10mm 1,000장) 가격은 얼마예요?",
+  "a": "투명 포장, 유리에 붙이는 스티커(10×10mm 1,000장)는 프린팅라운지 기준 투명 데드롱 공급가 26,520원, 유포지 20,760원, 아트지 무코팅 7,200원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "x-sticker-use-see-10x10-1000",
+  "file": "guides/sticker/0493-x-sticker-use-see-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "투명 포장, 유리에 붙이는 스티커(10×10mm 1,000장)는 아트지 무코팅에서 투명 데드롱으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 7,200원에서 26,520원으로 19,320원 올라가요."
+ },
+ {
+  "guide_id": "x-sticker-use-see-10x10-1000",
+  "file": "guides/sticker/0493-x-sticker-use-see-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "투명 포장, 유리에 붙이는 스티커(10×10mm 1,000장)는 유포지로 하면 공급가가 얼마예요?",
+  "a": "유포지는 공급가 20,760원이에요. 아트지 무코팅보다 13,560원 더 들어요."
+ },
+ {
+  "guide_id": "x-sticker-use-see-10x10-1000",
+  "file": "guides/sticker/0493-x-sticker-use-see-10x10-1000.md",
+  "asof": "2026-12-30",
+  "q": "투명 포장, 유리에 붙이는 스티커(10×10mm 1,000장)를 아트지 무코팅으로 하면 1장 값이 얼마예요?",
+  "a": "아트지 무코팅은 1장에 공급가 7원이에요."
+ },
+ {
+  "guide_id": "env-envelope-small-color-220x105-mojo120-tape",
+  "file": "guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 모조 120g 칼라 소봉투(1,000장) 가격은 얼마예요?",
+  "a": "220×105mm 모조 120g 칼라 소봉투(1,000장)는 프린팅라운지 기준 양면테이프 없음 공급가 34,000원, 양면테이프 붙임 56,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "env-envelope-small-color-220x105-mojo120-tape",
+  "file": "guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 모조 120g 칼라 소봉투(1,000장)에 양면테이프 붙임을 넣으면 얼마 더 들어요?",
+  "a": "공급가가 34,000원에서 56,000원으로 22,000원 올라가요."
+ },
+ {
+  "guide_id": "env-envelope-small-color-220x105-mojo120-tape",
+  "file": "guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 모조 120g 칼라 소봉투(1,000장)를 양면테이프 붙임으로 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 붙임은 1장에 공급가 56원이에요."
+ },
+ {
+  "guide_id": "env-envelope-small-color-220x105-mojo120-tape",
+  "file": "guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 모조 120g 칼라 소봉투(1,000장)를 양면테이프 없이 하면 1장 값이 얼마예요?",
+  "a": "양면테이프 없음은 1장에 공급가 34원이에요."
+ },
+ {
+  "guide_id": "env-envelope-small-color-220x105-mojo120-tape",
+  "file": "guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 모조 120g 칼라 소봉투(1,000장)는 양면테이프에 따라 출고일이 달라요?",
+  "a": "네, 양면테이프 없음만 4영업일이고 나머지 양면테이프는 5영업일이에요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-900x1200-qty",
+  "file": "guides/large-format/0495-sheet-vinyl-yupo-900x1200-qty.md",
+  "asof": "2026-12-30",
+  "q": "900×1200mm 유포지 시트지 가격은 얼마예요?",
+  "a": "900×1200mm 유포지 시트지는 프린팅라운지 기준 1장 공급가 19,440원, 10장 공급가 194,400원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-900x1200-qty",
+  "file": "guides/large-format/0495-sheet-vinyl-yupo-900x1200-qty.md",
+  "asof": "2026-12-30",
+  "q": "900×1200mm 유포지 시트지는 많이 주문할수록 1장 값이 내려가요?",
+  "a": "아니요, 1장 값은 그대로예요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-900x1200-qty",
+  "file": "guides/large-format/0495-sheet-vinyl-yupo-900x1200-qty.md",
+  "asof": "2026-12-30",
+  "q": "900×1200mm 유포지 시트지는 1장에서 2장으로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 19,440원에서 38,880원으로 19,440원 올라가요."
+ },
+ {
+  "guide_id": "sheet-vinyl-yupo-900x1200-qty",
+  "file": "guides/large-format/0495-sheet-vinyl-yupo-900x1200-qty.md",
+  "asof": "2026-12-30",
+  "q": "900×1200mm 유포지 시트지를 10장 주문하면 공급가가 얼마예요?",
+  "a": "10장 공급가는 194,400원, 1장 19,440원이에요."
+ },
+ {
+  "guide_id": "catalog-a4-b5-perfect-48",
+  "file": "guides/catalog/0496-catalog-a4-b5-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "무선 카탈로그(내지 48쪽, 1,000부) 가격은 얼마예요?",
+  "a": "무선 카탈로그(내지 48쪽, 1,000부)는 프린팅라운지 기준 A4(210×297mm) 공급가 1,372,300원, B5(182×257mm) 1,111,700원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "catalog-a4-b5-perfect-48",
+  "file": "guides/catalog/0496-catalog-a4-b5-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "무선 카탈로그(내지 48쪽, 1,000부)는 B5(182×257mm)에서 A4(210×297mm)로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 1,111,700원에서 1,372,300원으로 260,600원 올라가요."
+ },
+ {
+  "guide_id": "catalog-a4-b5-perfect-48",
+  "file": "guides/catalog/0496-catalog-a4-b5-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "무선 카탈로그(내지 48쪽, 1,000부)를 A4(210×297mm)로 하면 1부 값이 얼마예요?",
+  "a": "A4는 1부에 공급가 1,372원이에요."
+ },
+ {
+  "guide_id": "catalog-a4-b5-perfect-48",
+  "file": "guides/catalog/0496-catalog-a4-b5-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "무선 카탈로그(내지 48쪽, 1,000부)를 B5(182×257mm)로 하면 1부 값이 얼마예요?",
+  "a": "B5는 1부에 공급가 1,112원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-newplus-white-100-qty",
+  "file": "guides/brochure/0497-cat-ring-a5-m-newplus-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 뉴플러스 백색 100g 흑백, 48쪽) 가격은 얼마예요?",
+  "a": "A5 스프링 브로슈어(내지 뉴플러스 백색 100g 흑백, 48쪽)는 프린팅라운지 기준 300부 공급가 633,800원, 1,000부 1,160,100원, 5,000부 4,536,400원이에요. 10,000부는 8,660,000원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-newplus-white-100-qty",
+  "file": "guides/brochure/0497-cat-ring-a5-m-newplus-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 뉴플러스 백색 100g 흑백, 48쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 2,113원에서 10,000부 866원까지 내려가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-newplus-white-100-qty",
+  "file": "guides/brochure/0497-cat-ring-a5-m-newplus-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 뉴플러스 백색 100g 흑백, 48쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 633,800원에서 795,500원으로 161,700원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-m-newplus-white-100-qty",
+  "file": "guides/brochure/0497-cat-ring-a5-m-newplus-white-100-qty.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 브로슈어(내지 뉴플러스 백색 100g 흑백, 48쪽)를 10,000부 주문하면 공급가가 얼마예요?",
+  "a": "10,000부 공급가는 8,660,000원, 1부 866원이에요."
+ },
+ {
+  "guide_id": "profile-art-gloss-set",
+  "file": "guides/company-profile/0498-profile-art-gloss-set.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽) 가격은 얼마예요?",
+  "a": "A4 중철 회사소개서(내지 16쪽)는 프린팅라운지 기준 300부 공급가 491,900원, 2,000부 공급가 1,007,300원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "profile-art-gloss-set",
+  "file": "guides/company-profile/0498-profile-art-gloss-set.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽)는 많이 주문할수록 1부 값이 내려가요?",
+  "a": "네, 1부 값은 300부 1,640원에서 2,000부 504원까지 내려가요."
+ },
+ {
+  "guide_id": "profile-art-gloss-set",
+  "file": "guides/company-profile/0498-profile-art-gloss-set.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽)는 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "공급가가 491,900원에서 529,000원으로 37,100원 올라가요."
+ },
+ {
+  "guide_id": "profile-art-gloss-set",
+  "file": "guides/company-profile/0498-profile-art-gloss-set.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽)를 2,000부 주문하면 공급가가 얼마예요?",
+  "a": "2,000부 공급가는 1,007,300원, 1부 504원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-rdv-ultra-105-pages",
+  "file": "guides/report/0499-cat-ring-a5-c-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부) 가격은 얼마예요?",
+  "a": "A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부)는 프린팅라운지 기준 내지 16쪽 공급가 789,800원, 내지 120쪽 공급가 1,881,800원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-rdv-ultra-105-pages",
+  "file": "guides/report/0499-cat-ring-a5-c-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부)는 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 789,800원에서 1,881,800원으로 1,092,000원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-rdv-ultra-105-pages",
+  "file": "guides/report/0499-cat-ring-a5-c-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부)는 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 877,300원이에요. 내지 16쪽보다 87,500원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a5-c-rdv-ultra-105-pages",
+  "file": "guides/report/0499-cat-ring-a5-c-rdv-ultra-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부)를 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,580원이에요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-arte-natural-105-pages",
+  "file": "guides/book/0500-cat-ring-a4-c-arte-natural-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 단행본(내지 아르떼 내추럴 105g, 500부) 가격은 얼마예요?",
+  "a": "A4 스프링 단행본(내지 아르떼 내추럴 105g, 500부)은 프린팅라운지 기준 내지 16쪽 공급가 850,500원, 내지 120쪽 공급가 2,675,500원이에요. 2026년 12월 30일 견적이고 부가세 별도예요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-arte-natural-105-pages",
+  "file": "guides/book/0500-cat-ring-a4-c-arte-natural-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 단행본(내지 아르떼 내추럴 105g, 500부)은 내지 16쪽에서 내지 120쪽으로 바꾸면 얼마 달라져요?",
+  "a": "공급가가 850,500원에서 2,675,500원으로 1,825,000원 올라가요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-arte-natural-105-pages",
+  "file": "guides/book/0500-cat-ring-a4-c-arte-natural-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 단행본(내지 아르떼 내추럴 105g, 500부)은 내지 32쪽으로 하면 공급가가 얼마예요?",
+  "a": "내지 32쪽은 공급가 1,100,200원이에요. 내지 16쪽보다 249,700원 더 들어요."
+ },
+ {
+  "guide_id": "cat-ring-a4-c-arte-natural-105-pages",
+  "file": "guides/book/0500-cat-ring-a4-c-arte-natural-105-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 스프링 단행본(내지 아르떼 내추럴 105g, 500부)을 내지 16쪽으로 하면 1부 값이 얼마예요?",
+  "a": "내지 16쪽은 1부에 공급가 1,701원이에요."
+ }
+]

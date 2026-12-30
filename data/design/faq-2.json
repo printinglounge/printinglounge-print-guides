@@ -1,0 +1,1115 @@
+[
+ {
+  "design_id": "design-catalog-b5-16p-qty",
+  "file": "design/design-catalog-b5-16p-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 카탈로그(내지 16쪽) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 520,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-b5-16p-qty",
+  "file": "design/design-catalog-b5-16p-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 카탈로그(내지 16쪽)를 3,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 520,000원에 인쇄비 1,011,000원을 더해 합계 공급가 1,531,000원, 부가세를 넣으면 1,684,100원이에요."
+ },
+ {
+  "design_id": "design-catalog-b5-16p-qty",
+  "file": "design/design-catalog-b5-16p-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 카탈로그(내지 16쪽)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "25,800원 더 들어요. 디자인비 520,000원은 그대로이고 인쇄비만 424,700원에서 450,500원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-b5-16p-qty",
+  "file": "design/design-catalog-b5-16p-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 카탈로그(내지 16쪽)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 16쪽 기준 한글 편집 디자인은 328,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-brochure-coat-8p",
+  "file": "design/design-catalog-brochure-coat-8p.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 8쪽, 1,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 360,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-brochure-coat-8p",
+  "file": "design/design-catalog-brochure-coat-8p.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 8쪽, 1,000부)에 단면 유광 코팅을 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 360,000원에 인쇄비 538,200원을 더해 합계 공급가 898,200원, 부가세를 넣으면 988,020원이에요."
+ },
+ {
+  "design_id": "design-catalog-brochure-coat-8p",
+  "file": "design/design-catalog-brochure-coat-8p.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 8쪽, 1,000부)에 단면 무광 코팅을 하면 얼마 더 들어요?",
+  "a": "63,000원 더 들어요. 디자인비 360,000원은 그대로이고 인쇄비만 484,500원에서 547,500원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-brochure-coat-8p",
+  "file": "design/design-catalog-brochure-coat-8p.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 8쪽, 1,000부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-company-profile-perfect-48",
+  "file": "design/design-company-profile-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 1,160,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-company-profile-perfect-48",
+  "file": "design/design-company-profile-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽)를 2,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 1,160,000원에 인쇄비 2,276,500원을 더해 합계 공급가 3,436,500원, 부가세를 넣으면 3,780,150원이에요."
+ },
+ {
+  "design_id": "design-company-profile-perfect-48",
+  "file": "design/design-company-profile-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "113,300원 더 들어요. 디자인비 1,160,000원은 그대로이고 인쇄비만 1,041,900원에서 1,155,200원으로 늘어요."
+ },
+ {
+  "design_id": "design-company-profile-perfect-48",
+  "file": "design/design-company-profile-perfect-48.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 회사소개서(내지 48쪽) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-sticker-yupo-10x10-qty",
+  "file": "design/design-sticker-yupo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 유포지 스티커 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-sticker-yupo-10x10-qty",
+  "file": "design/design-sticker-yupo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 유포지 스티커를 10,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 233,040원을 더해 합계 공급가 283,040원, 부가세를 넣으면 311,344원이에요."
+ },
+ {
+  "design_id": "design-sticker-yupo-10x10-qty",
+  "file": "design/design-sticker-yupo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 유포지 스티커를 500장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "28,560원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 18,120원에서 46,680원으로 늘어요."
+ },
+ {
+  "design_id": "design-sticker-yupo-10x10-qty",
+  "file": "design/design-sticker-yupo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 유포지 스티커 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-size-24p",
+  "file": "design/design-catalog-size-24p.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그(내지 24쪽, 1,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 680,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-size-24p",
+  "file": "design/design-catalog-size-24p.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그(내지 24쪽, 1,000부)를 A5로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 680,000원에 인쇄비 583,300원을 더해 합계 공급가 1,263,300원, 부가세를 넣으면 1,389,630원이에요."
+ },
+ {
+  "design_id": "design-catalog-size-24p",
+  "file": "design/design-catalog-size-24p.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그(내지 24쪽, 1,000부)를 A4에서 B5로 바꾸면 얼마 줄어요?",
+  "a": "150,400원 줄어요. 디자인비 680,000원은 그대로이고 인쇄비만 849,100원에서 698,700원으로 줄어요."
+ },
+ {
+  "design_id": "design-catalog-size-24p",
+  "file": "design/design-catalog-size-24p.md",
+  "asof": "2026-12-30",
+  "q": "중철 카탈로그(내지 24쪽, 1,000부)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 24쪽 기준 한글 편집 디자인은 392,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-travel-brochure-art",
+  "file": "design/design-catalog-travel-brochure-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 20쪽) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 600,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-travel-brochure-art",
+  "file": "design/design-catalog-travel-brochure-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 20쪽)를 2,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 600,000원에 인쇄비 1,161,800원을 더해 합계 공급가 1,761,800원, 부가세를 넣으면 1,937,980원이에요."
+ },
+ {
+  "design_id": "design-catalog-travel-brochure-art",
+  "file": "design/design-catalog-travel-brochure-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 20쪽)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "43,300원 더 들어요. 디자인비 600,000원은 그대로이고 인쇄비만 579,200원에서 622,500원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-travel-brochure-art",
+  "file": "design/design-catalog-travel-brochure-art.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 20쪽) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-coat",
+  "file": "design/design-leaflet-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 3단접지 리플렛(스노우 200g, 1,000부, 옵셋) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 300,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-leaflet-coat",
+  "file": "design/design-leaflet-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 3단접지 리플렛(스노우 200g, 1,000부, 옵셋)에 양면 유광 코팅을 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 300,000원에 인쇄비 312,800원을 더해 합계 공급가 612,800원, 부가세를 넣으면 674,080원이에요."
+ },
+ {
+  "design_id": "design-leaflet-coat",
+  "file": "design/design-leaflet-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 3단접지 리플렛(스노우 200g, 1,000부, 옵셋)에 단면 무광 코팅을 하면 얼마 더 들어요?",
+  "a": "54,000원 더 들어요. 디자인비 300,000원은 그대로이고 인쇄비만 216,800원에서 270,800원으로 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-coat",
+  "file": "design/design-leaflet-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 3단접지 리플렛(스노우 200g, 1,000부, 옵셋)을 단면으로 인쇄하면 디자인비가 줄어요?",
+  "a": "네, 인쇄하는 쪽의 칸만 세요. 3단접지 단면은 3면이라 150,000원이에요."
+ },
+ {
+  "design_id": "design-sticker-clear-10x10-qty",
+  "file": "design/design-sticker-clear-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 투명 데드롱 스티커 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-sticker-clear-10x10-qty",
+  "file": "design/design-sticker-clear-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 투명 데드롱 스티커를 10,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 264,360원을 더해 합계 공급가 314,360원, 부가세를 넣으면 345,796원이에요."
+ },
+ {
+  "design_id": "design-sticker-clear-10x10-qty",
+  "file": "design/design-sticker-clear-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 투명 데드롱 스티커를 500장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "29,640원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 23,280원에서 52,920원으로 늘어요."
+ },
+ {
+  "design_id": "design-sticker-clear-10x10-qty",
+  "file": "design/design-sticker-clear-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 투명 데드롱 스티커 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-env-envelope-medium-color-250x190-mojo120-qty",
+  "file": "design/design-env-envelope-medium-color-250x190-mojo120-qty.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 모조 120g 칼라 중봉투 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-env-envelope-medium-color-250x190-mojo120-qty",
+  "file": "design/design-env-envelope-medium-color-250x190-mojo120-qty.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 모조 120g 칼라 중봉투를 8,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 560,000원을 더해 합계 공급가 610,000원, 부가세를 넣으면 671,000원이에요."
+ },
+ {
+  "design_id": "design-env-envelope-medium-color-250x190-mojo120-qty",
+  "file": "design/design-env-envelope-medium-color-250x190-mojo120-qty.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 모조 120g 칼라 중봉투를 1,000장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "80,000원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 92,000원에서 172,000원으로 늘어요."
+ },
+ {
+  "design_id": "design-env-envelope-medium-color-250x190-mojo120-qty",
+  "file": "design/design-env-envelope-medium-color-250x190-mojo120-qty.md",
+  "asof": "2026-12-30",
+  "q": "250×190mm 모조 120g 칼라 중봉투 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-inner-paper",
+  "file": "design/design-catalog-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 24쪽, 1,000부, 스노우지 백색 150g~아르떼 울트라 130g) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 680,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-inner-paper",
+  "file": "design/design-catalog-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 24쪽, 1,000부, 스노우지 백색 150g~아르떼 울트라 130g)를 아르떼 울트라 130g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 680,000원에 인쇄비 985,700원을 더해 합계 공급가 1,665,700원, 부가세를 넣으면 1,832,270원이에요."
+ },
+ {
+  "design_id": "design-catalog-inner-paper",
+  "file": "design/design-catalog-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 24쪽, 1,000부, 스노우지 백색 150g~아르떼 울트라 130g)를 스노우지 백색 150g에서 아트지 백색 150g으로 바꾸면 얼마 더 들어요?",
+  "a": "더 들지 않아요. 두 사양 모두 합계 공급가 1,529,100원이에요."
+ },
+ {
+  "design_id": "design-catalog-inner-paper",
+  "file": "design/design-catalog-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 24쪽, 1,000부, 스노우지 백색 150g~아르떼 울트라 130g)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 24쪽 기준 한글 편집 디자인은 392,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-housing-brochure-premium",
+  "file": "design/design-catalog-housing-brochure-premium.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 24쪽) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 680,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-housing-brochure-premium",
+  "file": "design/design-catalog-housing-brochure-premium.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 24쪽)를 2,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 680,000원에 인쇄비 1,748,100원을 더해 합계 공급가 2,428,100원, 부가세를 넣으면 2,670,910원이에요."
+ },
+ {
+  "design_id": "design-catalog-housing-brochure-premium",
+  "file": "design/design-catalog-housing-brochure-premium.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 24쪽)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "90,600원 더 들어요. 디자인비 680,000원은 그대로이고 인쇄비만 715,000원에서 805,600원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-housing-brochure-premium",
+  "file": "design/design-catalog-housing-brochure-premium.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 24쪽) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-company-profile-inner-gsm",
+  "file": "design/design-company-profile-inner-gsm.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 300부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 600,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-company-profile-inner-gsm",
+  "file": "design/design-company-profile-inner-gsm.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 300부)를 스노우지 백색 200g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 600,000원에 인쇄비 676,200원을 더해 합계 공급가 1,276,200원, 부가세를 넣으면 1,403,820원이에요."
+ },
+ {
+  "design_id": "design-company-profile-inner-gsm",
+  "file": "design/design-company-profile-inner-gsm.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 300부)를 스노우지 백색 120g에서 스노우지 백색 150g으로 바꾸면 얼마 더 들어요?",
+  "a": "22,700원 더 들어요. 디자인비 600,000원은 그대로이고 인쇄비만 619,600원에서 642,300원으로 늘어요."
+ },
+ {
+  "design_id": "design-company-profile-inner-gsm",
+  "file": "design/design-company-profile-inner-gsm.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 300부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-print-sides",
+  "file": "design/design-leaflet-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "A4 2단접지 리플렛(스노우 150g) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 표의 디자인 칸 금액만 들어요."
+ },
+ {
+  "design_id": "design-leaflet-print-sides",
+  "file": "design/design-leaflet-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "A4 2단접지 리플렛(스노우 150g)을 옵셋 1,000부, 양면 컬러로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 200,000원에 인쇄비 167,700원을 더해 합계 공급가 367,700원, 부가세를 넣으면 404,470원이에요."
+ },
+ {
+  "design_id": "design-leaflet-print-sides",
+  "file": "design/design-leaflet-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "A4 2단접지 리플렛(스노우 150g)을 디지털 300부, 단면 컬러에서 디지털 300부, 양면 컬러로 바꾸면 얼마 더 들어요?",
+  "a": "131,300원 더 들어요. 디자인비가 100,000원, 인쇄비가 31,300원 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-print-sides",
+  "file": "design/design-leaflet-print-sides.md",
+  "asof": "2026-12-30",
+  "q": "A4 2단접지 리플렛(스노우 150g) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-card-premium-card-nuvo227-double-x-square-qty",
+  "file": "design/design-card-premium-card-nuvo227-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장~8,000장) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-card-premium-card-nuvo227-double-x-square-qty",
+  "file": "design/design-card-premium-card-nuvo227-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장~8,000장)을 8,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 295,200원을 더해 합계 공급가 345,200원, 부가세를 넣으면 379,720원이에요."
+ },
+ {
+  "design_id": "design-card-premium-card-nuvo227-double-x-square-qty",
+  "file": "design/design-card-premium-card-nuvo227-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장~8,000장)을 200장에서 600장으로 늘리면 얼마 더 들어요?",
+  "a": "16,380원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 8,460원에서 24,840원으로 늘어요."
+ },
+ {
+  "design_id": "design-card-premium-card-nuvo227-double-x-square-qty",
+  "file": "design/design-card-premium-card-nuvo227-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "반누보 화이트 227g 양면 고급지 명함(200장~8,000장) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-sticker-kraft-10x10-qty",
+  "file": "design/design-sticker-kraft-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 크라프트지 스티커 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-sticker-kraft-10x10-qty",
+  "file": "design/design-sticker-kraft-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 크라프트지 스티커를 10,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 262,800원을 더해 합계 공급가 312,800원, 부가세를 넣으면 344,080원이에요."
+ },
+ {
+  "design_id": "design-sticker-kraft-10x10-qty",
+  "file": "design/design-sticker-kraft-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 크라프트지 스티커를 500장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "26,280원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 26,280원에서 52,560원으로 늘어요."
+ },
+ {
+  "design_id": "design-sticker-kraft-10x10-qty",
+  "file": "design/design-sticker-kraft-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 크라프트지 스티커 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-cover-coat",
+  "file": "design/design-catalog-cover-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 16쪽, 1,000부, 코팅 없음~양면 무광 코팅) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 520,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-cover-coat",
+  "file": "design/design-catalog-cover-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 16쪽, 1,000부, 코팅 없음~양면 무광 코팅)에 양면 무광 코팅을 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 520,000원에 인쇄비 770,200원을 더해 합계 공급가 1,290,200원, 부가세를 넣으면 1,419,220원이에요."
+ },
+ {
+  "design_id": "design-catalog-cover-coat",
+  "file": "design/design-catalog-cover-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 16쪽, 1,000부, 코팅 없음~양면 무광 코팅)에 단면 무광 코팅을 하면 얼마 더 들어요?",
+  "a": "63,000원 더 들어요. 디자인비 520,000원은 그대로이고 인쇄비만 644,100원에서 707,100원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-cover-coat",
+  "file": "design/design-catalog-cover-coat.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 카탈로그(내지 16쪽, 1,000부, 코팅 없음~양면 무광 코팅)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 16쪽 기준 한글 편집 디자인은 328,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-academy-brochure-b5",
+  "file": "design/design-catalog-academy-brochure-b5.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 브로슈어(내지 12쪽) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 440,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-academy-brochure-b5",
+  "file": "design/design-catalog-academy-brochure-b5.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 브로슈어(내지 12쪽)를 2,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 440,000원에 인쇄비 737,800원을 더해 합계 공급가 1,177,800원, 부가세를 넣으면 1,295,580원이에요."
+ },
+ {
+  "design_id": "design-catalog-academy-brochure-b5",
+  "file": "design/design-catalog-academy-brochure-b5.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 브로슈어(내지 12쪽)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "21,600원 더 들어요. 디자인비 440,000원은 그대로이고 인쇄비만 436,100원에서 457,700원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-academy-brochure-b5",
+  "file": "design/design-catalog-academy-brochure-b5.md",
+  "asof": "2026-12-30",
+  "q": "B5 중철 브로슈어(내지 12쪽) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-size-2fold",
+  "file": "design/design-leaflet-size-2fold.md",
+  "asof": "2026-12-30",
+  "q": "2단접지 리플렛(스노우 150g, 500부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 200,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-leaflet-size-2fold",
+  "file": "design/design-leaflet-size-2fold.md",
+  "asof": "2026-12-30",
+  "q": "2단접지 리플렛(스노우 150g, 500부)을 디지털 A5로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 200,000원에 인쇄비 91,300원을 더해 합계 공급가 291,300원, 부가세를 넣으면 320,430원이에요."
+ },
+ {
+  "design_id": "design-leaflet-size-2fold",
+  "file": "design/design-leaflet-size-2fold.md",
+  "asof": "2026-12-30",
+  "q": "2단접지 리플렛(스노우 150g, 500부)을 옵셋 A3에서 옵셋 B4로 바꾸면 얼마 더 들어요?",
+  "a": "15,400원 더 들어요. 디자인비 200,000원은 그대로이고 인쇄비만 167,700원에서 183,100원으로 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-size-2fold",
+  "file": "design/design-leaflet-size-2fold.md",
+  "asof": "2026-12-30",
+  "q": "2단접지 리플렛(스노우 150g, 500부)을 단면으로 인쇄하면 디자인비가 줄어요?",
+  "a": "네, 인쇄하는 쪽의 칸만 세요. 2단접지 단면은 2면이라 100,000원이에요."
+ },
+ {
+  "design_id": "design-sticker-mojo-10x10-qty",
+  "file": "design/design-sticker-mojo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 모조지 스티커 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-sticker-mojo-10x10-qty",
+  "file": "design/design-sticker-mojo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 모조지 스티커를 10,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 171,240원을 더해 합계 공급가 221,240원, 부가세를 넣으면 243,364원이에요."
+ },
+ {
+  "design_id": "design-sticker-mojo-10x10-qty",
+  "file": "design/design-sticker-mojo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 모조지 스티커를 500장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "18,720원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 18,720원에서 37,440원으로 늘어요."
+ },
+ {
+  "design_id": "design-sticker-mojo-10x10-qty",
+  "file": "design/design-sticker-mojo-10x10-qty.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 모조지 스티커 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-env-envelope-small-color-220x105-check110-qty",
+  "file": "design/design-env-envelope-small-color-220x105-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 체크레자크 110g 칼라 소봉투 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-env-envelope-small-color-220x105-check110-qty",
+  "file": "design/design-env-envelope-small-color-220x105-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 체크레자크 110g 칼라 소봉투를 7,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 280,000원을 더해 합계 공급가 330,000원, 부가세를 넣으면 363,000원이에요."
+ },
+ {
+  "design_id": "design-env-envelope-small-color-220x105-check110-qty",
+  "file": "design/design-env-envelope-small-color-220x105-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 체크레자크 110g 칼라 소봉투를 500장에서 1,000장으로 늘리면 얼마 더 들어요?",
+  "a": "11,000원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 29,000원에서 40,000원으로 늘어요."
+ },
+ {
+  "design_id": "design-env-envelope-small-color-220x105-check110-qty",
+  "file": "design/design-env-envelope-small-color-220x105-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "220×105mm 체크레자크 110g 칼라 소봉투 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-cover-paper-perfect",
+  "file": "design/design-catalog-cover-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 48쪽, 1,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 1,160,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-cover-paper-perfect",
+  "file": "design/design-catalog-cover-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 48쪽, 1,000부)를 아르떼 울트라 230g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 1,160,000원에 인쇄비 1,519,600원을 더해 합계 공급가 2,679,600원, 부가세를 넣으면 2,947,560원이에요."
+ },
+ {
+  "design_id": "design-catalog-cover-paper-perfect",
+  "file": "design/design-catalog-cover-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 48쪽, 1,000부)를 스노우지 백색 250g에서 아트지 백색 250g으로 바꾸면 얼마 더 들어요?",
+  "a": "더 들지 않아요. 두 사양 모두 합계 공급가 2,636,400원이에요."
+ },
+ {
+  "design_id": "design-catalog-cover-paper-perfect",
+  "file": "design/design-catalog-cover-paper-perfect.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 48쪽, 1,000부)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 48쪽 기준 한글 편집 디자인은 584,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-hospital-brochure-matte",
+  "file": "design/design-catalog-hospital-brochure-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 표지 스노우지 백색 250g 양면 컬러 단면 무광 코팅) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 520,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-hospital-brochure-matte",
+  "file": "design/design-catalog-hospital-brochure-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 표지 스노우지 백색 250g 양면 컬러 단면 무광 코팅)를 2,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 520,000원에 인쇄비 1,017,600원을 더해 합계 공급가 1,537,600원, 부가세를 넣으면 1,691,360원이에요."
+ },
+ {
+  "design_id": "design-catalog-hospital-brochure-matte",
+  "file": "design/design-catalog-hospital-brochure-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 표지 스노우지 백색 250g 양면 컬러 단면 무광 코팅)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "37,100원 더 들어요. 디자인비 520,000원은 그대로이고 인쇄비만 501,100원에서 538,200원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-hospital-brochure-matte",
+  "file": "design/design-catalog-hospital-brochure-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 표지 스노우지 백색 250g 양면 컬러 단면 무광 코팅) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-b5-3fold-qty",
+  "file": "design/design-leaflet-b5-3fold-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 3단접지 리플렛(스노우 150g) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 300,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-leaflet-b5-3fold-qty",
+  "file": "design/design-leaflet-b5-3fold-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 3단접지 리플렛(스노우 150g)을 옵셋 1,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 300,000원에 인쇄비 183,100원을 더해 합계 공급가 483,100원, 부가세를 넣으면 531,410원이에요."
+ },
+ {
+  "design_id": "design-leaflet-b5-3fold-qty",
+  "file": "design/design-leaflet-b5-3fold-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 3단접지 리플렛(스노우 150g)을 디지털 100부에서 디지털 300부로 늘리면 얼마 더 들어요?",
+  "a": "42,300원 더 들어요. 디자인비 300,000원은 그대로이고 인쇄비만 49,800원에서 92,100원으로 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-b5-3fold-qty",
+  "file": "design/design-leaflet-b5-3fold-qty.md",
+  "asof": "2026-12-30",
+  "q": "B5 3단접지 리플렛(스노우 150g)을 단면으로 인쇄하면 디자인비가 줄어요?",
+  "a": "네, 인쇄하는 쪽의 칸만 세요. 3단접지 단면은 3면이라 150,000원이에요."
+ },
+ {
+  "design_id": "design-flyer-a4-snow-double-weight",
+  "file": "design/design-flyer-a4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 양면 전단(100장) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 100,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-flyer-a4-snow-double-weight",
+  "file": "design/design-flyer-a4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 양면 전단(100장)을 스노우 200g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 100,000원에 인쇄비 48,360원을 더해 합계 공급가 148,360원, 부가세를 넣으면 163,196원이에요."
+ },
+ {
+  "design_id": "design-flyer-a4-snow-double-weight",
+  "file": "design/design-flyer-a4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 양면 전단(100장)을 스노우 100g에서 스노우 120g으로 바꾸면 얼마 더 들어요?",
+  "a": "260원 더 들어요. 디자인비 100,000원은 그대로이고 인쇄비만 46,800원에서 47,060원으로 늘어요."
+ },
+ {
+  "design_id": "design-flyer-a4-snow-double-weight",
+  "file": "design/design-flyer-a4-snow-double-weight.md",
+  "asof": "2026-12-30",
+  "q": "A4 스노우 양면 전단(100장) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-poster-a2-newplus-white-100-single-qty",
+  "file": "design/design-poster-a2-newplus-white-100-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 뉴플러스 백색 100g 단면 포스터 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 150,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-poster-a2-newplus-white-100-single-qty",
+  "file": "design/design-poster-a2-newplus-white-100-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 뉴플러스 백색 100g 단면 포스터를 200장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 150,000원에 인쇄비 102,050원을 더해 합계 공급가 252,050원, 부가세를 넣으면 277,255원이에요."
+ },
+ {
+  "design_id": "design-poster-a2-newplus-white-100-single-qty",
+  "file": "design/design-poster-a2-newplus-white-100-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 뉴플러스 백색 100g 단면 포스터를 10장에서 50장으로 늘리면 얼마 더 들어요?",
+  "a": "31,070원 더 들어요. 디자인비 150,000원은 그대로이고 인쇄비만 18,070원에서 49,140원으로 늘어요."
+ },
+ {
+  "design_id": "design-poster-a2-newplus-white-100-single-qty",
+  "file": "design/design-poster-a2-newplus-white-100-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 뉴플러스 백색 100g 단면 포스터 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-card-premium-card-linen216-double-x-corner-qty",
+  "file": "design/design-card-premium-card-linen216-double-x-corner-qty.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버 216g 양면 고급지 명함 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-card-premium-card-linen216-double-x-corner-qty",
+  "file": "design/design-card-premium-card-linen216-double-x-corner-qty.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버 216g 양면 고급지 명함을 8,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 347,040원을 더해 합계 공급가 397,040원, 부가세를 넣으면 436,744원이에요."
+ },
+ {
+  "design_id": "design-card-premium-card-linen216-double-x-corner-qty",
+  "file": "design/design-card-premium-card-linen216-double-x-corner-qty.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버 216g 양면 고급지 명함을 200장에서 600장으로 늘리면 얼마 더 들어요?",
+  "a": "19,620원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 11,700원에서 31,320원으로 늘어요."
+ },
+ {
+  "design_id": "design-card-premium-card-linen216-double-x-corner-qty",
+  "file": "design/design-card-premium-card-linen216-double-x-corner-qty.md",
+  "asof": "2026-12-30",
+  "q": "린넨커버 216g 양면 고급지 명함 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-sticker-10x10-1000-papers",
+  "file": "design/design-sticker-10x10-1000-papers.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 스티커(1,000장) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-sticker-10x10-1000-papers",
+  "file": "design/design-sticker-10x10-1000-papers.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 스티커(1,000장)를 모조지로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 18,720원을 더해 합계 공급가 68,720원, 부가세를 넣으면 75,592원이에요."
+ },
+ {
+  "design_id": "design-sticker-10x10-1000-papers",
+  "file": "design/design-sticker-10x10-1000-papers.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 스티커(1,000장)를 아트지 무코팅에서 아트지 무광코팅으로 바꾸면 얼마 더 들어요?",
+  "a": "더 들지 않아요. 두 사양 모두 합계 공급가 57,200원이에요."
+ },
+ {
+  "design_id": "design-sticker-10x10-1000-papers",
+  "file": "design/design-sticker-10x10-1000-papers.md",
+  "asof": "2026-12-30",
+  "q": "10×10mm 스티커(1,000장) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-perfect-a4-qty",
+  "file": "design/design-catalog-perfect-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 300부~3,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 1,480,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-perfect-a4-qty",
+  "file": "design/design-catalog-perfect-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 300부~3,000부)를 3,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 1,480,000원에 인쇄비 3,370,100원을 더해 합계 공급가 4,850,100원, 부가세를 넣으면 5,335,110원이에요."
+ },
+ {
+  "design_id": "design-catalog-perfect-a4-qty",
+  "file": "design/design-catalog-perfect-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 300부~3,000부)를 300부에서 500부로 늘리면 얼마 더 들어요?",
+  "a": "115,400원 더 들어요. 디자인비 1,480,000원은 그대로이고 인쇄비만 1,122,000원에서 1,237,400원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-perfect-a4-qty",
+  "file": "design/design-catalog-perfect-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 무선 카탈로그(내지 64쪽, 300부~3,000부)를 한글 파일로 편집하면 디자인비가 얼마예요?",
+  "a": "내지 64쪽 기준 한글 편집 디자인은 712,000원이에요. 한글 편집 단가는 중철, 무선 카탈로그에만 있어요."
+ },
+ {
+  "design_id": "design-catalog-brochure-inner-paper",
+  "file": "design/design-catalog-brochure-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 2,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 520,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-brochure-inner-paper",
+  "file": "design/design-catalog-brochure-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 2,000부)를 모조지 백색 120g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 520,000원에 인쇄비 885,800원을 더해 합계 공급가 1,405,800원, 부가세를 넣으면 1,546,380원이에요."
+ },
+ {
+  "design_id": "design-catalog-brochure-inner-paper",
+  "file": "design/design-catalog-brochure-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 2,000부)를 스노우지 백색 120g에서 스노우지 백색 150g으로 바꾸면 얼마 더 들어요?",
+  "a": "63,900원 더 들어요. 디자인비 520,000원은 그대로이고 인쇄비만 883,700원에서 947,600원으로 늘어요."
+ },
+ {
+  "design_id": "design-catalog-brochure-inner-paper",
+  "file": "design/design-catalog-brochure-inner-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 16쪽, 2,000부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-profile-a4-16p-premium-cover",
+  "file": "design/design-profile-a4-16p-premium-cover.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽, 500부, 표지 아르떼 내추럴 230g 양면 컬러) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 520,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-profile-a4-16p-premium-cover",
+  "file": "design/design-profile-a4-16p-premium-cover.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽, 500부, 표지 아르떼 내추럴 230g 양면 컬러)를 아르떼 내추럴 230g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 520,000원에 인쇄비 504,000원을 더해 합계 공급가 1,024,000원, 부가세를 넣으면 1,126,400원이에요."
+ },
+ {
+  "design_id": "design-profile-a4-16p-premium-cover",
+  "file": "design/design-profile-a4-16p-premium-cover.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽, 500부, 표지 아르떼 내추럴 230g 양면 컬러)를 스노우지 백색 250g에서 랑데뷰 울트라 240g으로 바꾸면 얼마 더 들어요?",
+  "a": "61,800원 더 들어요. 디자인비 520,000원은 그대로이고 인쇄비만 475,200원에서 537,000원으로 늘어요."
+ },
+ {
+  "design_id": "design-profile-a4-16p-premium-cover",
+  "file": "design/design-profile-a4-16p-premium-cover.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 16쪽, 500부, 표지 아르떼 내추럴 230g 양면 컬러) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-company-profile-small-pages",
+  "file": "design/design-company-profile-small-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(30부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 표의 디자인 칸 금액만 들어요."
+ },
+ {
+  "design_id": "design-company-profile-small-pages",
+  "file": "design/design-company-profile-small-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(30부)를 40쪽으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 1,000,000원에 인쇄비 117,000원을 더해 합계 공급가 1,117,000원, 부가세를 넣으면 1,228,700원이에요."
+ },
+ {
+  "design_id": "design-company-profile-small-pages",
+  "file": "design/design-company-profile-small-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(30부)를 12쪽에서 16쪽으로 늘리면 얼마 더 들어요?",
+  "a": "87,200원 더 들어요. 디자인비가 80,000원, 인쇄비가 7,200원 늘어요."
+ },
+ {
+  "design_id": "design-company-profile-small-pages",
+  "file": "design/design-company-profile-small-pages.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(30부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-gatefold-a4-qty",
+  "file": "design/design-leaflet-gatefold-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 대문접지 리플렛(스노우 150g) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 400,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-leaflet-gatefold-a4-qty",
+  "file": "design/design-leaflet-gatefold-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 대문접지 리플렛(스노우 150g)을 옵셋 1,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 400,000원에 인쇄비 191,700원을 더해 합계 공급가 591,700원, 부가세를 넣으면 650,870원이에요."
+ },
+ {
+  "design_id": "design-leaflet-gatefold-a4-qty",
+  "file": "design/design-leaflet-gatefold-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 대문접지 리플렛(스노우 150g)을 디지털 100부에서 디지털 300부로 늘리면 얼마 더 들어요?",
+  "a": "54,100원 더 들어요. 디자인비 400,000원은 그대로이고 인쇄비만 60,200원에서 114,300원으로 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-gatefold-a4-qty",
+  "file": "design/design-leaflet-gatefold-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 대문접지 리플렛(스노우 150g)을 단면으로 인쇄하면 디자인비가 줄어요?",
+  "a": "네, 인쇄하는 쪽의 칸만 세요. 대문접지 단면은 4면이라 200,000원이에요."
+ },
+ {
+  "design_id": "design-poster-a2-rendezvous-105-single-qty",
+  "file": "design/design-poster-a2-rendezvous-105-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 랑데뷰 울트라 105g 단면 포스터 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 150,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-poster-a2-rendezvous-105-single-qty",
+  "file": "design/design-poster-a2-rendezvous-105-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 랑데뷰 울트라 105g 단면 포스터를 200장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 150,000원에 인쇄비 120,900원을 더해 합계 공급가 270,900원, 부가세를 넣으면 297,990원이에요."
+ },
+ {
+  "design_id": "design-poster-a2-rendezvous-105-single-qty",
+  "file": "design/design-poster-a2-rendezvous-105-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 랑데뷰 울트라 105g 단면 포스터를 10장에서 50장으로 늘리면 얼마 더 들어요?",
+  "a": "34,840원 더 들어요. 디자인비 150,000원은 그대로이고 인쇄비만 18,980원에서 53,820원으로 늘어요."
+ },
+ {
+  "design_id": "design-poster-a2-rendezvous-105-single-qty",
+  "file": "design/design-poster-a2-rendezvous-105-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 랑데뷰 울트라 105g 단면 포스터 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-card-premium-card-yupo250-double-x-square-qty",
+  "file": "design/design-card-premium-card-yupo250-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "유포지 250g 양면 고급지 명함 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-card-premium-card-yupo250-double-x-square-qty",
+  "file": "design/design-card-premium-card-yupo250-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "유포지 250g 양면 고급지 명함을 8,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 381,600원을 더해 합계 공급가 431,600원, 부가세를 넣으면 474,760원이에요."
+ },
+ {
+  "design_id": "design-card-premium-card-yupo250-double-x-square-qty",
+  "file": "design/design-card-premium-card-yupo250-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "유포지 250g 양면 고급지 명함을 200장에서 600장으로 늘리면 얼마 더 들어요?",
+  "a": "20,700원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 10,620원에서 31,320원으로 늘어요."
+ },
+ {
+  "design_id": "design-card-premium-card-yupo250-double-x-square-qty",
+  "file": "design/design-card-premium-card-yupo250-double-x-square-qty.md",
+  "asof": "2026-12-30",
+  "q": "유포지 250g 양면 고급지 명함 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-env-envelope-jacket-color-173x88-check110-qty",
+  "file": "design/design-env-envelope-jacket-color-173x88-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "173×88mm 체크레자크 110g 칼라 자켓봉투 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 50,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-env-envelope-jacket-color-173x88-check110-qty",
+  "file": "design/design-env-envelope-jacket-color-173x88-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "173×88mm 체크레자크 110g 칼라 자켓봉투를 8,000장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 50,000원에 인쇄비 504,000원을 더해 합계 공급가 554,000원, 부가세를 넣으면 609,400원이에요."
+ },
+ {
+  "design_id": "design-env-envelope-jacket-color-173x88-check110-qty",
+  "file": "design/design-env-envelope-jacket-color-173x88-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "173×88mm 체크레자크 110g 칼라 자켓봉투를 1,000장에서 2,000장으로 늘리면 얼마 더 들어요?",
+  "a": "50,000원 더 들어요. 디자인비 50,000원은 그대로이고 인쇄비만 108,000원에서 158,000원으로 늘어요."
+ },
+ {
+  "design_id": "design-env-envelope-jacket-color-173x88-check110-qty",
+  "file": "design/design-env-envelope-jacket-color-173x88-check110-qty.md",
+  "asof": "2026-12-30",
+  "q": "173×88mm 체크레자크 110g 칼라 자켓봉투 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-catalog-brochure-landscape",
+  "file": "design/design-catalog-brochure-landscape.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 12쪽, 1,000부, 브로슈어(옵셋) 가로형 좌철 제본) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 440,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-catalog-brochure-landscape",
+  "file": "design/design-catalog-brochure-landscape.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 12쪽, 1,000부, 브로슈어(옵셋) 가로형 좌철 제본)을 가로형 좌철로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 440,000원에 인쇄비 609,100원을 더해 합계 공급가 1,049,100원, 부가세를 넣으면 1,154,010원이에요."
+ },
+ {
+  "design_id": "design-catalog-brochure-landscape",
+  "file": "design/design-catalog-brochure-landscape.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 브로슈어(내지 12쪽, 1,000부, 브로슈어(옵셋) 가로형 좌철 제본) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-profile-gloss-vs-matte",
+  "file": "design/design-profile-gloss-vs-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 1,000부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 600,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-profile-gloss-vs-matte",
+  "file": "design/design-profile-gloss-vs-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 1,000부)에 양면 유광 코팅을 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 600,000원에 인쇄비 922,600원을 더해 합계 공급가 1,522,600원, 부가세를 넣으면 1,674,860원이에요."
+ },
+ {
+  "design_id": "design-profile-gloss-vs-matte",
+  "file": "design/design-profile-gloss-vs-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 1,000부)를 단면 무광 코팅에서 단면 유광 코팅으로 바꾸면 얼마 줄어요?",
+  "a": "9,200원 줄어요. 디자인비 600,000원은 그대로이고 인쇄비만 878,100원에서 868,900원으로 줄어요."
+ },
+ {
+  "design_id": "design-profile-gloss-vs-matte",
+  "file": "design/design-profile-gloss-vs-matte.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 회사소개서(내지 20쪽, 1,000부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-company-profile-small-paper",
+  "file": "design/design-company-profile-small-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(24쪽, 30부) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 680,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-company-profile-small-paper",
+  "file": "design/design-company-profile-small-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(24쪽, 30부)를 아르떼 울트라 130g으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 680,000원에 인쇄비 95,400원을 더해 합계 공급가 775,400원, 부가세를 넣으면 852,940원이에요."
+ },
+ {
+  "design_id": "design-company-profile-small-paper",
+  "file": "design/design-company-profile-small-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(24쪽, 30부)를 스노우 120g에서 아트지 120g으로 바꾸면 얼마 더 들어요?",
+  "a": "더 들지 않아요. 두 사양 모두 합계 공급가 768,200원이에요."
+ },
+ {
+  "design_id": "design-company-profile-small-paper",
+  "file": "design/design-company-profile-small-paper.md",
+  "asof": "2026-12-30",
+  "q": "A4 중철 컬러 소량책자(24쪽, 30부) 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ },
+ {
+  "design_id": "design-leaflet-accordion-a4-qty",
+  "file": "design/design-leaflet-accordion-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 병풍4단접지 리플렛(스노우 150g) 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 400,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-leaflet-accordion-a4-qty",
+  "file": "design/design-leaflet-accordion-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 병풍4단접지 리플렛(스노우 150g)을 옵셋 1,000부로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 400,000원에 인쇄비 179,700원을 더해 합계 공급가 579,700원, 부가세를 넣으면 637,670원이에요."
+ },
+ {
+  "design_id": "design-leaflet-accordion-a4-qty",
+  "file": "design/design-leaflet-accordion-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 병풍4단접지 리플렛(스노우 150g)을 디지털 100부에서 디지털 300부로 늘리면 얼마 더 들어요?",
+  "a": "54,100원 더 들어요. 디자인비 400,000원은 그대로이고 인쇄비만 60,200원에서 114,300원으로 늘어요."
+ },
+ {
+  "design_id": "design-leaflet-accordion-a4-qty",
+  "file": "design/design-leaflet-accordion-a4-qty.md",
+  "asof": "2026-12-30",
+  "q": "A4 병풍4단접지 리플렛(스노우 150g)을 단면으로 인쇄하면 디자인비가 줄어요?",
+  "a": "네, 인쇄하는 쪽의 칸만 세요. 병풍4단접지 단면은 4면이라 200,000원이에요."
+ },
+ {
+  "design_id": "design-poster-a2-vanuovo-227-single-qty",
+  "file": "design/design-poster-a2-vanuovo-227-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 반누보 227g 단면 포스터 디자인만 의뢰하고 인쇄는 안 해도 돼요?",
+  "a": "네, 의뢰 양식의 '인쇄까지' 칸에서 '디자인만'을 고르면 돼요. 그러면 디자인비 150,000원만 들고, 부가세는 따로예요."
+ },
+ {
+  "design_id": "design-poster-a2-vanuovo-227-single-qty",
+  "file": "design/design-poster-a2-vanuovo-227-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 반누보 227g 단면 포스터를 200장으로 하면 디자인까지 합계가 얼마예요?",
+  "a": "디자인 150,000원에 인쇄비 249,210원을 더해 합계 공급가 399,210원, 부가세를 넣으면 439,131원이에요."
+ },
+ {
+  "design_id": "design-poster-a2-vanuovo-227-single-qty",
+  "file": "design/design-poster-a2-vanuovo-227-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 반누보 227g 단면 포스터를 10장에서 50장으로 늘리면 얼마 더 들어요?",
+  "a": "60,580원 더 들어요. 디자인비 150,000원은 그대로이고 인쇄비만 25,350원에서 85,930원으로 늘어요."
+ },
+ {
+  "design_id": "design-poster-a2-vanuovo-227-single-qty",
+  "file": "design/design-poster-a2-vanuovo-227-single-qty.md",
+  "asof": "2026-12-30",
+  "q": "A2 반누보 227g 단면 포스터 디자인 시안 수정은 몇 번까지 비용에 들어 있어요?",
+  "a": "2번까지 들어 있어요. 그 뒤 수정은 협의해서 진행해요."
+ }
+]

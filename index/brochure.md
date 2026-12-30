@@ -1,0 +1,130 @@
+# 프린팅라운지 인쇄 안내: 브로슈어
+
+브로슈어 글 124편이에요. 금액은 글마다 적힌 견적 기준일의 공급가(부가세 별도)예요.
+
+- [브로슈어 표지 안쪽을 비우면(단면 인쇄) 값이 줄어요?](../guides/brochure/0002-brochure-cover-single.md) · 2026년 12월 30일 기준
+- [8쪽 얇은 브로슈어는 부수별로 얼마예요?](../guides/brochure/0020-brochure-a4-8p-qty.md) · 2026년 12월 30일 기준
+- [브로슈어 10,000부, 쪽수별 값은요?](../guides/brochure/0038-bulk-brochure-pages.md) · 2026년 12월 30일 기준
+- [브로슈어 12쪽은 부수별로 얼마예요?](../guides/brochure/0056-catalog-brochure-12p.md) · 2026년 12월 30일 기준
+- [8쪽 브로슈어 표지 코팅, 유광 · 무광 · 없음 값 차이는요?](../guides/brochure/0074-catalog-brochure-coat-8p.md) · 2026년 12월 30일 기준
+- [여행 상품 브로슈어 A4 20쪽, 아트지로 하면 얼마예요?](../guides/brochure/0092-catalog-travel-brochure-art.md) · 2026년 12월 30일 기준
+- [분양 브로슈어를 아르떼 고급지로 만들면 얼마예요?](../guides/brochure/0110-catalog-housing-brochure-premium.md) · 2026년 12월 30일 기준
+- [학원 안내 브로슈어 B5 12쪽 값은요?](../guides/brochure/0128-catalog-academy-brochure-b5.md) · 2026년 12월 30일 기준
+- [병원 안내 브로슈어 A4 16쪽에 무광 코팅을 하면 얼마예요?](../guides/brochure/0146-catalog-hospital-brochure-matte.md) · 2026년 12월 30일 기준
+- [브로슈어 내지를 스노우 · 아트 · 모조로 바꾸면 얼마예요?](../guides/brochure/0163-catalog-brochure-inner-paper.md) · 2026년 12월 30일 기준
+- [가로형 브로슈어는 값이 달라요?](../guides/brochure/0181-catalog-brochure-landscape.md) · 2026년 12월 30일 기준
+- [한국어판 · 영어판 브로슈어를 같은 사양으로 찍으면 얼마예요?](../guides/brochure/0199-catalog-brochure-jobs-lang.md) · 2026년 12월 30일 기준
+- [A5 브로슈어 표지 안쪽을 비우면 값이 줄어요?](../guides/brochure/0217-catalog-brochure-cover-single-a5.md) · 2026년 12월 30일 기준
+- [소식지 B5 16쪽을 모조지로 찍으면 얼마예요?](../guides/brochure/0235-catalog-newsletter-b5-mojo.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 아르떼 내추럴 105g, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/0253-cat-saddle-a4-c-arte-natural-105-qty.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0271-cat-saddle-b5-c-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(내지 스노우지 백색 100g, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/0289-cat-saddle-a5-c-snow-100-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(내지 아트지 백색 100g, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/0306-cat-saddle-b6-c-art-100-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(내지 아르떼 내추럴 105g 흑백, 16쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0324-cat-saddle-b6-m-arte-natural-105-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0342-cat-perfect-a4-c-snow-100-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0360-cat-perfect-b5-c-art-100-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0378-cat-perfect-a5-c-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 모조지 백색 100g 흑백, 100쪽) 부수별 인쇄 가격은요?](../guides/brochure/0395-cat-perfect-a5-m-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어(내지 스노우지 백색 100g 흑백, 100쪽) 부수별 인쇄 가격은요?](../guides/brochure/0412-cat-perfect-b6-m-snow-100-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어(내지 랑데뷰 울트라 105g, 48쪽) 부수별 인쇄 가격은요?](../guides/brochure/0429-cat-ring-a4-c-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0446-cat-ring-a4-m-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0463-cat-ring-b5-m-snow-100-qty.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어(내지 아르떼 울트라 105g, 48쪽) 부수별 인쇄 가격은요?](../guides/brochure/0480-cat-ring-a5-c-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0497-cat-ring-a5-m-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/0513-cat-ring-b6-m-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 스노우지 백색 100g, 500부) 쪽수별 가격은요?](../guides/brochure/0529-cat-saddle-a4-c-snow-100-pages.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(내지 뉴플러스 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/0546-cat-saddle-b5-c-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(내지 랑데뷰 울트라 105g, 500부) 쪽수별 가격은요?](../guides/brochure/0563-cat-saddle-a5-c-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어, 쪽수를 늘리면 얼마예요?](../guides/brochure/0580-cat-saddle-b6-m-snow-100-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어(내지 랑데뷰 울트라 105g, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/0597-cat-perfect-a4-c-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(내지 미색모조지 100g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/0614-cat-perfect-b5-m-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 아르떼 울트라 105g, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/0631-cat-perfect-a5-c-arte-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어(내지 랑데뷰 울트라 105g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/0648-cat-perfect-b6-m-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어, 쪽수를 늘리면 얼마예요?](../guides/brochure/0665-cat-ring-a4-m-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어, 쪽수를 늘리면 얼마예요?](../guides/brochure/0682-cat-ring-b5-m-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어(내지 모조지 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/0699-cat-ring-a5-c-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어(내지 미색모조지 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/0716-cat-ring-b6-c-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(내지 16쪽, 500부), 표지 종이별 가격은요?](../guides/brochure/0733-cat-saddle-b5-c-cover.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(내지 16쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/brochure/0750-cat-saddle-b6-c-coverprint.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/0767-cat-saddle-b6-snow-100-innerprint.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어(내지 흑백 100쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/brochure/0784-cat-perfect-a4-m-coverprint.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/0800-cat-perfect-b5-art-100-innerprint.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(내지 흑백 48쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/brochure/0816-cat-ring-b5-m-coverprint.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어, 내지 두께별 가격은요?](../guides/brochure/0832-cat-saddle-a4-m-mojo-white-100-weight.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어, 내지 두께별 가격은요?](../guides/brochure/0848-cat-saddle-b5-m-snow-100-weight.md) · 2026년 12월 30일 기준
+- [중철 브로슈어, 크기별 가격은요?](../guides/brochure/0864-cat-saddle-c-mojo-white-100-size.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어, 내지 두께별 가격은요?](../guides/brochure/0880-cat-perfect-b5-c-arte-natural-105-weight.md) · 2026년 12월 30일 기준
+- [무선 브로슈어, 크기별 가격은요?](../guides/brochure/0896-cat-perfect-m-rdv-ultra-105-size.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어, 내지 두께별 가격은요?](../guides/brochure/0912-cat-ring-b5-c-snow-100-weight.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(내지 미색모조지, 48쪽 500부), 내지 두께별 가격은요?](../guides/brochure/0926-cat-ring-b5-c-mojo-ivory-100-weight.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(내지 아르떼 울트라 흑백, 48쪽 500부), 내지 두께별 가격은요?](../guides/brochure/0940-cat-ring-b5-m-arte-ultra-105-weight.md) · 2026년 12월 30일 기준
+- [스프링 브로슈어, 크기별 가격은요?](../guides/brochure/0954-cat-ring-c-arte-ultra-105-size.md) · 2026년 12월 30일 기준
+- [스프링 브로슈어(내지 아트지 백색 100g 흑백, 48쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/brochure/0968-cat-ring-m-art-100-size.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(내지 뉴플러스 미색 100g, 16쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/0981-catm-saddle-b5-newplus-ivory-100-qty-print.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/0994-catm-perfect-a4-rdv-natural-105-qty-print.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(내지 아르떼 내추럴 105g 흑백, 100쪽) 부수별 인쇄 가격은요?](../guides/brochure/1007-cat-perfect-b5-m-arte-natural-105-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/1020-cat-saddle-a4-rdv-natural-105-innerprint.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/1033-cat-perfect-a4-rdv-ultra-105-innerprint.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/1046-cat-ring-b6-arte-natural-105-innerprint.md) · 2026년 12월 30일 기준
+- [중철 브로슈어(내지 랑데뷰 내추럴 105g 흑백, 16쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/brochure/1059-cat-saddle-m-rdv-natural-105-size.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어, 내지 두께별 가격은요?](../guides/brochure/1071-cat-ring-a5-c-newplus-white-100-weight.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어, 내지 두께별 가격은요?](../guides/brochure/1083-cat-ring-b6-c-rdv-ultra-105-weight.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어(내지 뉴플러스 미색, 48쪽 500부), 내지 두께별 가격은요?](../guides/brochure/1095-cat-ring-b6-c-newplus-ivory-100-weight.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 미색모조지 100g, 100쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/1107-catm-perfect-a5-mojo-ivory-100-qty-print.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/1119-catm-perfect-b6-art-100-qty-print.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/1131-catm-ring-a4-newplus-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/1142-catm-ring-b6-arte-ultra-105-qty-print.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(표지 랑데뷰 내추럴 210g, 500부), 쪽수별 가격은요?](../guides/brochure/1154-catc-saddle-b5-rdv-natural-210-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(표지 뉴플러스 백색 100g, 16쪽) 부수별 가격은요?](../guides/brochure/1166-catc-saddle-a5-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어(표지 아르떼 내추럴 230g, 100쪽) 부수별 가격은요?](../guides/brochure/1178-catc-perfect-a4-arte-natural-230-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(표지 아트지 백색 250g, 500부), 쪽수별 가격은요?](../guides/brochure/1189-catc-perfect-a5-art-250-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(표지 아르떼 울트라 230g, 100쪽) 부수별 가격은요?](../guides/brochure/1200-catc-perfect-a5-arte-ultra-230-qty.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어(표지 랑데뷰 울트라 240g, 500부), 쪽수별 가격은요?](../guides/brochure/1210-catc-perfect-b6-rdv-ultra-240-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어(표지 아트지 백색 250g, 500부), 쪽수별 가격은요?](../guides/brochure/1220-catc-ring-a4-art-250-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(표지 아트지 백색 250g, 48쪽) 부수별 가격은요?](../guides/brochure/1230-catc-ring-b5-art-250-qty.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(표지 랑데뷰 울트라 240g, 500부), 쪽수별 가격은요?](../guides/brochure/1240-catc-ring-b5-rdv-ultra-240-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(표지 모조지 백색 220g, 500부), 쪽수별 가격은요?](../guides/brochure/1251-catc-ring-b5-mojo-white-220-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(표지 미색모조지 100g, 500부), 쪽수별 가격은요?](../guides/brochure/1261-catc-ring-b5-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어(표지 랑데뷰 내추럴 210g, 500부), 쪽수별 가격은요?](../guides/brochure/1271-catc-ring-a5-rdv-natural-210-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 브로슈어(표지 아르떼 내추럴 230g, 48쪽) 부수별 가격은요?](../guides/brochure/1281-catc-ring-a5-arte-natural-230-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어(표지 뉴플러스 미색 100g, 48쪽) 부수별 가격은요?](../guides/brochure/1291-catc-ring-b6-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어(표지 뉴플러스 미색 100g, 500부), 쪽수별 가격은요?](../guides/brochure/1301-catc-ring-b6-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(두꺼운 내지 스노우지 백색 300g, 16쪽) 부수별 가격은요?](../guides/brochure/1309-cath-saddle-a4-snow-300-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(두꺼운 내지 랑데뷰 울트라 240g, 16쪽) 부수별 가격은요?](../guides/brochure/1317-cath-saddle-a4-rdv-ultra-240-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(두꺼운 내지 랑데뷰 내추럴 210g, 16쪽) 부수별 가격은요?](../guides/brochure/1325-cath-saddle-b6-rdv-natural-210-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(두꺼운 내지 모조지 백색 180g, 100쪽) 부수별 가격은요?](../guides/brochure/1333-cath-perfect-b5-mojo-white-180-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(두꺼운 내지 아트지 백색 200g, 100쪽) 부수별 가격은요?](../guides/brochure/1341-cath-perfect-a5-art-200-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(두꺼운 내지 랑데뷰 울트라 190g, 100쪽) 부수별 가격은요?](../guides/brochure/1363-cath-perfect-b5-rdv-ultra-190-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/1737-cat-saddle-b6-c-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 미색모조지 100g, 100쪽 500부), 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/brochure/1739-cat-perfect-a5-mojo-ivory-100-innerprint.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(내지 랑데뷰 울트라 흑백, 100쪽 500부), 내지 두께별 가격은요?](../guides/brochure/1742-cat-perfect-b5-m-rdv-ultra-105-weight.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어, 내지 두께별 가격은요?](../guides/brochure/1744-cat-ring-a4-m-rdv-natural-105-weight.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 랑데뷰 울트라 105g 흑백, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/2205-cat-saddle-a4-m-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 뉴플러스 미색 100g 흑백, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/2210-cat-saddle-a4-m-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(내지 랑데뷰 내추럴 105g 흑백, 16쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/2216-cat-saddle-b5-m-rdv-natural-105-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(내지 아르떼 울트라 105g 흑백, 16쪽) 부수별 인쇄 가격은요?](../guides/brochure/2222-cat-saddle-a5-m-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어(내지 아르떼 울트라 105g 흑백, 100쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/2228-cat-perfect-a4-m-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(내지 뉴플러스 백색 100g, 100쪽) 부수별 인쇄 가격은요?](../guides/brochure/2233-cat-perfect-b5-c-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 뉴플러스 미색 100g, 100쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/2238-cat-perfect-a5-c-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어(내지 미색모조지 100g 흑백, 100쪽) 부수별 인쇄 가격은요?](../guides/brochure/2243-cat-perfect-b6-m-mojo-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 브로슈어(내지 뉴플러스 미색 100g, 48쪽) 부수별 인쇄 가격은요?](../guides/brochure/2249-cat-ring-a4-c-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B5 스프링 브로슈어(내지 미색모조지 100g 흑백, 48쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/2255-cat-ring-b5-m-mojo-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 브로슈어(내지 뉴플러스 미색 100g 흑백, 48쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/brochure/2260-cat-ring-b6-m-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 아르떼 울트라 105g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/2265-cat-saddle-a4-m-arte-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(내지 뉴플러스 미색 100g, 500부) 쪽수별 가격은요?](../guides/brochure/2271-cat-saddle-a5-c-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어(내지 모조지 백색 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/2277-cat-saddle-a5-m-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(내지 미색모조지 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/2283-cat-saddle-b6-m-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 브로슈어(내지 모조지 백색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/2289-cat-perfect-a4-m-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [B5 무선 브로슈어(내지 스노우지 백색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/2294-cat-perfect-b5-m-snow-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 아트지 백색 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/brochure/2299-cat-perfect-a5-m-art-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 뉴플러스 백색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/2304-cat-perfect-a5-m-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [B6 무선 브로슈어(내지 뉴플러스 미색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/brochure/2310-cat-perfect-b6-m-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 100쪽, 500부), 표지 종이별 가격은요?](../guides/brochure/2316-cat-perfect-a5-c-cover.md) · 2026년 12월 30일 기준
+- [A4 중철 브로슈어(내지 뉴플러스 미색, 16쪽 500부), 내지 두께별 가격은요?](../guides/brochure/2322-cat-saddle-a4-c-newplus-ivory-100-weight.md) · 2026년 12월 30일 기준
+- [B5 중철 브로슈어(내지 미색모조지 흑백, 16쪽 500부), 내지 두께별 가격은요?](../guides/brochure/2328-cat-saddle-b5-m-mojo-ivory-100-weight.md) · 2026년 12월 30일 기준
+- [무선 브로슈어(내지 뉴플러스 미색 100g 흑백, 100쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/brochure/2334-cat-perfect-m-newplus-ivory-100-size.md) · 2026년 12월 30일 기준
+- [A5 중철 브로슈어, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/2340-catm-saddle-a5-newplus-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [B6 중철 브로슈어(내지 모조지 백색 100g, 16쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/2346-catm-saddle-b6-mojo-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [A5 무선 브로슈어(내지 아르떼 울트라 105g, 100쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/brochure/2352-catm-perfect-a5-arte-ultra-105-qty-print.md) · 2026년 12월 30일 기준
+
+- [프린팅라운지 인쇄 안내 처음으로](../README.md)

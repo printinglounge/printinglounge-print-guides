@@ -1,0 +1,81 @@
+# 프린팅라운지 인쇄 안내: 봉투
+
+봉투 글 75편이에요. 금액은 글마다 적힌 견적 기준일의 공급가(부가세 별도)예요.
+
+- [편지 봉투 500장 가격은 얼마예요?](../guides/envelope/0017-env-envelope-small-color-220x105-mojo120-qty.md) · 2026년 12월 30일 기준
+- [대봉투 1,000장, 칼라 인쇄와 흑백 인쇄는 얼마나 달라요?](../guides/envelope/0035-env-large-color-mono.md) · 2026년 12월 30일 기준
+- [소봉투 1,000장, 칼라 인쇄와 흑백 인쇄는 얼마나 달라요?](../guides/envelope/0053-env-small-color-mono.md) · 2026년 12월 30일 기준
+- [대봉투 1,000장 가격은 얼마예요?](../guides/envelope/0071-env-envelope-large-color-330x245-mojo120-qty.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 체크레자크 110g 330×245mm 몇 장에 얼마예요?](../guides/envelope/0089-env-envelope-large-color-330x245-check110-qty.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 모조 120g 250×190mm 몇 장에 얼마예요?](../guides/envelope/0107-env-envelope-medium-color-250x190-mojo120-qty.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 줄레자크 110g 250×190mm 몇 장에 얼마예요?](../guides/envelope/0125-env-envelope-medium-color-250x190-line110-qty.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 220×105mm 체크레자크 110g, 수량별 가격은요?](../guides/envelope/0143-env-envelope-small-color-220x105-check110-qty.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm 모조 120g, 수량별 가격은요?](../guides/envelope/0160-env-envelope-jacket-color-173x88-mojo120-qty.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm 체크레자크 110g, 수량별 가격은요?](../guides/envelope/0178-env-envelope-jacket-color-173x88-check110-qty.md) · 2026년 12월 30일 기준
+- [흑백 대봉투 모조 100g 330×245mm 몇 장에 얼마예요?](../guides/envelope/0196-env-envelope-large-mono-330x245-mojo100-qty.md) · 2026년 12월 30일 기준
+- [흑백 대봉투 크라프트 80g 330×245mm 몇 장에 얼마예요?](../guides/envelope/0214-env-envelope-large-mono-330x245-kraft80-qty.md) · 2026년 12월 30일 기준
+- [흑백 중봉투 260×190mm 모조 100g, 수량별 가격은요?](../guides/envelope/0232-env-envelope-medium-mono-260x190-mojo100-qty.md) · 2026년 12월 30일 기준
+- [흑백 중봉투 260×190mm 크라프트 80g, 수량별 가격은요?](../guides/envelope/0250-env-envelope-medium-mono-260x190-kraft80-qty.md) · 2026년 12월 30일 기준
+- [흑백 소봉투 220×105mm 모조 100g, 수량별 가격은요?](../guides/envelope/0268-env-envelope-small-mono-220x105-mojo100-qty.md) · 2026년 12월 30일 기준
+- [흑백 소봉투 220×105mm 크라프트 80g, 수량별 가격은요?](../guides/envelope/0286-env-envelope-small-mono-220x105-kraft80-qty.md) · 2026년 12월 30일 기준
+- [흑백 자켓봉투 모조 100g 220×105mm 몇 장에 얼마예요?](../guides/envelope/0303-env-envelope-jacket-mono-220x105-mojo100-qty.md) · 2026년 12월 30일 기준
+- [대봉투 종이는 어떤 게 있고, 종이마다 얼마예요?](../guides/envelope/0321-env-envelope-large-color-330x245-papers.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 250×190mm 1,000장, 용지별 가격 차이는요?](../guides/envelope/0339-env-envelope-medium-color-250x190-papers.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 220×105mm 1,000장, 용지별 가격 차이는요?](../guides/envelope/0357-env-envelope-small-color-220x105-papers.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm 1,000장, 용지별 가격 차이는요?](../guides/envelope/0375-env-envelope-jacket-color-173x88-papers.md) · 2026년 12월 30일 기준
+- [서류 봉투 종이는 어떤 게 있고, 종이마다 얼마예요?](../guides/envelope/0392-env-envelope-large-mono-330x245-papers.md) · 2026년 12월 30일 기준
+- [흑백 중봉투 260×190mm 1,000장, 용지별 가격 차이는요?](../guides/envelope/0409-env-envelope-medium-mono-260x190-papers.md) · 2026년 12월 30일 기준
+- [흑백 소봉투 220×105mm 1,000장, 용지별 가격 차이는요?](../guides/envelope/0426-env-envelope-small-mono-220x105-papers.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 모조 120g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0443-env-envelope-large-color-330x245-mojo120-tape.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 체크레자크 110g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0460-env-envelope-large-color-330x245-check110-tape.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 250×190mm 줄레자크 110g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0477-env-envelope-medium-color-250x190-line110-tape.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 220×105mm 모조 120g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0494-env-envelope-small-color-220x105-mojo120-tape.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 220×105mm 체크레자크 110g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0510-env-envelope-small-color-220x105-check110-tape.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm 모조 120g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/0526-env-envelope-jacket-color-173x88-mojo120-tape.md) · 2026년 12월 30일 기준
+- [봉투 크기는 어떤 게 있고, 크기마다 얼마예요?](../guides/envelope/0543-env-envelope-jacket-color-mojo120-sizes.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 체크레자크 110g 1,000장, 크기별 가격은요?](../guides/envelope/0560-env-envelope-jacket-color-check110-sizes.md) · 2026년 12월 30일 기준
+- [흑백 자켓봉투 모조 100g 1,000장, 크기별 가격은요?](../guides/envelope/0577-env-envelope-jacket-mono-mojo100-sizes.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 모조 120g, 양면테이프를 붙이면 수량별로 얼마예요?](../guides/envelope/0594-x-env-envelope-large-color-330x245-mojo120-qty-tape.md) · 2026년 12월 30일 기준
+- [서류 봉투 가격은 얼마예요?](../guides/envelope/0611-x-env-envelope-large-color-330x245-mojo120-use.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 모조 120g, 부가세를 더한 결제 금액은요?](../guides/envelope/0628-x-env-envelope-large-color-330x245-mojo120-vat.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 체크레자크 110g, 양면테이프를 붙이면 수량별로 얼마예요?](../guides/envelope/0645-x-env-envelope-large-color-330x245-check110-qty-tape.md) · 2026년 12월 30일 기준
+- [A4 대봉투 가격은 얼마예요?](../guides/envelope/0662-x-env-envelope-large-color-330x245-check110-use.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 체크레자크 110g, 부가세를 더한 결제 금액은요?](../guides/envelope/0679-x-env-envelope-large-color-330x245-check110-vat.md) · 2026년 12월 30일 기준
+- [봉투 종이는 어떤 게 있고, 종이마다 얼마예요?](../guides/envelope/0696-x-env-envelope-large-color-330x245-paper-qty.md) · 2026년 12월 30일 기준
+- [A4를 반 접어 보내는 칼라 중봉투(250×190mm 모조 120g), 몇 장에 얼마예요?](../guides/envelope/0713-x-env-envelope-medium-color-250x190-mojo120-use.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 250×190mm 줄레자크 110g, 양면테이프를 붙이면 수량별로 얼마예요?](../guides/envelope/0730-x-env-envelope-medium-color-250x190-line110-qty-tape.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 250×190mm 줄레자크 110g, 부가세를 더한 결제 금액은요?](../guides/envelope/0747-x-env-envelope-medium-color-250x190-line110-vat.md) · 2026년 12월 30일 기준
+- [봉투 가격은 얼마예요?](../guides/envelope/0764-x-env-envelope-medium-color-250x190-paper-qty.md) · 2026년 12월 30일 기준
+- [청구서 · 안내문을 3단으로 접어 보내는 칼라 소봉투, 몇 장에 얼마예요?](../guides/envelope/0797-x-env-envelope-small-color-220x105-mojo120-use.md) · 2026년 12월 30일 기준
+- [청구서 · 안내문을 3단으로 접어 보내는 칼라 소봉투(220×105mm 체크레자크 110g), 몇 장에 얼마예요?](../guides/envelope/0829-x-env-envelope-small-color-220x105-check110-use.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 220×105mm, 용지와 수량에 따라 얼마예요?](../guides/envelope/0845-x-env-envelope-small-color-220x105-paper-qty.md) · 2026년 12월 30일 기준
+- [명함 · 작은 카드를 넣는 칼라 자켓봉투, 몇 장에 얼마예요?](../guides/envelope/0861-x-env-envelope-jacket-color-173x88-mojo120-use.md) · 2026년 12월 30일 기준
+- [명함 · 작은 카드를 넣는 칼라 자켓봉투(173×88mm 체크레자크 110g), 몇 장에 얼마예요?](../guides/envelope/0877-x-env-envelope-jacket-color-173x88-check110-use.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm, 용지와 수량에 따라 얼마예요?](../guides/envelope/0893-x-env-envelope-jacket-color-173x88-paper-qty.md) · 2026년 12월 30일 기준
+- [A4 서류 봉투 가격은 얼마예요?](../guides/envelope/0909-x-env-envelope-large-mono-330x245-mojo100-use.md) · 2026년 12월 30일 기준
+- [흑백 대봉투 330×245mm 모조 100g, 부가세를 더한 결제 금액은요?](../guides/envelope/0924-x-env-envelope-large-mono-330x245-mojo100-vat.md) · 2026년 12월 30일 기준
+- [A4 서류를 접지 않고 보내는 흑백 대봉투(330×245mm 크라프트 80g), 몇 장에 얼마예요?](../guides/envelope/0938-x-env-envelope-large-mono-330x245-kraft80-use.md) · 2026년 12월 30일 기준
+- [흑백 대봉투 330×245mm 크라프트 80g, 부가세를 더한 결제 금액은요?](../guides/envelope/0952-x-env-envelope-large-mono-330x245-kraft80-vat.md) · 2026년 12월 30일 기준
+- [대봉투 가격은 얼마예요?](../guides/envelope/0966-x-env-envelope-large-mono-330x245-paper-qty.md) · 2026년 12월 30일 기준
+- [A4를 반 접어 보내는 흑백 중봉투(260×190mm 모조 100g), 몇 장에 얼마예요?](../guides/envelope/0979-x-env-envelope-medium-mono-260x190-mojo100-use.md) · 2026년 12월 30일 기준
+- [A4를 반 접어 보내는 흑백 중봉투, 몇 장에 얼마예요?](../guides/envelope/0992-x-env-envelope-medium-mono-260x190-kraft80-use.md) · 2026년 12월 30일 기준
+- [흑백 중봉투 260×190mm, 용지와 수량에 따라 얼마예요?](../guides/envelope/1005-x-env-envelope-medium-mono-260x190-paper-qty.md) · 2026년 12월 30일 기준
+- [청구서 · 안내문을 3단으로 접어 보내는 흑백 소봉투, 몇 장에 얼마예요?](../guides/envelope/1018-x-env-envelope-small-mono-220x105-mojo100-use.md) · 2026년 12월 30일 기준
+- [청구서 · 안내문을 3단으로 접어 보내는 흑백 소봉투(220×105mm 크라프트 80g), 몇 장에 얼마예요?](../guides/envelope/1031-x-env-envelope-small-mono-220x105-kraft80-use.md) · 2026년 12월 30일 기준
+- [흑백 소봉투 220×105mm, 용지와 수량에 따라 얼마예요?](../guides/envelope/1044-x-env-envelope-small-mono-220x105-paper-qty.md) · 2026년 12월 30일 기준
+- [명함 · 작은 카드를 넣는 흑백 자켓봉투, 몇 장에 얼마예요?](../guides/envelope/1057-x-env-envelope-jacket-mono-173x88-mojo100-use.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 모조 120g 양면테이프, 수량별 가격은요?](../guides/envelope/2135-env-envelope-large-color-330x245-mojo120-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 대봉투 330×245mm 체크레자크 110g 양면테이프, 수량별 가격은요?](../guides/envelope/2136-env-envelope-large-color-330x245-check110-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 중봉투 250×190mm 모조 120g 양면테이프, 수량별 가격은요?](../guides/envelope/2138-env-envelope-medium-color-250x190-mojo120-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 모조 120g 220×105mm 양면테이프 몇 장에 얼마예요?](../guides/envelope/2139-env-envelope-small-color-220x105-mojo120-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 소봉투 체크레자크 110g 220×105mm 양면테이프 몇 장에 얼마예요?](../guides/envelope/2141-env-envelope-small-color-220x105-check110-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 모조 120g 173×88mm 양면테이프 몇 장에 얼마예요?](../guides/envelope/2142-env-envelope-jacket-color-173x88-mojo120-tape-qty.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 체크레자크 110g 173×88mm 양면테이프 몇 장에 얼마예요?](../guides/envelope/2143-env-envelope-jacket-color-173x88-check110-tape-qty.md) · 2026년 12월 30일 기준
+- [흑백 자켓봉투 173×88mm 모조 100g, 수량별 가격은요?](../guides/envelope/2145-env-envelope-jacket-mono-173x88-mojo100-qty.md) · 2026년 12월 30일 기준
+- [칼라 자켓봉투 173×88mm 체크레자크 110g, 양면테이프를 붙이면 얼마 더 들어요?](../guides/envelope/2146-env-envelope-jacket-color-173x88-check110-tape.md) · 2026년 12월 30일 기준
+- [A4를 반 접어 보내는 칼라 중봉투, 몇 장에 얼마예요?](../guides/envelope/2148-x-env-envelope-medium-color-250x190-line110-use.md) · 2026년 12월 30일 기준
+- [엽서 · 초대장을 넣는 칼라 자켓봉투, 몇 장에 얼마예요?](../guides/envelope/2150-x-env-envelope-jacket-color-195x135-mojo120-use.md) · 2026년 12월 30일 기준
+- [엽서 · 초대장을 넣는 칼라 자켓봉투(195×135mm 체크레자크 110g), 몇 장에 얼마예요?](../guides/envelope/2152-x-env-envelope-jacket-color-195x135-check110-use.md) · 2026년 12월 30일 기준
+- [청구서 · 안내문을 3단으로 접어 보내는 흑백 자켓봉투, 몇 장에 얼마예요?](../guides/envelope/2153-x-env-envelope-jacket-mono-220x105-mojo100-use.md) · 2026년 12월 30일 기준
+
+- [프린팅라운지 인쇄 안내 처음으로](../README.md)

@@ -1,0 +1,118 @@
+# 프린팅라운지 인쇄 안내: 보고서
+
+보고서 글 112편이에요. 금액은 글마다 적힌 견적 기준일의 공급가(부가세 별도)예요.
+
+- [컬러 보고서 500부, 쪽수별 값과 책등 폭은요?](../guides/report/0004-report-a4-color-pages.md) · 2026년 12월 30일 기준
+- [보고서 1,000부, 내지를 흑백으로 하면 얼마나 줄어요?](../guides/report/0022-report-mono-color-100p.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 뉴플러스 백색 100g, 16쪽) 부수별 인쇄 가격은요?](../guides/report/0040-cat-saddle-a4-c-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 랑데뷰 울트라 105g, 16쪽) 부수별 인쇄 가격은요?](../guides/report/0058-cat-saddle-b5-c-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0076-cat-saddle-b5-m-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(내지 스노우지 백색 100g 흑백, 16쪽) 부수별 인쇄 가격은요?](../guides/report/0094-cat-saddle-a5-m-snow-100-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(내지 아르떼 울트라 105g, 16쪽) 부수별 인쇄 가격은요?](../guides/report/0112-cat-saddle-b6-c-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0130-cat-saddle-b6-m-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0148-cat-perfect-a4-m-snow-100-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0165-cat-perfect-b5-c-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(내지 뉴플러스 백색 100g 흑백, 100쪽) 부수별 인쇄 가격은요?](../guides/report/0183-cat-perfect-b5-m-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0201-cat-perfect-a5-m-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B6 무선 보고서(내지 모조지 백색 100g, 100쪽) 부수별 인쇄 가격은요?](../guides/report/0219-cat-perfect-b6-c-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 아르떼 내추럴 105g, 48쪽) 부수별 인쇄 가격은요?](../guides/report/0237-cat-ring-a4-c-arte-natural-105-qty.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0255-cat-ring-b5-c-mojo-white-100-qty.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 스노우지 백색 100g, 48쪽) 부수별 인쇄 가격은요?](../guides/report/0273-cat-ring-a5-c-snow-100-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(내지 아트지 백색 100g, 48쪽) 부수별 인쇄 가격은요?](../guides/report/0291-cat-ring-b6-c-art-100-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(내지 아르떼 내추럴 105g 흑백, 48쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/0308-cat-ring-b6-m-arte-natural-105-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 스노우지 백색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/report/0326-cat-saddle-a4-m-snow-100-pages.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 아르떼 울트라 105g, 500부) 쪽수별 가격은요?](../guides/report/0344-cat-saddle-b5-c-arte-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(내지 랑데뷰 울트라 105g 흑백, 500부) 쪽수별 가격은요?](../guides/report/0362-cat-saddle-a5-m-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(내지 모조지 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/0380-cat-saddle-b6-c-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(내지 아르떼 내추럴 105g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/0397-cat-perfect-a4-c-arte-natural-105-pages.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(내지 모조지 백색 100g, 500부) 쪽수별 가격은요?](../guides/report/0414-cat-perfect-b5-c-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(내지 스노우지 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/0431-cat-perfect-a5-c-snow-100-pages.md) · 2026년 12월 30일 기준
+- [B6 무선 보고서(내지 아트지 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/0448-cat-perfect-b6-c-art-100-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 스노우지 백색 100g, 500부) 쪽수별 가격은요?](../guides/report/0465-cat-ring-a4-c-snow-100-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서(내지 뉴플러스 백색 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/0482-cat-ring-b5-c-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 랑데뷰 울트라 105g, 500부) 쪽수별 가격은요?](../guides/report/0499-cat-ring-a5-c-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서, 쪽수를 늘리면 얼마예요?](../guides/report/0515-cat-ring-b6-m-snow-100-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(내지 흑백 16쪽, 500부), 표지 종이별 가격은요?](../guides/report/0531-cat-saddle-a5-m-cover.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서(내지 48쪽, 500부), 표지 종이별 가격은요?](../guides/report/0548-cat-ring-b5-c-cover.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 16쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/report/0565-cat-saddle-b5-c-coverprint.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/0582-cat-saddle-b5-arte-ultra-105-innerprint.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(내지 100쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/report/0599-cat-perfect-a5-c-coverprint.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/0616-cat-perfect-a4-arte-ultra-105-innerprint.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(내지 48쪽, 500부), 표지를 단면 컬러로 찍으면 얼마예요?](../guides/report/0633-cat-ring-b6-c-coverprint.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/0650-cat-ring-b5-rdv-ultra-105-innerprint.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/0667-cat-ring-a5-art-100-innerprint.md) · 2026년 12월 30일 기준
+- [중철 보고서, 크기별 가격은요?](../guides/report/0684-cat-saddle-c-art-100-size.md) · 2026년 12월 30일 기준
+- [중철 보고서(내지 뉴플러스 백색 100g, 16쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/report/0701-cat-saddle-c-newplus-white-100-size.md) · 2026년 12월 30일 기준
+- [무선 보고서, 크기별 가격은요?](../guides/report/0718-cat-perfect-c-snow-100-size.md) · 2026년 12월 30일 기준
+- [스프링 보고서, 크기별 가격은요?](../guides/report/0735-cat-ring-c-mojo-white-100-size.md) · 2026년 12월 30일 기준
+- [A4 보고서(내지 32쪽, 500부), 중철 · 무선 · 스프링 제본별 가격은요?](../guides/report/0752-cat-a4-c-binding.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0769-catm-saddle-a4-rdv-natural-105-qty-print.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0786-catm-saddle-b6-arte-ultra-105-qty-print.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0802-catm-perfect-a4-snow-100-qty-print.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0818-catm-perfect-b5-mojo-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0834-catm-ring-b5-art-100-qty-print.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/0850-catm-ring-a5-arte-ultra-105-qty-print.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(표지 모조지 백색 220g, 16쪽) 부수별 가격은요?](../guides/report/0866-catc-saddle-b5-mojo-white-220-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(표지 랑데뷰 울트라 240g, 16쪽) 부수별 가격은요?](../guides/report/0882-catc-saddle-a5-rdv-ultra-240-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(표지 랑데뷰 울트라 240g, 500부), 쪽수별 가격은요?](../guides/report/0898-catc-saddle-a5-rdv-ultra-240-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(표지 아르떼 울트라 230g, 500부), 쪽수별 가격은요?](../guides/report/0914-catc-saddle-a5-arte-ultra-230-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(표지 미색모조지 100g, 500부), 쪽수별 가격은요?](../guides/report/0928-catc-saddle-a5-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(표지 아르떼 울트라 230g, 16쪽) 부수별 가격은요?](../guides/report/0942-catc-saddle-b6-arte-ultra-230-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(표지 모조지 백색 220g, 500부), 쪽수별 가격은요?](../guides/report/0956-catc-saddle-b6-mojo-white-220-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(표지 아트지 백색 250g, 100쪽) 부수별 가격은요?](../guides/report/0970-catc-perfect-a4-art-250-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(표지 모조지 백색 220g, 500부), 쪽수별 가격은요?](../guides/report/0983-catc-perfect-a4-mojo-white-220-pages.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(표지 랑데뷰 울트라 240g, 100쪽) 부수별 가격은요?](../guides/report/0996-catc-perfect-b5-rdv-ultra-240-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/1009-cat-saddle-a4-arte-natural-105-innerprint.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서, 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/1022-cat-perfect-b5-rdv-natural-105-innerprint.md) · 2026년 12월 30일 기준
+- [스프링 보고서(내지 랑데뷰 내추럴 105g 흑백, 48쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/report/1035-cat-ring-m-rdv-natural-105-size.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(표지 랑데뷰 내추럴 210g, 100쪽) 부수별 가격은요?](../guides/report/1048-catc-perfect-b5-rdv-natural-210-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(표지 모조지 백색 220g, 100쪽) 부수별 가격은요?](../guides/report/1061-catc-perfect-b5-mojo-white-220-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(표지 랑데뷰 내추럴 210g, 500부), 쪽수별 가격은요?](../guides/report/1073-catc-perfect-a5-rdv-natural-210-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(표지 모조지 백색 220g, 48쪽) 부수별 가격은요?](../guides/report/1085-catc-ring-a4-mojo-white-220-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(표지 뉴플러스 미색 100g, 48쪽) 부수별 가격은요?](../guides/report/1097-catc-ring-a4-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서(표지 아트지 백색 250g, 500부), 쪽수별 가격은요?](../guides/report/1109-catc-ring-b5-art-250-pages.md) · 2026년 12월 30일 기준
+- [B5 스프링 보고서(표지 뉴플러스 백색 100g, 48쪽) 부수별 가격은요?](../guides/report/1121-catc-ring-b5-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(두꺼운 내지 아트지 백색 300g, 16쪽) 부수별 가격은요?](../guides/report/1133-cath-saddle-b5-art-300-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(두꺼운 내지 스노우지 백색 300g, 16쪽) 부수별 가격은요?](../guides/report/1144-cath-saddle-b6-snow-300-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(두꺼운 내지 랑데뷰 울트라 240g, 48쪽) 부수별 가격은요?](../guides/report/1156-cath-ring-a4-rdv-ultra-240-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(두꺼운 내지 랑데뷰 내추럴 210g, 48쪽) 부수별 가격은요?](../guides/report/1168-cath-ring-b6-rdv-natural-210-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(내지 미색모조지 100g, 48쪽 500부), 내지를 흑백으로 찍으면 얼마나 줄어요?](../guides/report/1711-cat-ring-b6-mojo-ivory-100-innerprint.md) · 2026년 12월 30일 기준
+- [무선 보고서(내지 미색모조지 100g, 100쪽 500부), 크기(A4 · B5 · A5 · B6)별 가격은요?](../guides/report/1713-cat-perfect-c-mojo-ivory-100-size.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(표지 아르떼 울트라 230g, 500부), 쪽수별 가격은요?](../guides/report/1715-catc-ring-a5-arte-ultra-230-pages.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 뉴플러스 미색 100g, 16쪽) 부수별 인쇄 가격은요?](../guides/report/2154-cat-saddle-b5-c-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(내지 미색모조지 100g 흑백, 16쪽) 부수별 인쇄 가격은요?](../guides/report/2155-cat-saddle-a5-m-mojo-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(내지 미색모조지 100g 흑백, 100쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/2157-cat-perfect-a4-m-mojo-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(내지 아트지 백색 100g 흑백, 100쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/2159-cat-perfect-b5-m-art-100-qty.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(내지 뉴플러스 미색 100g 흑백, 100쪽), 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/2161-cat-perfect-a5-m-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 랑데뷰 울트라 105g 흑백, 48쪽) 부수별 인쇄 가격은요?](../guides/report/2163-cat-ring-a4-m-rdv-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 뉴플러스 미색 100g 흑백, 48쪽) 부수별 인쇄 가격은요?](../guides/report/2165-cat-ring-a4-m-newplus-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 미색모조지 100g, 48쪽) 부수별 인쇄 가격은요?](../guides/report/2167-cat-ring-a5-c-mojo-ivory-100-qty.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 아르떼 울트라 105g 흑백, 48쪽) 부수별 인쇄 가격은요?](../guides/report/2169-cat-ring-a5-m-arte-ultra-105-qty.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서, 300부 · 1,000부 · 5,000부는 얼마예요?](../guides/report/2171-cat-ring-b6-c-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 미색모조지 100g 흑백, 500부) 쪽수별 가격은요?](../guides/report/2173-cat-saddle-a4-m-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 뉴플러스 백색 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2175-cat-saddle-b5-m-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [A5 중철 보고서(내지 뉴플러스 미색 100g 흑백, 500부) 쪽수별 가격은요?](../guides/report/2177-cat-saddle-a5-m-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(내지 랑데뷰 울트라 105g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2179-cat-perfect-a4-m-rdv-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(내지 뉴플러스 미색 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2182-cat-perfect-a4-m-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(내지 미색모조지 100g, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2185-cat-perfect-a5-c-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서(내지 아르떼 울트라 105g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2189-cat-perfect-a5-m-arte-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [B6 무선 보고서(내지 뉴플러스 백색 100g, 500부) 쪽수별 가격은요?](../guides/report/2193-cat-perfect-b6-c-newplus-white-100-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 미색모조지 100g, 500부) 쪽수별 가격은요?](../guides/report/2197-cat-ring-a4-c-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A4 스프링 보고서(내지 아르떼 울트라 105g 흑백, 500부) 쪽수별 가격은요?](../guides/report/2201-cat-ring-a4-m-arte-ultra-105-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 뉴플러스 미색 100g, 500부) 쪽수별 가격은요?](../guides/report/2206-cat-ring-a5-c-newplus-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 모조지 백색 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2211-cat-ring-a5-m-mojo-white-100-pages.md) · 2026년 12월 30일 기준
+- [B6 스프링 보고서(내지 미색모조지 100g 흑백, 500부), 쪽수를 늘리면 얼마예요?](../guides/report/2217-cat-ring-b6-m-mojo-ivory-100-pages.md) · 2026년 12월 30일 기준
+- [B6 무선 보고서(내지 흑백 100쪽, 500부), 표지 종이별 가격은요?](../guides/report/2223-cat-perfect-b6-m-cover.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 아르떼 내추럴, 16쪽 500부), 내지 두께별 가격은요?](../guides/report/2229-cat-saddle-a4-c-arte-natural-105-weight.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 아르떼 내추럴 105g, 16쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2234-catm-saddle-a4-arte-natural-105-qty-print.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(내지 뉴플러스 백색 100g, 16쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2239-catm-saddle-a4-newplus-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [B5 중철 보고서(내지 뉴플러스 백색 100g, 16쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2244-catm-saddle-b5-newplus-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [A4 무선 보고서(내지 뉴플러스 미색 100g, 100쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2250-catm-perfect-a4-newplus-ivory-100-qty-print.md) · 2026년 12월 30일 기준
+- [B5 무선 보고서(내지 뉴플러스 미색 100g, 100쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2256-catm-perfect-b5-newplus-ivory-100-qty-print.md) · 2026년 12월 30일 기준
+- [A5 무선 보고서, 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2261-catm-perfect-a5-newplus-white-100-qty-print.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(내지 뉴플러스 미색 100g, 48쪽), 부수와 내지 컬러·흑백에 따라 얼마예요?](../guides/report/2266-catm-ring-a5-newplus-ivory-100-qty-print.md) · 2026년 12월 30일 기준
+- [A4 중철 보고서(표지 모조지 백색 220g, 16쪽) 부수별 가격은요?](../guides/report/2272-catc-saddle-a4-mojo-white-220-qty.md) · 2026년 12월 30일 기준
+- [B6 중철 보고서(표지 랑데뷰 울트라 240g, 500부), 쪽수별 가격은요?](../guides/report/2278-catc-saddle-b6-rdv-ultra-240-pages.md) · 2026년 12월 30일 기준
+- [A5 스프링 보고서(표지 뉴플러스 백색 100g, 48쪽) 부수별 가격은요?](../guides/report/2284-catc-ring-a5-newplus-white-100-qty.md) · 2026년 12월 30일 기준
+
+- [프린팅라운지 인쇄 안내 처음으로](../README.md)
